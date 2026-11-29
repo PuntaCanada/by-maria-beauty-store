@@ -1,0 +1,14 @@
+{
+  "slug": "by-maria-beauty-store",
+  "name": "By María Beauty & Store",
+  "headline": "Belleza para tus\nmomentos especiales.",
+  "subtitle": "Maquillaje · Higüey",
+  "bg": "#71363b",
+  "accent": "#f5c9c8",
+  "mark": "M",
+  "public": ".",
+  "image": "social-card.png",
+  "pages": [
+    "index.html"
+  ]
+}
