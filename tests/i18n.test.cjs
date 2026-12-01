@@ -47,3 +47,27 @@ test('Automatic browser locale, manual preference and WhatsApp language',()=>{
  check('es-DO','en','en');
  check('en-US','es','es');
 });
+
+test('Back-to-top: both pages, exact threshold, language, focus, reduced motion and WhatsApp clearance',()=>{
+ const source=fs.readFileSync('back-to-top.js','utf8');
+ const css=fs.readFileSync('back-to-top.css','utf8');
+ for(const path of ['index.html','trenzas.html']){
+  const page=fs.readFileSync(path,'utf8');
+  assert.match(page,/src="\/back-to-top\.js"/);
+  assert.match(page,/href="\/back-to-top\.css"/);
+  assert.match(page,/\.floating-whatsapp\{[^}]*width:56px/);
+ }
+ assert.match(css,/bottom:calc\(86px \+ env/);
+ assert.match(css,/\.back-to-top\[hidden\]\{display:none\}/);
+ const events={},attrs={},calls=[];let observer,button,focused=false,reduced=true;
+ const heading={hasAttribute:()=>false,setAttribute(k,v){assert.equal(k,'tabindex');assert.equal(v,'-1')},focus(o){assert.equal(o.preventScroll,true);focused=true}};
+ const doc={documentElement:{lang:'es'},body:{append(b){button=b}},createElement(){return {setAttribute(k,v){attrs[k]=v},addEventListener(k,v){events[k]=v}}},querySelector(){return heading}};
+ const win={scrollY:0,addEventListener(k,v){events[k]=v},matchMedia(){return {matches:reduced}},scrollTo(o){calls.push(o);this.scrollY=o.top;events.scroll()}};
+ vm.runInNewContext(source,{document:doc,window:win,MutationObserver:class{constructor(fn){observer=fn}observe(){}}});
+ assert.equal(button.hidden,true);assert.equal(attrs['aria-label'],'Volver arriba');
+ win.scrollY=399;events.scroll();assert.equal(button.hidden,true);
+ win.scrollY=400;events.scroll();assert.equal(button.hidden,false);
+ doc.documentElement.lang='en';observer();assert.equal(attrs['aria-label'],'Back to top');
+ events.click();assert.equal(calls[0].behavior,'instant');assert.equal(button.hidden,true);assert.equal(focused,true);
+ reduced=false;win.scrollY=500;events.pageshow();assert.equal(button.hidden,false);events.click();assert.equal(calls[1].behavior,'smooth');
+});
