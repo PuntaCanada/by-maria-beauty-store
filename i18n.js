@@ -18,7 +18,7 @@ function refresh(){
  const nodes=[];
  while(walker.nextNode())nodes.push(walker.currentNode);
  for(const node of nodes){
-  if(!node.parentElement||/^(SCRIPT|STYLE|NOSCRIPT|TEXTAREA|SVG)$/i.test(node.parentElement.tagName)||node.parentElement.closest('svg'))continue;
+  if(!node.parentElement||/^(SCRIPT|STYLE|NOSCRIPT|TEXTAREA|SVG)$/i.test(node.parentElement.tagName)||node.parentElement.closest('svg')||node.parentElement.closest('[data-save-website-ui]'))continue;
   const current=node.nodeValue;
   let original=originals.get(node);
   if(!original||(current!==original.es&&current!==original.en)){
@@ -29,7 +29,7 @@ function refresh(){
  }
  const title=document.querySelector('title');
  if(title)title.textContent=language==='en'?'Makeup in Higüey | By María Beauty & Store':'Maquillaje en Higüey | By María Beauty & Store';
- document.documentElement.lang=language;
+ if(document.documentElement.lang!==language)document.documentElement.lang=language;
  const partners=document.querySelector('#partners-link');
  if(partners)partners.setAttribute('href',language==='en'?'/en/partners.html':'/partners.html');
  for(const btn of document.querySelectorAll('[data-lang]')){

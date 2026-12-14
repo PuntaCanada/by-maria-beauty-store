@@ -1,0 +1,17 @@
+/* Same rose palette, opposite the existing WhatsApp button. */
+.save-heart{position:fixed;left:calc(18px + env(safe-area-inset-left,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:998;display:grid;place-items:center;width:56px;height:56px;padding:0;border:2px solid #fff;border-radius:50%;background:#f9e8e6;color:#71363b;box-shadow:0 6px 22px #71363b38;cursor:pointer}
+.save-heart svg{width:29px;height:29px}
+.save-heart:focus-visible,.save-dialog button:focus-visible,.save-link:focus-visible{outline:3px solid #b1773b;outline-offset:3px}
+.save-dialog{box-sizing:border-box;width:min(92vw,440px);max-height:85dvh;overflow:auto;padding:0;border:1px solid #efdcda;border-radius:24px;background:#fffcfa;color:#452c2d;box-shadow:0 15px 70px #452c2d40;font:16px/1.6 'DM Sans',Arial,sans-serif;z-index:1100}
+.save-dialog::backdrop{background:#452c2d60}
+.save-inner{padding:24px;display:grid;gap:12px}
+.save-inner h2{margin:0;color:#71363b;font:500 30px/1.2 'Playfair Display',Georgia,serif}
+.save-inner p{margin:0;color:#725e5b;font-size:14px}
+.save-guide{padding:14px;border:1px solid #efdcda;border-radius:14px;background:#fdf1ef}
+.save-inner button{min-height:44px;padding:9px 16px;border:1px solid #e6c2bf;border-radius:99px;background:white;color:#71363b;font:700 14px/1.4 'DM Sans',Arial,sans-serif;cursor:pointer}
+.save-inner .save-close{justify-self:end}
+.save-inner .save-install{background:#71363b;color:white}
+.save-link{width:100%;padding:10px;border:1px solid #e6c2bf;border-radius:8px;font-size:16px}
+.save-inner [hidden]{display:none}
+.save-status:empty{display:none}
+@media(max-width:650px){.save-heart{left:calc(14px + env(safe-area-inset-left,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px));width:50px;height:50px}.save-heart svg{width:26px;height:26px}.save-inner{padding:18px}}
