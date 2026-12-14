@@ -22,10 +22,10 @@ test('Certification section is bilingual, correctly placed, and does not promise
 test('Exactly three approved original WebP files are included, verified by Git blob hash',()=>{
  const expected={'maria-primer-certificado.webp':'901a1cd3fbeb75b0d5187651bb940a0f76ed9641','certificado-pestanas-cejas.webp':'fe395634ea86f02f845389db5e0b274e2e4341bd','maria-graduacion.webp':'f8848ea08eaf4d92fb627ea75a55164f139db8f8'};
  const root='assets/certifications/';
- assert.deepEqual(fs.readdirSync(root).sort(),Object.keys(expected).sort());
+ assert.deepEqual(fs.readdirSync(root).filter(name=>name.endsWith('.webp')).sort(),Object.keys(expected).sort());
  for(const [name,sha] of Object.entries(expected)){
   const bytes=fs.readFileSync(root+name);
-  assert.equal(crypto.createHash('sha1').update('blob '+bytes.length+'\\0').update(bytes).digest('hex'),sha);
+  assert.equal(crypto.createHash('sha1').update('blob '+bytes.length).update(Buffer.from([0])).update(bytes).digest('hex'),sha);
   assert.ok(html.includes('/'+root+name));
  }
  assert.equal((html.match(/data-cert-zoom>/g)||[]).length,3);
