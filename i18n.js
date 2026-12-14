@@ -18,7 +18,7 @@ function refresh(){
  const nodes=[];
  while(walker.nextNode())nodes.push(walker.currentNode);
  for(const node of nodes){
-  if(!node.parentElement||/^(SCRIPT|STYLE|NOSCRIPT|TEXTAREA|SVG)$/i.test(node.parentElement.tagName)||node.parentElement.closest('svg'))continue;
+  if(!node.parentElement||/^(SCRIPT|STYLE|NOSCRIPT|TEXTAREA|SVG)$/i.test(node.parentElement.tagName)||node.parentElement.closest('svg')||node.parentElement.closest('[data-save-website-ui]'))continue;
   const current=node.nodeValue;
   let original=originals.get(node);
   if(!original||(current!==original.es&&current!==original.en)){
