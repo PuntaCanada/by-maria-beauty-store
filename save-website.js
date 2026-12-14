@@ -55,7 +55,8 @@ copy.addEventListener('click',async()=>{
  try{await navigator.clipboard.writeText(url);link.hidden=true;setStatus('copied')}
  catch(_){link.hidden=false;link.focus();link.select();setStatus('manual')}
 });
-new MutationObserver(render).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+let renderedLanguage=language();
+new MutationObserver(()=>{const next=language();if(next===renderedLanguage)return;renderedLanguage=next;render()}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 window.matchMedia('(display-mode: standalone)').addEventListener?.('change',render);
 render();
 })();

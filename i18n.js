@@ -29,7 +29,7 @@ function refresh(){
  }
  const title=document.querySelector('title');
  if(title)title.textContent=language==='en'?'Makeup in Higüey | By María Beauty & Store':'Maquillaje en Higüey | By María Beauty & Store';
- document.documentElement.lang=language;
+ if(document.documentElement.lang!==language)document.documentElement.lang=language;
  const partners=document.querySelector('#partners-link');
  if(partners)partners.setAttribute('href',language==='en'?'/en/partners.html':'/partners.html');
  for(const btn of document.querySelectorAll('[data-lang]')){

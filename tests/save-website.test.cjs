@@ -38,7 +38,7 @@ test('Device instructions, explicit opening and bilingual labels',()=>{
   const m=mock(p,ua,t);
   assert.equal(m.dialog.open,false);assert.ok(m.els['.save-guide'].textContent.includes(expected));
   m.els['.save-heart'].events.click();assert.equal(m.dialog.open,true);
-  m.d.documentElement.lang='en';m.observer();assert.equal(m.els['.save-heart'].title,'Save website');assert.equal(m.els['.save-close'].textContent,'Close');
+  m.d.documentElement.lang='en';m.observer();m.observer();assert.equal(m.els['.save-heart'].title,'Save website');assert.equal(m.els['.save-close'].textContent,'Close');
   m.els['.save-close'].events.click();assert.equal(m.dialog.open,false);
  }
 });
