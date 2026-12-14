@@ -1,0 +1,31 @@
+/* Certification cards use the homepage palette and keep original photo framing. */
+.certifications{background:var(--paper)}
+.certifications .section-title p{color:var(--muted);margin:14px auto 0}
+.cert-list{display:grid;gap:28px}
+.cert-card{display:grid;grid-template-columns:minmax(0,0.82fr) minmax(0,1.18fr);gap:clamp(22px,4vw,48px);background:#fff;border:1px solid var(--line);border-radius:24px;padding:clamp(16px,3vw,34px);box-shadow:var(--shadow);align-items:start}
+.cert-copy h3,.cert-future h3{font:500 clamp(26px,3vw,36px)/1.22 'Playfair Display',Georgia,serif;color:var(--berry);margin:0 0 12px}
+.cert-copy .eyebrow{margin-bottom:10px}
+.cert-copy p{color:var(--muted);margin:10px 0}
+.cert-copy .cert-school{font-weight:700;color:var(--berry)}
+.cert-copy .cert-completed,.cert-completed{display:inline-block;background:var(--soft);border:1px solid var(--line);color:var(--berry);border-radius:99px;padding:4px 12px;font-size:13px;font-weight:700}
+.cert-photo{margin:0;min-width:0}
+.cert-zoom{display:block;background:var(--soft);border:1px solid var(--line);border-radius:16px;overflow:hidden;cursor:zoom-in}
+.cert-zoom img{width:100%;height:auto;object-fit:contain}
+.cert-photo figcaption{font-size:13px;color:var(--muted);margin-top:8px;text-align:center}
+.cert-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:22px;align-items:start}
+.cert-gallery .cert-zoom{display:grid;place-items:center;aspect-ratio:4/3}
+.cert-gallery .cert-zoom img{width:100%;height:100%;max-height:100%;object-fit:contain}
+.cert-lightbox{width:min(94vw,900px);max-width:94vw;max-height:94dvh;padding:14px;border:1px solid var(--line);border-radius:18px;background:var(--paper);color:var(--ink);overflow:auto}
+.cert-lightbox::backdrop{background:rgba(35,21,24,.82)}
+.cert-lightbox-inner{display:grid;gap:10px;justify-items:center}
+.cert-close{justify-self:end;min-height:44px;padding:8px 18px;border-radius:99px;border:1px solid var(--line);color:var(--berry);background:white;cursor:pointer}
+.cert-lightbox img{max-width:100%;max-height:72dvh;width:auto;height:auto;object-fit:contain}
+.cert-lightbox p{margin:0;text-align:center;font-size:14px}
+.cert-future{margin-top:26px;padding:clamp(18px,3vw,30px);text-align:center;background:#fff;border:1px solid var(--line);border-radius:22px}
+.cert-future p{color:var(--muted)}
+.cert-future-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cert-future-grid h4{margin:6px 0;color:var(--berry)}
+.cert-inquiry{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:99px;color:var(--berry);font-weight:700}
+@media(min-width:901px){.topbar .nav{gap:12px}.topbar .nav-links{gap:17px}}
+@media(max-width:700px){.cert-card{grid-template-columns:minmax(0,1fr)}.cert-card>.cert-photo{max-width:360px;justify-self:center;width:100%}.cert-future-grid{grid-template-columns:1fr}.topbar .nav-links a.cert-nav{display:inline-flex;min-height:44px;align-items:center;justify-content:center;padding:8px 12px;border-radius:22px;background:#fff4f2}.topbar .nav-links{flex-wrap:wrap}}
+@media(max-width:380px){.topbar .nav-links a.cert-nav{flex:1 1 105px}#certificaciones{scroll-margin-top:185px}}
