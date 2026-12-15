@@ -1,0 +1,3 @@
+# Shop maintenance
+
+The public catalog is deliberately empty at launch. Add only physically available, verified new merchandise to shop-products.json. Every record requires a unique four-digit string id (0001–9999, never recycle), name and description objects with es/en strings, positive numeric price in DOP, status available/reserved/sold, and photos array of local /assets/... image paths. Only public retail data belongs here: never include costs, customer details or internal accounting. Product deep links: /tienda?id=0001 or /en/shop?id=0001. Reserved/sold items have no inquiry button. Upload actual photos before listing. Keep sold records if direct links should remain valid. No checkout or payment collection.
