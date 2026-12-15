@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "id": "0001",
+    "name": {
+      "es": "Peluca ondulada – negro y rojo vino",
+      "en": "Wavy wig – black and wine red"
+    },
+    "description": {
+      "es": "Ondas largas con raíz oscura y tonos rojo vino. Modelo de nuestra próxima colección.",
+      "en": "Long waves with dark roots and wine-red tones. A model from our upcoming collection."
+    },
+    "price": null,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/peluca-0001-frente.webp",
+      "/assets/peluca-0001-atras.webp"
+    ]
+  }
+]
