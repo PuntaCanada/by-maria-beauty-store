@@ -15,6 +15,11 @@
     "photos": [
       "/assets/peluca-0001-frente.webp",
       "/assets/peluca-0001-atras.webp"
-    ]
+    ],
+    "category": "wigs",
+    "color": {
+      "es": "Negro / borgoña",
+      "en": "Black / burgundy"
+    }
   }
 ]
