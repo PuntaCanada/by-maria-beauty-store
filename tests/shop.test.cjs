@@ -137,7 +137,7 @@ for(const lang of ['es','en']){
   const top=products.filter(p=>p.model==='M0004'&&p.color.en==='White');assert.equal(top.length,2);
   assert.equal(top.map(p=>p.id+':'+p.size).join(','),'0004:S,0005:M');
   for(const p of top){assert.equal(p.price,700);assert.equal(p.status,'ordered');assert.equal(p.preview,true);assert.equal(p.photos.length,6);assert.equal(p.category,'clothing');assert.equal(new Set(p.photos).size,6)}
-  const home=await render(lang,products);assert.equal(home.categoryGrid.children[1].tagName,'a');assert.ok(home.categoryGrid.children[1].href.endsWith('?category=clothing'));assert.equal(home.categoryGrid.children[1].children[0].src,top[0].photos[0]);assert.equal(home.categoryGrid.children[0].children[0].src,'/assets/category-pelucas.webp');
+  const home=await render(lang,products);assert.equal(home.categoryGrid.children[1].tagName,'a');assert.ok(home.categoryGrid.children[1].href.endsWith('?category=clothing'));assert.equal(home.categoryGrid.children[1].children[0].src,top[0].photos[2]);assert.equal(home.categoryGrid.children[0].children[0].src,'/assets/category-pelucas.webp');
   const store={};const clothes=await render(lang,products.filter(p=>p.model!=='M0004'||p.color.en==='White'),'?category=clothing',{store});assert.equal(clothes.catalog.children.length,1);assert.ok(clothes.overview.hidden);assert.ok(clothes.switcher.href.endsWith('?category=clothing'));
   for(const [i,p] of top.entries()){
    const c=clothes.catalog.children[0];if(i)walk(c).find(x=>x.className.startsWith('variant-option')&&x.textContent===p.size).fire('click');const nodes=walk(c);assert.equal(c.id,'product-'+p.id);assert.ok(nodes.some(x=>x.textContent===(lang==='en'?'COMING SOON':'PRÓXIMAMENTE')));assert.ok(nodes.some(x=>x.textContent==='RD$ 700'));assert.ok(nodes.some(x=>x.textContent.includes((lang==='en'?'Size: ':'Talla: ')+p.size)));assert.ok(!nodes.some(x=>/0 units available|0 unidades disponibles/.test(x.textContent)));
@@ -264,5 +264,20 @@ for(const lang of ['es','en']){
    assert.ok(decodeURIComponent(wa.href).endsWith('?id='+p.id));
    assert.doesNotMatch(decodeURIComponent(wa.href),/RD\$/);
   }
+ });
+}
+
+for(const lang of ['es','en']){
+ test(lang+' clothing category prefers existing worn front photo, falls back without it, and preserves gallery',async()=>{
+  const units=products.filter(p=>p.model==='M0004');
+  const white=units[0], lilac=units.find(p=>p.id==='0006');
+  for(const p of [white,lilac]){
+   const home=await render(lang,[base,p]);assert.equal(home.categoryGrid.children[1].children[0].src,p.photos[2]);
+   const detail=await render(lang,[base,p],'?id='+p.id);assert.equal(walk(detail.catalog).find(x=>x.className==='photo-open').children[0].src,p.photos[0]);
+   const noWorn={...p,photos:p.photos.filter(x=>!x.endsWith('-modelo-frente.webp'))};
+   const fallback=await render(lang,[base,noWorn]);assert.equal(fallback.categoryGrid.children[1].children[0].src,p.photos[0]);
+  }
+  const empty=await render(lang,[base]);assert.equal(empty.categoryGrid.children[1].children[0].src,'/assets/category-clothing.svg');
+  assert.equal(empty.categoryGrid.children[0].children[0].src,'/assets/category-pelucas.webp');
  });
 }
