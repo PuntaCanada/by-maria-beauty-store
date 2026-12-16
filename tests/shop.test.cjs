@@ -71,3 +71,19 @@ for(const lang of ['es','en']){
   const future=await render(lang,fixtures,'?category=beauty');assert.ok(future.catalog.hidden&&future.overview.hidden);assert.equal(future.results.textContent,lang==='en'?'Coming soon':'Próximamente');assert.ok(!future.notice.hidden);
  });
 }
+
+for(const lang of ['es','en']){
+ test(lang+' large upcoming ribbons only on empty categories; automatically removed on first listing',async()=>{
+  const home=await render(lang,products);
+  const tiles=home.categoryGrid.children;
+  assert.equal(tiles.length,4);assert.ok(!walk(tiles[0]).some(x=>x.className==='category-ribbon'));
+  for(const tile of tiles.slice(1)){
+   const ribbon=walk(tile).find(x=>x.className==='category-ribbon');
+   assert.ok(ribbon);assert.equal(ribbon.textContent,lang==='en'?'COMING SOON':'PRÓXIMAMENTE');assert.equal(ribbon.attributes['aria-hidden'],'true');assert.equal(tile.tagName,'div');
+  }
+  const expanded=await render(lang,fixtures);
+  const clothing=expanded.categoryGrid.children[1];
+  assert.equal(clothing.tagName,'a');assert.ok(!walk(clothing).some(x=>x.className==='category-ribbon'));assert.equal(clothing.href,(lang==='en'?'/en/shop':'/tienda')+'?category=clothing');
+  const css=fs.readFileSync('shop.css','utf8');assert.match(css,/\.category-ribbon\{position:absolute/);assert.match(css,/background:#634c30;color:#fff;font-size:clamp\(14px,2\.7vw,21px\)/);
+ });
+}

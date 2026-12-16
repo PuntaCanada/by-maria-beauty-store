@@ -60,7 +60,9 @@ function renderCategories(items){
   const picture=el('img');picture.src=collection[0]?.photos[0]||categoryArt[key];picture.alt='';picture.width=640;picture.height=400;picture.loading='lazy';picture.decoding='async';
   const info=el('div',undefined,'category-info');info.append(el('h3',name),el('p',collection.length?(collection.length===1?t('1 producto','1 product'):collection.length+' '+t('productos','products')):t('Próximamente','Coming soon')));
   if(collection.length)info.append(el('span',t('Ver colección ›','View collection ›'),'category-action'));
-  tile.append(picture,info);categoryGrid.append(tile);
+  tile.append(picture,info);
+  if(!collection.length){const ribbon=el('span',t('PRÓXIMAMENTE','COMING SOON'),'category-ribbon');ribbon.setAttribute('aria-hidden','true');tile.append(ribbon)}
+  categoryGrid.append(tile);
  }
  overview.hidden=false;
 }
@@ -96,7 +98,7 @@ function renderShop(items){
  }
  draw();
 }
-fetch('/shop-products.json?v=20261216-04',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()}).then(data=>{
+fetch('/shop-products.json?v=20261216-05',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()}).then(data=>{
  if(!Array.isArray(data)||data.some(p=>!valid(p))||new Set(data.map(p=>p.id)).size!==data.length)throw Error('invalid catalog');
  const visible=data.filter(p=>p.hidden!==true),target=visible.find(p=>p.id===id);
  const sameVariant=(a,b)=>a.model&&a.model===b.model&&category(a)===category(b)&&condition(a)===condition(b)&&(a.size||'')===(b.size||'')&&(a.color?.es||'')===(b.color?.es||'')&&(a.color?.en||'')===(b.color?.en||'');
