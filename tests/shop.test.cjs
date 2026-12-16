@@ -10,13 +10,15 @@ class E{
  setAttribute(k,v){this.attributes[k]=v} addEventListener(k,v){this.handlers[k]=v} focus(){this.focused=true} showModal(){this.open=true} close(){this.open=false;this.handlers.close?.()} fire(k,e={}){this.handlers[k]?.(e)}
 }
 const walk=e=>[e,...e.children.flatMap(walk)];
-async function render(lang,data,query=''){
- const nodes={};for(const id of ['shop-catalog','shop-empty','shop-notice','shop-filters','shop-results','shop-categories','category-grid','category-all'])nodes['#'+id]=new E('section');nodes['#shop-empty'].hidden=false;nodes['.intro h1']=new E('h1');
+async function render(lang,data,query='',options={}){
+ const nodes={};for(const id of ['shop-catalog','shop-empty','shop-notice','shop-filters','shop-results','shop-categories','category-grid','category-all','shop-favorites-link','favorite-notice','shop-demand-consent','shop-demand-opt-in'])nodes['#'+id]=new E('section');nodes['#shop-empty'].hidden=false;nodes['.intro h1']=new E('h1');
  const switcher=new E('a');switcher.href=lang==='en'?'/tienda':'/en/shop';switcher.dataset.language=lang==='en'?'es':'en';nodes['[data-language]']=switcher;
  const document={documentElement:{lang},querySelector:s=>nodes[s],createElement:t=>new E(t),createTextNode:t=>{const e=new E('#text');e.textContent=t;return e}};
- vm.runInNewContext(source,{document,location:{search:query},fetch:async(url,opt)=>{assert.match(url,/^\/shop-products\.json\?v=/);assert.equal(opt.cache,'no-store');return {ok:true,json:async()=>data}},localStorage:{setItem(){}},URLSearchParams,Intl});
+ const store=options.store||{};const events=[];
+ const script=options.analytics?source.replace('const demandAnalyticsEnabled=false','const demandAnalyticsEnabled=true'):source;
+ vm.runInNewContext(script,{document,location:{search:query},fetch:async(url,opt)=>{assert.match(url,/^\/shop-products\.json\?v=/);assert.equal(opt.cache,'no-store');return {ok:true,json:async()=>data}},localStorage:{getItem:k=>store[k]??null,setItem:(k,v)=>{if(options.blockStorage)throw Error('blocked');store[k]=v}},navigator:{doNotTrack:options.dnt?'1':'0'},window:{umami:{track:(name,data)=>{events.push({name,data});return Promise.resolve()}}},URLSearchParams,Intl});
  for(let n=0;n<20;n++)await Promise.resolve();
- return {catalog:nodes['#shop-catalog'],empty:nodes['#shop-empty'],notice:nodes['#shop-notice'],filters:nodes['#shop-filters'],results:nodes['#shop-results'],switcher,overview:nodes['#shop-categories'],categoryGrid:nodes['#category-grid'],heading:nodes['.intro h1']};
+ return {catalog:nodes['#shop-catalog'],empty:nodes['#shop-empty'],notice:nodes['#shop-notice'],filters:nodes['#shop-filters'],results:nodes['#shop-results'],switcher,overview:nodes['#shop-categories'],categoryGrid:nodes['#category-grid'],heading:nodes['.intro h1'],favoriteNav:nodes['#shop-favorites-link'],favoriteNotice:nodes['#favorite-notice'],events,store};
 }
 const base=products.find(x=>x.id==='0001');
 const variant=(id,size,color,price,status='available')=>({...base,id,model:'fixture',category:'clothing',size,color:{es:color==='black'?'Negro':'Blanco',en:color==='black'?'Black':'White'},price,status,preview:status==='ordered',name:{es:'Camiseta de prueba',en:'Test shirt'}});
@@ -102,5 +104,30 @@ for(const lang of ['es','en']){
   }
   const page=await render(lang,[next],'?category=wigs');
   assert.ok(page.overview.hidden);assert.ok(walk(page.catalog).some(x=>x.src===next.photos[0]));
+ });
+}
+
+for(const lang of ['es','en']){
+ test(lang+' persistent favorites, independent sold status, removal and privacy',async()=>{
+  const store={};const page=await render(lang,products,'',{store});
+  const heart=walk(page.catalog).find(x=>x.className==='product-favorite');
+  assert.equal(heart.attributes['aria-pressed'],'false');heart.fire('click');assert.equal(heart.attributes['aria-pressed'],'true');assert.equal(store['by-maria-product-favorites-v1'],'["0001"]');assert.ok(page.favoriteNav.textContent.endsWith('(1)'));assert.equal(page.events.length,0);
+  const sold={...base,status:'sold',preview:false};
+  const next=await render(lang,[sold,...fixtures.slice(1)],'?favorites=1',{store});
+  assert.equal(next.heading.textContent,lang==='en'?'My favorites':'Mis favoritos');assert.ok(next.switcher.href.endsWith('?favorites=1'));assert.ok(next.overview.hidden);assert.equal(next.catalog.children.length,1);
+  assert.ok(walk(next.catalog).some(x=>x.textContent===(lang==='en'?'SOLD OUT':'AGOTADO')));
+  const wa=walk(next.catalog).find(x=>x.className==='cta whatsapp-cta');assert.ok(wa.href.includes('wa.me/'));assert.ok(wa.children.some(x=>x.src==='/assets/whatsapp-icon.svg'));assert.equal(wa.dataset.umamiEventProduct,'0001');wa.fire('click');assert.equal(next.events.length,0);
+  walk(next.catalog).find(x=>x.className==='product-favorite').fire('click');assert.ok(next.catalog.hidden);assert.equal(store['by-maria-product-favorites-v1'],'[]');
+  const blocked=await render(lang,products,'',{blockStorage:true});walk(blocked.catalog).find(x=>x.className==='product-favorite').fire('click');assert.ok(!blocked.favoriteNotice.hidden);
+  const sort=await render(lang,[sold,...fixtures.slice(1)]);const price=walk(sort.filters).find(x=>x.id==='filter-price');for(const order of ['asc','desc']){price.value=order;price.fire('change');assert.equal(sort.catalog.children.at(-1).id,'product-0001')}
+ });
+ test(lang+' demand events are owner-gated, opt-in and respect DNT',async()=>{
+  const store={'by-maria-shop-analytics-v1':'yes'};const sold={...base,status:'sold',preview:false};
+  for(const opts of [{store,analytics:false},{store:{},analytics:true},{store,analytics:true,dnt:true}]){
+   const m=await render(lang,[sold],'?id=0001',opts);walk(m.catalog).find(x=>x.className==='product-favorite').fire('click');walk(m.catalog).find(x=>x.className==='cta whatsapp-cta').fire('click');assert.equal(m.events.length,0);
+  }
+  const m=await render(lang,[sold],'?id=0001',{store:{'by-maria-shop-analytics-v1':'yes'},analytics:true});
+  const b=walk(m.catalog).find(x=>x.className==='product-favorite');b.fire('click');b.fire('click');walk(m.catalog).find(x=>x.className==='cta whatsapp-cta').fire('click');
+  assert.equal(m.events.map(e=>e.name).join(','),'shop-product-view,shop-favorite-add,shop-favorite-remove,shop-restock-interest');for(const e of m.events){assert.equal(JSON.stringify(e.data),'{"product":"0001"}')}
  });
 }
