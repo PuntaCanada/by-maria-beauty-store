@@ -191,7 +191,7 @@ for(const lang of ['es','en']){
   const path=lang==='en'?'/en/shop':'/tienda',back=lang==='en'?'← Back to shop':'← Volver a la tienda';
   const home=await render(lang,products);
   assert.equal(home.shopNav.attributes['aria-current'],'page');assert.ok(home.crumbs.hidden);
-  for(const [query,current] of [['?category=clothing',lang==='en'?'Clothing':'Ropa'],['?category=beauty',lang==='en'?'Beauty products':'Productos de belleza'],['?favorites=1',lang==='en'?'My favorites':'Mis favoritos'],['?id=9999',lang==='en'?'Item':'Artículo']]){
+  for(const [query,current] of [['?category=clothing',lang==='en'?'Clothing':'Ropa'],['?category=beauty',lang==='en'?'Makeup & Beauty':'Maquillaje y belleza'],['?favorites=1',lang==='en'?'My favorites':'Mis favoritos'],['?id=9999',lang==='en'?'Item':'Artículo']]){
    const page=await render(lang,products,query);const button=walk(page.notice).find(x=>x.className==='shop-back');
    assert.equal(button.href,path);assert.equal(button.textContent,back);assert.ok(!page.crumbs.hidden);assert.equal(page.crumbs.children[0].href,path);assert.equal(page.crumbs.children.at(-1).textContent,current);assert.equal(page.crumbs.children.at(-1).attributes['aria-current'],'page');assert.equal(page.shopNav.attributes['aria-current'],undefined);
   }
@@ -215,7 +215,8 @@ for(const lang of ['es','en']){
    assert.equal(wa.dataset.umamiEventProduct,p.id);
    if(p.size)assert.ok(message.includes((lang==='en'?'Size: ':'Talla: ')+p.size));
    if(p.color)assert.ok(message.includes('Color: '+p.color[lang]));
-   assert.ok(message.includes((lang==='en'?'Listed price: RD$ ':'Precio anunciado: RD$ ')+new Intl.NumberFormat(lang==='en'?'en-US':'es-DO',{maximumFractionDigits:2}).format(p.price)));
+   if(p.price===null||p.status==='sold')assert.doesNotMatch(message,/RD\$/);
+   else assert.ok(message.includes((lang==='en'?'Listed price: RD$ ':'Precio anunciado: RD$ ')+new Intl.NumberFormat(lang==='en'?'en-US':'es-DO',{maximumFractionDigits:2}).format(p.price)));
    assert.doesNotMatch(message,/temu\.com|_apprev|20261216-/);
   }
   const m=await render(lang,products,'?category=clothing');
@@ -239,6 +240,29 @@ for(const lang of ['es','en']){
    if(status==='sold')assert.ok(message.includes(lang==='en'?'Will it be available again':'¿Volverá a estar disponible'));
    if(status==='ordered')assert.ok(message.includes(lang==='en'?'when it arrives':'cuando llegue'));
    if(status==='reserved')assert.ok(message.includes(lang==='en'?'if it becomes available again':'si vuelve a estar disponible'));
+  }
+ });
+}
+
+
+for(const lang of ['es','en']){
+ test(lang+' ordered eyelashes: one card, ten exact unit links and no quote',async()=>{
+  const units=products.filter(p=>p.model==='M0005');
+  assert.equal(units.length,10);
+  const home=await render(lang,products);
+  assert.equal(home.categoryGrid.children[3].tagName,'a');
+  assert.ok(home.categoryGrid.children[3].href.endsWith('?category=beauty'));
+  const category=await render(lang,products,'?category=beauty');
+  assert.equal(category.catalog.children.length,1);
+  assert.equal(category.catalog.children[0].id,'product-0008');
+  for(const p of units){
+   assert.equal(p.price,null);assert.equal(p.status,'ordered');
+   assert.equal(p.photos.length,3);
+   const detail=await render(lang,products,'?id='+p.id);
+   assert.equal(detail.catalog.children[0].id,'product-'+p.id);
+   const wa=walk(detail.catalog).find(x=>x.className==='cta whatsapp-cta');
+   assert.ok(decodeURIComponent(wa.href).endsWith('?id='+p.id));
+   assert.doesNotMatch(decodeURIComponent(wa.href),/RD\$/);
   }
  });
 }

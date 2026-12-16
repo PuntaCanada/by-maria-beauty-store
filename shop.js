@@ -41,7 +41,7 @@ function favoriteButton(p,onChange){
 function whatsappIcon(){const img=el('img');img.className='whatsapp-icon';img.src='/assets/whatsapp-icon.svg';img.alt='';img.width=24;img.height=24;return img}
 
 const localized=v=>v&&typeof v.es==='string'&&v.es.trim()&&typeof v.en==='string'&&v.en.trim();
-const categories={wigs:t('Pelucas','Wigs'),clothing:t('Ropa','Clothing'),accessories:t('Accesorios','Accessories'),beauty:t('Productos de belleza','Beauty products')};
+const categories={wigs:t('Pelucas','Wigs'),clothing:t('Ropa','Clothing'),accessories:t('Accesorios','Accessories'),beauty:t('Maquillaje y belleza','Makeup & Beauty')};
 const category=p=>p.category||'wigs';
 const conditions={new:t('Nuevo','New'),like_new:t('Como nuevo','Like new'),used:t('Usado','Used')};
 const condition=p=>p.condition||'new';
@@ -59,7 +59,7 @@ function breadcrumbs(section,target){
  crumbs.replaceChildren(...parts);crumbs.hidden=false;
 }
 if(!id&&!favoritesPage&&!Object.hasOwn(categories,requestedCategory))shopNav.setAttribute('aria-current','page');
-function group(items){const groups=new Map();for(const p of items){const key=p.model?'model:'+JSON.stringify([p.model,category(p),condition(p),p.size||'',p.color?.es||'',p.color?.en||'']):'item:'+p.id;const a=groups.get(key)||[];a.push(p);groups.set(key,a)}return [...groups.values()].map(units=>{const available=units.filter(p=>p.status==='available'),reserved=units.filter(p=>p.status==='reserved');const ordered=units.filter(p=>p.status==='ordered');const candidates=available.length?available:reserved.length?reserved:ordered.length?ordered:units;const p=candidates.slice().sort((a,b)=>a.price-b.price||a.id.localeCompare(b.id))[0];return {...p,count:available.length,unitIds:units.map(u=>u.id),maxPrice:Math.max(...candidates.map(u=>u.price??0)),status:available.length?'available':reserved.length?'reserved':ordered.length?'ordered':'sold'}})}
+function group(items){const groups=new Map();for(const p of items){const key=p.model?'model:'+JSON.stringify([p.model,category(p),condition(p),p.size||'',p.color?.es||'',p.color?.en||'']):'item:'+p.id;const a=groups.get(key)||[];a.push(p);groups.set(key,a)}return [...groups.values()].map(units=>{const available=units.filter(p=>p.status==='available'),reserved=units.filter(p=>p.status==='reserved');const ordered=units.filter(p=>p.status==='ordered');const candidates=available.length?available:reserved.length?reserved:ordered.length?ordered:units;const representative=candidates.slice().sort((a,b)=>a.price-b.price||a.id.localeCompare(b.id))[0];const p=candidates.find(u=>u.id===id&&u.price===representative.price)||representative;return {...p,count:available.length,unitIds:units.map(u=>u.id),maxPrice:Math.max(...candidates.map(u=>u.price??0)),status:available.length?'available':reserved.length?'reserved':ordered.length?'ordered':'sold'}})}
 // Group physical units by exact variant, then variants by editorial model.
 const modelKey=p=>p.model?'model:'+JSON.stringify([p.model,category(p),condition(p)]):'item:'+p.id;
 const colorKey=p=>JSON.stringify([p.color?.es||'',p.color?.en||'']);
@@ -210,7 +210,7 @@ function renderShop(items){
  }
  draw();
 }
-fetch('/shop-products.json?v=20261216-13',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()}).then(data=>{
+fetch('/shop-products.json?v=20261216-14',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()}).then(data=>{
  if(!Array.isArray(data)||data.some(p=>!valid(p))||new Set(data.map(p=>p.id)).size!==data.length)throw Error('invalid catalog');
  const visible=data.filter(p=>p.hidden!==true),target=visible.find(p=>p.id===id);
  const sameModel=(a,b)=>modelKey(a)===modelKey(b);
