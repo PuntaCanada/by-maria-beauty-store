@@ -1,0 +1,71 @@
+/
+  Cache-Control: no-store
+
+/index
+  Cache-Control: no-store
+
+/index.html
+  Cache-Control: no-store
+
+/tienda
+  Cache-Control: no-store
+
+/tienda/
+  Cache-Control: no-store
+
+/tienda.html
+  Cache-Control: no-store
+
+/en/shop
+  Cache-Control: no-store
+
+/en/shop/
+  Cache-Control: no-store
+
+/en/shop.html
+  Cache-Control: no-store
+
+/trenzas
+  Cache-Control: no-store
+
+/trenzas/
+  Cache-Control: no-store
+
+/trenzas.html
+  Cache-Control: no-store
+
+/partners
+  Cache-Control: no-store
+
+/partners/
+  Cache-Control: no-store
+
+/partners.html
+  Cache-Control: no-store
+
+/en/partners
+  Cache-Control: no-store
+
+/en/partners/
+  Cache-Control: no-store
+
+/en/partners.html
+  Cache-Control: no-store
+
+/app-version.json
+  Cache-Control: no-store
+
+/shop-products.json
+  Cache-Control: no-store
+
+/manifest.webmanifest
+  Cache-Control: no-store
+
+/*.js
+  Cache-Control: no-cache, must-revalidate
+
+/*.css
+  Cache-Control: no-cache, must-revalidate
+
+/assets/*
+  Cache-Control: public, max-age=0, must-revalidate
