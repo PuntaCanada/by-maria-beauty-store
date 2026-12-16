@@ -202,3 +202,43 @@ for(const lang of ['es','en']){
   const css=fs.readFileSync('shop.css','utf8');assert.match(css,/\.shop-back\{[^}]*min-height:48px/);assert.match(css,/header \.links a\{min-height:44px/);
  });
 }
+
+for(const lang of ['es','en']){
+ test(lang+' permanent absolute WhatsApp link and confirmed price for every actual product',async()=>{
+  const path=lang==='en'?'/en/shop':'/tienda',origin='https://by-maria-beauty-store.pages.dev';
+  for(const p of products.filter(p=>p.hidden!==true)){
+   const page=await render(lang,products,'?id='+p.id);
+   const card=page.catalog.children[0];assert.equal(card.id,'product-'+p.id);
+   const wa=walk(card).find(x=>x.className==='cta whatsapp-cta');
+   const message=decodeURIComponent(wa.href.split('?text=')[1]);
+   assert.equal(message.split('\n').at(-1),origin+path+'?id='+p.id);
+   assert.equal(wa.dataset.umamiEventProduct,p.id);
+   if(p.size)assert.ok(message.includes((lang==='en'?'Size: ':'Talla: ')+p.size));
+   if(p.color)assert.ok(message.includes('Color: '+p.color[lang]));
+   assert.ok(message.includes((lang==='en'?'Listed price: RD$ ':'Precio anunciado: RD$ ')+new Intl.NumberFormat(lang==='en'?'en-US':'es-DO',{maximumFractionDigits:2}).format(p.price)));
+   assert.doesNotMatch(message,/temu\.com|_apprev|20261216-/);
+  }
+  const m=await render(lang,products,'?category=clothing');
+  const card=m.catalog.children[0],option=s=>walk(card).find(x=>x.className.startsWith('variant-option')&&x.textContent===s);
+  option(lang==='en'?'Lilac':'Lila').fire('click');
+  option('M').fire('click');
+  const message=decodeURIComponent(walk(card).find(x=>x.className==='cta whatsapp-cta').href);
+  assert.ok(message.endsWith(origin+path+'?id=0007'));
+ });
+ test(lang+' price policy for available, reserved, upcoming, unknown and sold items',async()=>{
+  const path=lang==='en'?'/en/shop':'/tienda';
+  const label=lang==='en'?'Listed price: RD$ ':'Precio anunciado: RD$ ';
+  for(const [status,price] of [['available',830],['reserved',830],['ordered',830],['ordered',null],['sold',830]]){
+   const item={...base,id:'0180',status,price,preview:status==='ordered'};
+   const page=await render(lang,[item],'?id=0180');
+   const wa=walk(page.catalog).find(x=>x.className==='cta whatsapp-cta');
+   const message=decodeURIComponent(wa.href.split('?text=')[1]);
+   assert.equal(message.split('\n').at(-1),'https://by-maria-beauty-store.pages.dev'+path+'?id=0180');
+   if(status==='sold'||price===null)assert.doesNotMatch(message,/RD\$|830|null/);
+   else assert.ok(message.includes(label+'830'));
+   if(status==='sold')assert.ok(message.includes(lang==='en'?'Will it be available again':'¿Volverá a estar disponible'));
+   if(status==='ordered')assert.ok(message.includes(lang==='en'?'when it arrives':'cuando llegue'));
+   if(status==='reserved')assert.ok(message.includes(lang==='en'?'if it becomes available again':'si vuelve a estar disponible'));
+  }
+ });
+}

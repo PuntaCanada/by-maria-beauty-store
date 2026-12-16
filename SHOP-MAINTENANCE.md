@@ -38,3 +38,6 @@ One card per explicit model ID, category and condition (keep differing condition
 
 ## Shop navigation
 Both language routes have a permanent Shop/Tienda menu link to the collection overview, separate from Home/Inicio. Category, favorite and detail views have a prominent gold Back to shop / Volver a la tienda control and a labeled breadcrumb with current-page semantics. Product breadcrumbs link to the correct category and update with selected variant. Preserve same-language navigation and accessible 44–48px touch targets. No changes to product data, image assets or analytics.
+
+## Permanent links in WhatsApp inquiries
+Every product inquiry includes the selected public unit ID, localized size and color when present, and an absolute canonical shop link on https://by-maria-beauty-store.pages.dev (Spanish /tienda?id=NNNN, English /en/shop?id=NNNN). No release, tracking, supplier or session parameters. Include the current listed DOP price only for non-sold records with a positive confirmed catalog price; never promise a restock price or quote a null price. Retain the status-specific inquiry wording and existing analytics. No automatic messages are sent. Keep sold records visible and unit IDs immutable so shared links continue to work.
