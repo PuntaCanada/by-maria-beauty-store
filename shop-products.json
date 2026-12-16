@@ -22,5 +22,65 @@
       "en": "Black / burgundy"
     },
     "condition": "new"
+  },
+  {
+    "id": "0004",
+    "model": "M0004",
+    "name": {
+      "es": "Top corsé blanco con lazos y flores",
+      "en": "White corset-style top with bows and flowers"
+    },
+    "description": {
+      "es": "Top blanco corto de estilo corsé, con copas sin relleno, parte inferior de malla semitransparente, detalles florales en el escote y tirantes de cinta que se atan en lazos. Imágenes ilustrativas del proveedor. Material exacto y medidas pendientes de comprobación al recibirlo.",
+      "en": "White cropped corset-style top with unpadded cups, a semi-sheer mesh lower section, floral neckline details and ribbon straps tied into bows. Supplier illustrative images. Exact fabric composition and measurements to be checked upon receipt."
+    },
+    "price": null,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/top-M0004-frente.webp",
+      "/assets/top-M0004-atras.webp",
+      "/assets/top-M0004-modelo-frente.webp",
+      "/assets/top-M0004-modelo-atras.webp",
+      "/assets/top-M0004-detalle-1.webp",
+      "/assets/top-M0004-detalle-2.webp"
+    ],
+    "category": "clothing",
+    "size": "S",
+    "color": {
+      "es": "Blanco",
+      "en": "White"
+    },
+    "condition": "new"
+  },
+  {
+    "id": "0005",
+    "model": "M0004",
+    "name": {
+      "es": "Top corsé blanco con lazos y flores",
+      "en": "White corset-style top with bows and flowers"
+    },
+    "description": {
+      "es": "Top blanco corto de estilo corsé, con copas sin relleno, parte inferior de malla semitransparente, detalles florales en el escote y tirantes de cinta que se atan en lazos. Imágenes ilustrativas del proveedor. Material exacto y medidas pendientes de comprobación al recibirlo.",
+      "en": "White cropped corset-style top with unpadded cups, a semi-sheer mesh lower section, floral neckline details and ribbon straps tied into bows. Supplier illustrative images. Exact fabric composition and measurements to be checked upon receipt."
+    },
+    "price": null,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/top-M0004-frente.webp",
+      "/assets/top-M0004-atras.webp",
+      "/assets/top-M0004-modelo-frente.webp",
+      "/assets/top-M0004-modelo-atras.webp",
+      "/assets/top-M0004-detalle-1.webp",
+      "/assets/top-M0004-detalle-2.webp"
+    ],
+    "category": "clothing",
+    "size": "M",
+    "color": {
+      "es": "Blanco",
+      "en": "White"
+    },
+    "condition": "new"
   }
 ]

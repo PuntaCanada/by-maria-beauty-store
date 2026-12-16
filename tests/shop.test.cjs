@@ -25,7 +25,7 @@ const variant=(id,size,color,price,status='available')=>({...base,id,model:'fixt
 const fixtures=[base,variant('0101','S','black',600),variant('0102','M','black',700),variant('0103','S','white',800),variant('0104','M','white',900,'reserved'),{...variant('0105','S','black',600),hidden:true},{...variant('0106','S','black',600),category:'accessories',hidden:true}];
 for(const lang of ['es','en']){
  test(lang+' public preview and gallery',async()=>{
- const actual=await render(lang,products);const text=walk(actual.catalog).map(x=>x.textContent).join(' ');
+ const actual=await render(lang,[base]);const text=walk(actual.catalog).map(x=>x.textContent).join(' ');
  assert.ok(!actual.catalog.hidden);assert.ok(actual.filters.hidden);
  assert.ok(text.includes(base.description[lang]));assert.ok(text.includes('RD$ '+new Intl.NumberFormat(lang==='en'?'en-US':'es-DO',{maximumFractionDigits:2}).format(base.price)));
  assert.ok(text.includes(lang==='en'?'COMING SOON':'PRÓXIMAMENTE'));assert.doesNotMatch(text,/0 units available|0 unidades disponibles/);
@@ -45,7 +45,7 @@ for(const lang of ['es','en']){
 
 for(const lang of ['es','en']){
  test(lang+' editorial tiles, current product condition and category direct link',async()=>{
-  const m=await render(lang,products);assert.equal(m.overview.hidden,false);assert.equal(m.categoryGrid.children.length,4);
+  const m=await render(lang,[base]);assert.equal(m.overview.hidden,false);assert.equal(m.categoryGrid.children.length,4);
   assert.equal(m.categoryGrid.children[0].href,(lang==='en'?'/en/shop':'/tienda')+'?category=wigs');
   assert.equal(m.categoryGrid.children[0].children[0].src,'/assets/category-pelucas.webp');
   for(const tile of m.categoryGrid.children.slice(1)){assert.equal(tile.tagName,'div');assert.ok(tile.className.includes('upcoming'));assert.equal(tile.children[1].children[1].textContent,lang==='en'?'Coming soon':'Próximamente');}
@@ -76,7 +76,7 @@ for(const lang of ['es','en']){
 
 for(const lang of ['es','en']){
  test(lang+' large upcoming ribbons only on empty categories; automatically removed on first listing',async()=>{
-  const home=await render(lang,products);
+  const home=await render(lang,[base]);
   const tiles=home.categoryGrid.children;
   assert.equal(tiles.length,4);assert.ok(!walk(tiles[0]).some(x=>x.className==='category-ribbon'));
   for(const tile of tiles.slice(1)){
@@ -109,7 +109,7 @@ for(const lang of ['es','en']){
 
 for(const lang of ['es','en']){
  test(lang+' persistent favorites, independent sold status, removal and privacy',async()=>{
-  const store={};const page=await render(lang,products,'',{store});
+  const store={};const page=await render(lang,[base],'',{store});
   const heart=walk(page.catalog).find(x=>x.className==='product-favorite');
   assert.equal(heart.attributes['aria-pressed'],'false');heart.fire('click');assert.equal(heart.attributes['aria-pressed'],'true');assert.equal(store['by-maria-product-favorites-v1'],'["0001"]');assert.ok(page.favoriteNav.textContent.endsWith('(1)'));assert.equal(page.events.length,0);
   const sold={...base,status:'sold',preview:false};
@@ -118,7 +118,7 @@ for(const lang of ['es','en']){
   assert.ok(walk(next.catalog).some(x=>x.textContent===(lang==='en'?'SOLD OUT':'AGOTADO')));
   const wa=walk(next.catalog).find(x=>x.className==='cta whatsapp-cta');assert.ok(wa.href.includes('wa.me/'));assert.ok(wa.children.some(x=>x.src==='/assets/whatsapp-icon.svg'));assert.equal(wa.dataset.umamiEventProduct,'0001');wa.fire('click');assert.equal(next.events.length,0);
   walk(next.catalog).find(x=>x.className==='product-favorite').fire('click');assert.ok(next.catalog.hidden);assert.equal(store['by-maria-product-favorites-v1'],'[]');
-  const blocked=await render(lang,products,'',{blockStorage:true});walk(blocked.catalog).find(x=>x.className==='product-favorite').fire('click');assert.ok(!blocked.favoriteNotice.hidden);
+  const blocked=await render(lang,[base],'',{blockStorage:true});walk(blocked.catalog).find(x=>x.className==='product-favorite').fire('click');assert.ok(!blocked.favoriteNotice.hidden);
   const sort=await render(lang,[sold,...fixtures.slice(1)]);const price=walk(sort.filters).find(x=>x.id==='filter-price');for(const order of ['asc','desc']){price.value=order;price.fire('change');assert.equal(sort.catalog.children.at(-1).id,'product-0001')}
  });
  test(lang+' demand events are owner-gated, opt-in and respect DNT',async()=>{
@@ -129,5 +129,24 @@ for(const lang of ['es','en']){
   const m=await render(lang,[sold],'?id=0001',{store:{'by-maria-shop-analytics-v1':'yes'},analytics:true});
   const b=walk(m.catalog).find(x=>x.className==='product-favorite');b.fire('click');b.fire('click');walk(m.catalog).find(x=>x.className==='cta whatsapp-cta').fire('click');
   assert.equal(m.events.map(e=>e.name).join(','),'shop-product-view,shop-favorite-add,shop-favorite-remove,shop-restock-interest');for(const e of m.events){assert.equal(JSON.stringify(e.data),'{"product":"0001"}')}
+ });
+}
+
+for(const lang of ['es','en']){
+ test(lang+' live catalog: both clothing sizes, all six photos, arrival inquiries and independent favorites',async()=>{
+  const top=products.filter(p=>p.model==='M0004');assert.equal(top.length,2);
+  assert.equal(top.map(p=>p.id+':'+p.size).join(','),'0004:S,0005:M');
+  for(const p of top){assert.equal(p.price,null);assert.equal(p.status,'ordered');assert.equal(p.preview,true);assert.equal(p.photos.length,6);assert.equal(p.category,'clothing');assert.equal(new Set(p.photos).size,6)}
+  const home=await render(lang,products);assert.equal(home.categoryGrid.children[1].tagName,'a');assert.ok(home.categoryGrid.children[1].href.endsWith('?category=clothing'));assert.equal(home.categoryGrid.children[1].children[0].src,top[0].photos[0]);assert.equal(home.categoryGrid.children[0].children[0].src,'/assets/category-pelucas.webp');
+  const store={};const clothes=await render(lang,products,'?category=clothing',{store});assert.equal(clothes.catalog.children.length,2);assert.ok(clothes.overview.hidden);assert.ok(clothes.switcher.href.endsWith('?category=clothing'));
+  for(const [i,p] of top.entries()){
+   const c=clothes.catalog.children[i],nodes=walk(c);assert.equal(c.id,'product-'+p.id);assert.ok(nodes.some(x=>x.textContent===(lang==='en'?'COMING SOON':'PRÓXIMAMENTE')));assert.ok(nodes.some(x=>x.textContent===(lang==='en'?'Price to be confirmed':'Precio por confirmar')));assert.ok(nodes.some(x=>x.textContent.includes((lang==='en'?'Size: ':'Talla: ')+p.size)));assert.ok(!nodes.some(x=>/0 units available|0 unidades disponibles/.test(x.textContent)));
+   const main=nodes.find(x=>x.className==='photo-open'),next=nodes.find(x=>x.className==='photo-next');for(const photo of p.photos.slice(1)){next.fire('click');assert.equal(main.children[0].src,photo)}
+   const wa=nodes.find(x=>x.className==='cta whatsapp-cta');assert.ok(wa.href.includes('wa.me/'));assert.ok(decodeURIComponent(wa.href).includes(p.id));assert.ok(decodeURIComponent(wa.href).includes((lang==='en'?'Size: ':'Talla: ')+p.size));assert.ok(wa.children.some(x=>x.src==='/assets/whatsapp-icon.svg'));
+   const deep=await render(lang,products,'?id='+p.id);assert.equal(deep.catalog.children.length,1);assert.equal(deep.catalog.children[0].id,'product-'+p.id);
+  }
+  walk(clothes.catalog.children[0]).find(x=>x.className==='product-favorite').fire('click');
+  const saved=await render(lang,products,'?favorites=1',{store});assert.equal(saved.catalog.children.length,1);assert.equal(saved.catalog.children[0].id,'product-0004');
+  const size=walk(clothes.filters).find(x=>x.id==='filter-size');size.value='M';size.fire('change');assert.equal(clothes.catalog.children.length,1);assert.equal(clothes.catalog.children[0].id,'product-0005');
  });
 }
