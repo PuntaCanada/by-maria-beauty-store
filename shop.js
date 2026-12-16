@@ -48,6 +48,8 @@ if(p.status!=='ordered'&&p.count!==undefined)a.append(el('p',p.count+' '+t(p.cou
 const filters=document.querySelector('#shop-filters'),results=document.querySelector('#shop-results');
 const rank=['available','reserved','ordered','sold'];
 const overview=document.querySelector('#shop-categories'),categoryGrid=document.querySelector('#category-grid'),allLink=document.querySelector('#category-all');
+// Fixed editorial cover: never replace it when product photos or stock change.
+const pinnedCategoryArt={wigs:'/assets/category-pelucas.webp'};
 const categoryArt={wigs:'/assets/category-wigs.svg',clothing:'/assets/category-clothing.svg',accessories:'/assets/category-accessories.svg',beauty:'/assets/category-beauty.svg'};
 function renderCategories(items){
  if(id||Object.hasOwn(categories,requestedCategory))return;
@@ -57,7 +59,7 @@ function renderCategories(items){
   const collection=group(items.filter(p=>category(p)===key)).sort((a,b)=>rank.indexOf(a.status)-rank.indexOf(b.status));
   const tile=el(collection.length?'a':'div',undefined,'category-tile'+(collection.length?'':' upcoming')+(active===key?' selected':''));
   if(collection.length){tile.href=path+'?category='+key;if(active===key)tile.setAttribute('aria-current','true')}
-  const picture=el('img');picture.src=collection[0]?.photos[0]||categoryArt[key];picture.alt='';picture.width=640;picture.height=400;picture.loading='lazy';picture.decoding='async';
+  const picture=el('img');picture.src=pinnedCategoryArt[key]||collection[0]?.photos[0]||categoryArt[key];picture.alt='';picture.width=640;picture.height=400;picture.loading='lazy';picture.decoding='async';
   const info=el('div',undefined,'category-info');info.append(el('h3',name),el('p',collection.length?(collection.length===1?t('1 producto','1 product'):collection.length+' '+t('productos','products')):t('Próximamente','Coming soon')));
   if(collection.length)info.append(el('span',t('Ver colección ›','View collection ›'),'category-action'));
   tile.append(picture,info);
@@ -98,7 +100,7 @@ function renderShop(items){
  }
  draw();
 }
-fetch('/shop-products.json?v=20261216-05',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()}).then(data=>{
+fetch('/shop-products.json?v=20261216-06',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()}).then(data=>{
  if(!Array.isArray(data)||data.some(p=>!valid(p))||new Set(data.map(p=>p.id)).size!==data.length)throw Error('invalid catalog');
  const visible=data.filter(p=>p.hidden!==true),target=visible.find(p=>p.id===id);
  const sameVariant=(a,b)=>a.model&&a.model===b.model&&category(a)===category(b)&&condition(a)===condition(b)&&(a.size||'')===(b.size||'')&&(a.color?.es||'')===(b.color?.es||'')&&(a.color?.en||'')===(b.color?.en||'');

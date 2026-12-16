@@ -45,7 +45,7 @@ for(const lang of ['es','en']){
  test(lang+' editorial tiles, current product condition and category direct link',async()=>{
   const m=await render(lang,products);assert.equal(m.overview.hidden,false);assert.equal(m.categoryGrid.children.length,4);
   assert.equal(m.categoryGrid.children[0].href,(lang==='en'?'/en/shop':'/tienda')+'?category=wigs');
-  assert.equal(m.categoryGrid.children[0].children[0].src,base.photos[0]);
+  assert.equal(m.categoryGrid.children[0].children[0].src,'/assets/category-pelucas.webp');
   for(const tile of m.categoryGrid.children.slice(1)){assert.equal(tile.tagName,'div');assert.ok(tile.className.includes('upcoming'));assert.equal(tile.children[1].children[1].textContent,lang==='en'?'Coming soon':'Próximamente');}
   assert.ok(walk(m.catalog).some(x=>x.textContent===(lang==='en'?'Condition: New':'Estado: Nuevo')));
   const category=await render(lang,fixtures,'?category=clothing');assert.equal(category.catalog.children.length,4);assert.ok(category.switcher.href.endsWith('?category=clothing'));
@@ -85,5 +85,22 @@ for(const lang of ['es','en']){
   const clothing=expanded.categoryGrid.children[1];
   assert.equal(clothing.tagName,'a');assert.ok(!walk(clothing).some(x=>x.className==='category-ribbon'));assert.equal(clothing.href,(lang==='en'?'/en/shop':'/tienda')+'?category=clothing');
   const css=fs.readFileSync('shop.css','utf8');assert.match(css,/\.category-ribbon\{position:absolute/);assert.match(css,/background:#634c30;color:#fff;font-size:clamp\(14px,2\.7vw,21px\)/);
+ });
+}
+
+for(const lang of ['es','en']){
+ test(lang+' fixed wig category cover survives new stock, replacement photos, sale and removal',async()=>{
+  const fixed='/assets/category-pelucas.webp';
+  const next={...base,id:'0099',status:'available',preview:false,photos:['/assets/new-wig.webp']};
+  const replaced={...base,photos:['/assets/received-wig.webp']};
+  for(const data of [[base],[next,base],[replaced],[{...base,status:'sold',preview:false},next],[next],[{...base,hidden:true}],[]]){
+   const page=await render(lang,data);const tile=page.categoryGrid.children[0];
+   assert.equal(tile.children[0].src,fixed);
+   const count=data.filter(x=>x.hidden!==true).length;
+   assert.equal(tile.tagName,count?'a':'div');
+   assert.equal(walk(tile).some(x=>x.className==='category-ribbon'),!count);
+  }
+  const page=await render(lang,[next],'?category=wigs');
+  assert.ok(page.overview.hidden);assert.ok(walk(page.catalog).some(x=>x.src===next.photos[0]));
  });
 }
