@@ -11,12 +11,12 @@ class E{
 }
 const walk=e=>[e,...e.children.flatMap(walk)];
 async function render(lang,data,query=''){
- const nodes={};for(const id of ['shop-catalog','shop-empty','shop-notice','shop-filters','shop-results','shop-categories','category-grid','category-all'])nodes['#'+id]=new E('section');nodes['#shop-empty'].hidden=false;
+ const nodes={};for(const id of ['shop-catalog','shop-empty','shop-notice','shop-filters','shop-results','shop-categories','category-grid','category-all'])nodes['#'+id]=new E('section');nodes['#shop-empty'].hidden=false;nodes['.intro h1']=new E('h1');
  const switcher=new E('a');switcher.href=lang==='en'?'/tienda':'/en/shop';switcher.dataset.language=lang==='en'?'es':'en';nodes['[data-language]']=switcher;
  const document={documentElement:{lang},querySelector:s=>nodes[s],createElement:t=>new E(t),createTextNode:t=>{const e=new E('#text');e.textContent=t;return e}};
  vm.runInNewContext(source,{document,location:{search:query},fetch:async(url,opt)=>{assert.match(url,/^\/shop-products\.json\?v=/);assert.equal(opt.cache,'no-store');return {ok:true,json:async()=>data}},localStorage:{setItem(){}},URLSearchParams,Intl});
  for(let n=0;n<20;n++)await Promise.resolve();
- return {catalog:nodes['#shop-catalog'],empty:nodes['#shop-empty'],notice:nodes['#shop-notice'],filters:nodes['#shop-filters'],results:nodes['#shop-results'],switcher,overview:nodes['#shop-categories'],categoryGrid:nodes['#category-grid']};
+ return {catalog:nodes['#shop-catalog'],empty:nodes['#shop-empty'],notice:nodes['#shop-notice'],filters:nodes['#shop-filters'],results:nodes['#shop-results'],switcher,overview:nodes['#shop-categories'],categoryGrid:nodes['#category-grid'],heading:nodes['.intro h1']};
 }
 const base=products.find(x=>x.id==='0001');
 const variant=(id,size,color,price,status='available')=>({...base,id,model:'fixture',category:'clothing',size,color:{es:color==='black'?'Negro':'Blanco',en:color==='black'?'Black':'White'},price,status,preview:status==='ordered',name:{es:'Camiseta de prueba',en:'Test shirt'}});
@@ -44,7 +44,7 @@ for(const lang of ['es','en']){
 for(const lang of ['es','en']){
  test(lang+' editorial tiles, current product condition and category direct link',async()=>{
   const m=await render(lang,products);assert.equal(m.overview.hidden,false);assert.equal(m.categoryGrid.children.length,4);
-  assert.equal(m.categoryGrid.children[0].href,(lang==='en'?'/en/shop':'/tienda')+'?category=wigs#shop-items');
+  assert.equal(m.categoryGrid.children[0].href,(lang==='en'?'/en/shop':'/tienda')+'?category=wigs');
   assert.equal(m.categoryGrid.children[0].children[0].src,base.photos[0]);
   for(const tile of m.categoryGrid.children.slice(1)){assert.equal(tile.tagName,'div');assert.ok(tile.className.includes('upcoming'));assert.equal(tile.children[1].children[1].textContent,lang==='en'?'Coming soon':'Próximamente');}
   assert.ok(walk(m.catalog).some(x=>x.textContent===(lang==='en'?'Condition: New':'Estado: Nuevo')));
@@ -60,3 +60,14 @@ test('both pages include valid CSS link and overview; mobile nav is not hidden',
  for(const page of ['tienda.html','en/shop.html']){const html=fs.readFileSync(page,'utf8');assert.match(html,/href="\/shop\.css\?v=[^"<>]+">/);assert.match(html,/id="category-grid"/);assert.match(html,/id="shop-items"/)}
  const home=fs.readFileSync('index.html','utf8');assert.doesNotMatch(home,/\.nav-links a:not\(\.nav-action\):not\(\.trenzas-link\)\{display:none\}/);
 });
+
+for(const lang of ['es','en']){
+ test(lang+' one-click category route opens collection directly without anchor or duplicate tiles',async()=>{
+  const home=await render(lang,fixtures);const tile=home.categoryGrid.children[0];
+  const query=tile.href.slice(tile.href.indexOf('?'));assert.equal(query,'?category=wigs');
+  const page=await render(lang,fixtures,query);assert.ok(page.overview.hidden);assert.equal(page.heading.textContent,lang==='en'?'Wigs':'Pelucas');assert.equal(page.catalog.children.length,1);assert.equal(page.catalog.children[0].id,'product-0001');assert.equal(page.notice.children[0].href,lang==='en'?'/en/shop':'/tienda');assert.equal(page.filters.hidden,true);
+  const clothes=await render(lang,fixtures,'?category=clothing');assert.ok(clothes.overview.hidden);assert.equal(clothes.catalog.children.length,4);assert.equal(clothes.heading.textContent,lang==='en'?'Clothing':'Ropa');
+  const reset=walk(clothes.filters).find(x=>x.className==='filter-reset');reset.fire('click');assert.equal(clothes.catalog.children.length,4);
+  const future=await render(lang,fixtures,'?category=beauty');assert.ok(future.catalog.hidden&&future.overview.hidden);assert.equal(future.results.textContent,lang==='en'?'Coming soon':'Próximamente');assert.ok(!future.notice.hidden);
+ });
+}

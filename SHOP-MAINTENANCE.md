@@ -21,3 +21,5 @@ Public records may include category (wigs, clothing, accessories, beauty), size 
 
 ## Category overview and condition
 All four editorial category tiles are visible after successful catalog validation; empty categories have a non-clickable Coming soon label and original SVG illustration, not a fictional product. Populated categories use a current catalog photo and link to category filtering. Optional condition: new, like_new, used. Legacy records without condition mean new under the original new-only catalog policy. Explicitly record condition for new listings; verify used-item condition and actual photos before publication. Different conditions never group as interchangeable units. Private ledger remains separate.
+
+Category links now open a dedicated filtered collection at /tienda?category=wigs or /en/shop?category=wigs (same keys for other categories), without an early fragment scroll. The collection hides the overview, retains its own filters and has a return link. Older links with #shop-items remain valid.

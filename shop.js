@@ -50,13 +50,13 @@ const rank=['available','reserved','ordered','sold'];
 const overview=document.querySelector('#shop-categories'),categoryGrid=document.querySelector('#category-grid'),allLink=document.querySelector('#category-all');
 const categoryArt={wigs:'/assets/category-wigs.svg',clothing:'/assets/category-clothing.svg',accessories:'/assets/category-accessories.svg',beauty:'/assets/category-beauty.svg'};
 function renderCategories(items){
- if(id)return;
- const active=Object.hasOwn(categories,requestedCategory)&&items.some(p=>category(p)===requestedCategory)?requestedCategory:'';
+ if(id||Object.hasOwn(categories,requestedCategory))return;
+ const active='';
  allLink.href=path+'#shop-items';allLink.setAttribute('aria-current',active?'false':'true');
  for(const [key,name] of Object.entries(categories)){
   const collection=group(items.filter(p=>category(p)===key)).sort((a,b)=>rank.indexOf(a.status)-rank.indexOf(b.status));
   const tile=el(collection.length?'a':'div',undefined,'category-tile'+(collection.length?'':' upcoming')+(active===key?' selected':''));
-  if(collection.length){tile.href=path+'?category='+key+'#shop-items';if(active===key)tile.setAttribute('aria-current','true')}
+  if(collection.length){tile.href=path+'?category='+key;if(active===key)tile.setAttribute('aria-current','true')}
   const picture=el('img');picture.src=collection[0]?.photos[0]||categoryArt[key];picture.alt='';picture.width=640;picture.height=400;picture.loading='lazy';picture.decoding='async';
   const info=el('div',undefined,'category-info');info.append(el('h3',name),el('p',collection.length?(collection.length===1?t('1 producto','1 product'):collection.length+' '+t('productos','products')):t('Próximamente','Coming soon')));
   if(collection.length)info.append(el('span',t('Ver colección ›','View collection ›'),'category-action'));
@@ -66,7 +66,7 @@ function renderCategories(items){
 }
 
 function renderShop(items){
- const controls=[],state={category:!id&&Object.hasOwn(categories,requestedCategory)&&items.some(p=>category(p)===requestedCategory)?requestedCategory:''};
+ const controls=[],state={};
  function select(key,title,choices){
   if(choices.length<2&&!(key==='category'&&state.category))return;
   const wrap=el('label',undefined,'filter-field'),input=el('select');input.id='filter-'+key;
@@ -96,11 +96,18 @@ function renderShop(items){
  }
  draw();
 }
-fetch('/shop-products.json?v=20261216-03',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()}).then(data=>{
+fetch('/shop-products.json?v=20261216-04',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()}).then(data=>{
  if(!Array.isArray(data)||data.some(p=>!valid(p))||new Set(data.map(p=>p.id)).size!==data.length)throw Error('invalid catalog');
  const visible=data.filter(p=>p.hidden!==true),target=visible.find(p=>p.id===id);
  const sameVariant=(a,b)=>a.model&&a.model===b.model&&category(a)===category(b)&&condition(a)===condition(b)&&(a.size||'')===(b.size||'')&&(a.color?.es||'')===(b.color?.es||'')&&(a.color?.en||'')===(b.color?.en||'');
- const items=id?(target?visible.filter(p=>p.id===id||sameVariant(p,target)):[]):visible;
+ const selectedCategory=!id&&Object.hasOwn(categories,requestedCategory)?requestedCategory:null;
+ const items=id?(target?visible.filter(p=>p.id===id||sameVariant(p,target)):[]):selectedCategory?visible.filter(p=>category(p)===selectedCategory):visible;
+ if(selectedCategory){
+  const heading=document.querySelector('.intro h1');
+  heading.textContent=categories[selectedCategory];
+  notice.hidden=false;notice.replaceChildren(link(path,t('← Volver a las colecciones','← Back to collections')));
+  if(!items.length){empty.hidden=true;results.hidden=false;results.textContent=t('Próximamente','Coming soon')}
+ }
  if(id){notice.hidden=false;notice.replaceChildren(link(path,t('Ver toda la tienda','View all products')));if(!items.length){notice.prepend(document.createTextNode(t('Artículo no encontrado. ','Item not found. ')));empty.hidden=true}}
  renderCategories(visible);
  if(items.length)renderShop(items);
