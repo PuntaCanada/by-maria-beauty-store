@@ -246,7 +246,7 @@ for(const lang of ['es','en']){
 
 
 for(const lang of ['es','en']){
- test(lang+' ordered eyelashes: one card, ten exact unit links and no quote',async()=>{
+ test(lang+' ordered eyelashes: one card, ten exact unit links and approved price',async()=>{
   const units=products.filter(p=>p.model==='M0005');
   assert.equal(units.length,10);
   const home=await render(lang,products);
@@ -256,13 +256,14 @@ for(const lang of ['es','en']){
   assert.equal(category.catalog.children.length,1);
   assert.equal(category.catalog.children[0].id,'product-0008');
   for(const p of units){
-   assert.equal(p.price,null);assert.equal(p.status,'ordered');
+   assert.equal(p.price,75);assert.equal(p.status,'ordered');
    assert.equal(p.photos.length,3);
    const detail=await render(lang,products,'?id='+p.id);
    assert.equal(detail.catalog.children[0].id,'product-'+p.id);
    const wa=walk(detail.catalog).find(x=>x.className==='cta whatsapp-cta');
    assert.ok(decodeURIComponent(wa.href).endsWith('?id='+p.id));
-   assert.doesNotMatch(decodeURIComponent(wa.href),/RD\$/);
+   assert.ok(decodeURIComponent(wa.href).includes((lang==='en'?'Listed price: RD$ ':'Precio anunciado: RD$ ')+'75'));
+   assert.ok(walk(detail.catalog).some(x=>x.textContent==='RD$ 75'));
   }
  });
 }
