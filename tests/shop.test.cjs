@@ -11,14 +11,14 @@ class E{
 }
 const walk=e=>[e,...e.children.flatMap(walk)];
 async function render(lang,data,query='',options={}){
- const nodes={};for(const id of ['shop-catalog','shop-empty','shop-notice','shop-filters','shop-results','shop-categories','category-grid','category-all','shop-favorites-link','favorite-notice','shop-demand-consent','shop-demand-opt-in'])nodes['#'+id]=new E('section');nodes['#shop-empty'].hidden=false;nodes['.intro h1']=new E('h1');
+ const nodes={};for(const id of ['shop-catalog','shop-empty','shop-notice','shop-filters','shop-results','shop-categories','category-grid','category-all','shop-favorites-link','favorite-notice','shop-demand-consent','shop-demand-opt-in','shop-breadcrumbs','shop-home-link'])nodes['#'+id]=new E('section');nodes['#shop-empty'].hidden=false;nodes['.intro h1']=new E('h1');
  const switcher=new E('a');switcher.href=lang==='en'?'/tienda':'/en/shop';switcher.dataset.language=lang==='en'?'es':'en';nodes['[data-language]']=switcher;
  const document={documentElement:{lang},querySelector:s=>nodes[s],createElement:t=>new E(t),createTextNode:t=>{const e=new E('#text');e.textContent=t;return e}};
  const store=options.store||{};const events=[];
  const script=options.analytics?source.replace('const demandAnalyticsEnabled=false','const demandAnalyticsEnabled=true'):source;
  vm.runInNewContext(script,{document,location:{search:query},fetch:async(url,opt)=>{assert.match(url,/^\/shop-products\.json\?v=/);assert.equal(opt.cache,'no-store');return {ok:true,json:async()=>data}},localStorage:{getItem:k=>store[k]??null,setItem:(k,v)=>{if(options.blockStorage)throw Error('blocked');store[k]=v}},navigator:{doNotTrack:options.dnt?'1':'0'},window:{umami:{track:(name,data)=>{events.push({name,data});return Promise.resolve()}}},URLSearchParams,Intl});
  for(let n=0;n<20;n++)await Promise.resolve();
- return {catalog:nodes['#shop-catalog'],empty:nodes['#shop-empty'],notice:nodes['#shop-notice'],filters:nodes['#shop-filters'],results:nodes['#shop-results'],switcher,overview:nodes['#shop-categories'],categoryGrid:nodes['#category-grid'],heading:nodes['.intro h1'],favoriteNav:nodes['#shop-favorites-link'],favoriteNotice:nodes['#favorite-notice'],events,store};
+ return {catalog:nodes['#shop-catalog'],empty:nodes['#shop-empty'],notice:nodes['#shop-notice'],filters:nodes['#shop-filters'],results:nodes['#shop-results'],switcher,overview:nodes['#shop-categories'],categoryGrid:nodes['#category-grid'],heading:nodes['.intro h1'],favoriteNav:nodes['#shop-favorites-link'],favoriteNotice:nodes['#favorite-notice'],events,store,crumbs:nodes['#shop-breadcrumbs'],shopNav:nodes['#shop-home-link']};
 }
 const base=products.find(x=>x.id==='0001');
 const variant=(id,size,color,price,status='available')=>({...base,id,model:'fixture-'+id,category:'clothing',size,color:{es:color==='black'?'Negro':'Blanco',en:color==='black'?'Black':'White'},price,status,preview:status==='ordered',name:{es:'Camiseta de prueba',en:'Test shirt'}});
@@ -183,5 +183,22 @@ for(const lang of ['es','en']){
   opt('M').fire('click');assert.equal(card.id,'product-0007');const wa=walk(card).find(x=>x.className==='cta whatsapp-cta');assert.ok(decodeURIComponent(wa.href).includes('0007'));assert.ok(decodeURIComponent(wa.href).includes(lang==='en'?'Lilac':'Lila'));
   for(const photo of units[3].photos.slice(1)){walk(card).find(x=>x.className==='photo-next').fire('click');assert.equal(walk(card).find(x=>x.className==='photo-open').children[0].src,photo)}
   opt(lang==='en'?'White':'Blanco').fire('click');assert.equal(card.id,'product-0005');assert.equal(walk(card).find(x=>x.className==='photo-open').children[0].src,units[1].photos[0]);
+ });
+}
+
+for(const lang of ['es','en']){
+ test(lang+' persistent shop navigation, accessible back and breadcrumb links',async()=>{
+  const path=lang==='en'?'/en/shop':'/tienda',back=lang==='en'?'← Back to shop':'← Volver a la tienda';
+  const home=await render(lang,products);
+  assert.equal(home.shopNav.attributes['aria-current'],'page');assert.ok(home.crumbs.hidden);
+  for(const [query,current] of [['?category=clothing',lang==='en'?'Clothing':'Ropa'],['?category=beauty',lang==='en'?'Beauty products':'Productos de belleza'],['?favorites=1',lang==='en'?'My favorites':'Mis favoritos'],['?id=9999',lang==='en'?'Item':'Artículo']]){
+   const page=await render(lang,products,query);const button=walk(page.notice).find(x=>x.className==='shop-back');
+   assert.equal(button.href,path);assert.equal(button.textContent,back);assert.ok(!page.crumbs.hidden);assert.equal(page.crumbs.children[0].href,path);assert.equal(page.crumbs.children.at(-1).textContent,current);assert.equal(page.crumbs.children.at(-1).attributes['aria-current'],'page');assert.equal(page.shopNav.attributes['aria-current'],undefined);
+  }
+  const detail=await render(lang,products,'?id=0006');
+  assert.equal(detail.crumbs.children[2].href,path+'?category=clothing');assert.equal(detail.crumbs.children.at(-1).textContent,products.find(p=>p.id==='0006').name[lang]);assert.equal(detail.notice.children[0].href,path);
+  const white=walk(detail.catalog).find(x=>x.className.startsWith('variant-option')&&x.textContent===(lang==='en'?'White':'Blanco'));white.fire('click');assert.ok(detail.switcher.href.endsWith('?id=0004'));assert.equal(detail.crumbs.children.at(-1).textContent,products.find(p=>p.id==='0004').name[lang]);
+  const html=fs.readFileSync(lang==='en'?'en/shop.html':'tienda.html','utf8');assert.ok(html.includes('id="shop-home-link" href="'+path+'"'));assert.match(html,/id="shop-breadcrumbs" class="shop-breadcrumbs" aria-label="[^"]+"/);
+  const css=fs.readFileSync('shop.css','utf8');assert.match(css,/\.shop-back\{[^}]*min-height:48px/);assert.match(css,/header \.links a\{min-height:44px/);
  });
 }
