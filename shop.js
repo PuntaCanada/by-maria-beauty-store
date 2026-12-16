@@ -132,7 +132,7 @@ function renderShop(items){
  }
  draw();
 }
-fetch('/shop-products.json?v=20261216-08',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()}).then(data=>{
+fetch('/shop-products.json?v=20261216-09',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()}).then(data=>{
  if(!Array.isArray(data)||data.some(p=>!valid(p))||new Set(data.map(p=>p.id)).size!==data.length)throw Error('invalid catalog');
  const visible=data.filter(p=>p.hidden!==true),target=visible.find(p=>p.id===id);
  const sameVariant=(a,b)=>a.model&&a.model===b.model&&category(a)===category(b)&&condition(a)===condition(b)&&(a.size||'')===(b.size||'')&&(a.color?.es||'')===(b.color?.es||'')&&(a.color?.en||'')===(b.color?.en||'');
