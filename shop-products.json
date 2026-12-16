@@ -82,5 +82,61 @@
       "en": "White"
     },
     "condition": "new"
+  },
+  {
+    "id": "0006",
+    "model": "M0004",
+    "name": {
+      "es": "Top corsé lila con lazos y flores",
+      "en": "Lilac corset-style top with bows and flowers"
+    },
+    "description": {
+      "es": "Top lila corto de estilo corsé, con copas sin relleno, parte inferior de malla semitransparente, detalles florales en el escote y tirantes de cinta que se atan en lazos. Imágenes ilustrativas del proveedor. Material exacto y medidas pendientes de comprobación al recibirlo.",
+      "en": "Lilac cropped corset-style top with unpadded cups, a semi-sheer mesh lower section, floral neckline details and ribbon straps tied into bows. Supplier illustrative images. Exact fabric composition and measurements to be checked upon receipt."
+    },
+    "price": 700,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/top-M0004-lila-frente.webp",
+      "/assets/top-M0004-lila-atras.webp",
+      "/assets/top-M0004-lila-modelo-frente.webp",
+      "/assets/top-M0004-lila-modelo-atras.webp"
+    ],
+    "category": "clothing",
+    "size": "S",
+    "color": {
+      "es": "Lila",
+      "en": "Lilac"
+    },
+    "condition": "new"
+  },
+  {
+    "id": "0007",
+    "model": "M0004",
+    "name": {
+      "es": "Top corsé lila con lazos y flores",
+      "en": "Lilac corset-style top with bows and flowers"
+    },
+    "description": {
+      "es": "Top lila corto de estilo corsé, con copas sin relleno, parte inferior de malla semitransparente, detalles florales en el escote y tirantes de cinta que se atan en lazos. Imágenes ilustrativas del proveedor. Material exacto y medidas pendientes de comprobación al recibirlo.",
+      "en": "Lilac cropped corset-style top with unpadded cups, a semi-sheer mesh lower section, floral neckline details and ribbon straps tied into bows. Supplier illustrative images. Exact fabric composition and measurements to be checked upon receipt."
+    },
+    "price": 700,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/top-M0004-lila-frente.webp",
+      "/assets/top-M0004-lila-atras.webp",
+      "/assets/top-M0004-lila-modelo-frente.webp",
+      "/assets/top-M0004-lila-modelo-atras.webp"
+    ],
+    "category": "clothing",
+    "size": "M",
+    "color": {
+      "es": "Lila",
+      "en": "Lilac"
+    },
+    "condition": "new"
   }
 ]
