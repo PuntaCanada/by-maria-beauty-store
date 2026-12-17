@@ -24,6 +24,33 @@
     "condition": "new"
   },
   {
+    "id": "0002",
+    "model": "M0002",
+    "name": {
+      "es": "Peluca ondulada negra y castaña",
+      "en": "Black to brown ombre wavy wig"
+    },
+    "description": {
+      "es": "Peluca larga con ondas voluminosas y un degradado de negro a castaño. Según las imágenes y los datos del proveedor: largo de 20 pulgadas (aprox. 50 cm) y fibra sintética. La composición exacta, el largo y el color de la malla interior se verificarán al recibirla.",
+      "en": "Long wig with voluminous waves and a black-to-brown ombre gradient. According to supplier images and information: 20 inches (approximately 50 cm) long and synthetic fiber. Exact composition, length and inner cap color will be checked on arrival."
+    },
+    "price": 2000,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/peluca-M0002-modelo.webp",
+      "/assets/peluca-M0002-longitud.webp",
+      "/assets/peluca-M0002-interior.webp",
+      "/assets/peluca-M0002-posterior.webp"
+    ],
+    "category": "wigs",
+    "color": {
+      "es": "Negro / castaño",
+      "en": "Black / brown"
+    },
+    "condition": "new"
+  },
+  {
     "id": "0003",
     "model": "M0003",
     "name": {
