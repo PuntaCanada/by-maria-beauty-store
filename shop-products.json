@@ -358,5 +358,32 @@
     ],
     "category": "beauty",
     "condition": "new"
+  },
+  {
+    "id": "0018",
+    "model": "M0006",
+    "name": {
+      "es": "Spray fijador para pelucas lace ZORAELY – 55 ml",
+      "en": "ZORAELY lace melting spray – 55 ml"
+    },
+    "description": {
+      "es": "Spray para fijar y difuminar el borde de encaje de una peluca. Un frasco de 55 ml. Imágenes originales del proveedor como referencia; sus afirmaciones de rendimiento y los detalles se verificarán al recibirlo.",
+      "en": "Spray intended to secure and blend the lace edge of a wig. One 55 ml bottle. Original supplier images for reference; performance claims and details have not yet been verified."
+    },
+    "price": 450,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/lace-spray-M0006-aplicacion.webp",
+      "/assets/lace-spray-M0006-modelo.webp",
+      "/assets/lace-spray-M0006-medidas.webp",
+      "/assets/lace-spray-M0006-encaje.webp",
+      "/assets/lace-spray-M0006-comparacion.webp",
+      "/assets/lace-spray-M0006-acabado.webp",
+      "/assets/lace-spray-M0006-referencia.webp",
+      "/assets/lace-spray-M0006-instrucciones.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
   }
 ]

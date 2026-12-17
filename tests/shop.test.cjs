@@ -253,8 +253,8 @@ for(const lang of ['es','en']){
   assert.equal(home.categoryGrid.children[3].tagName,'a');
   assert.ok(home.categoryGrid.children[3].href.endsWith('?category=beauty'));
   const category=await render(lang,products,'?category=beauty');
-  assert.equal(category.catalog.children.length,1);
-  assert.equal(category.catalog.children[0].id,'product-0008');
+  assert.equal(category.catalog.children.length,2);
+  assert.ok(category.catalog.children.some(card=>card.id==='product-0008'));
   for(const p of units){
    assert.equal(p.price,75);assert.equal(p.status,'ordered');
    assert.equal(p.photos.length,3);
@@ -280,5 +280,28 @@ for(const lang of ['es','en']){
   }
   const empty=await render(lang,[base]);assert.equal(empty.categoryGrid.children[1].children[0].src,'/assets/category-clothing.svg');
   assert.equal(empty.categoryGrid.children[0].children[0].src,'/assets/category-pelucas.webp');
+ });
+}
+
+for(const lang of ['es','en']){
+ test(lang+' ordered lace spray: exact single unit, price, all eight images and arrival inquiry',async()=>{
+  const units=products.filter(p=>p.model==='M0006');
+  assert.equal(units.length,1);assert.equal(units[0].id,'0018');assert.ok(!products.some(p=>p.id==='0019'));
+  const p=units[0];assert.equal(p.price,450);assert.equal(p.status,'ordered');assert.equal(p.preview,true);assert.equal(p.category,'beauty');assert.equal(p.photos.length,8);
+  assert.equal(new Set(p.photos).size,8);
+  for(const image of p.photos)assert.ok(fs.statSync('.'+image).size>0);
+  assert.deepEqual(Object.keys(p).sort(),['category','condition','description','id','model','name','photos','preview','price','status'].sort());
+  const cat=await render(lang,products,'?category=beauty');assert.ok(cat.catalog.children.some(c=>c.id==='product-0018'));
+  const page=await render(lang,products,'?id=0018');const card=page.catalog.children[0];assert.equal(card.id,'product-0018');
+  assert.ok(walk(card).some(x=>x.textContent==='RD$ 450'));
+  assert.ok(walk(card).some(x=>x.textContent===(lang==='en'?'COMING SOON':'PRÓXIMAMENTE')));
+  const main=walk(card).find(x=>x.className==='photo-open');assert.equal(main.children[0].src,p.photos[0]);
+  for(const photo of p.photos.slice(1)){walk(card).find(x=>x.className==='photo-next').fire('click');assert.equal(main.children[0].src,photo);}
+  main.fire('click');assert.ok(walk(card).some(x=>x.tagName==='dialog'&&x.open));
+  const wa=walk(card).find(x=>x.className==='cta whatsapp-cta');const msg=decodeURIComponent(wa.href.split('?text=')[1]);
+  assert.ok(msg.includes(lang==='en'?'when it arrives':'cuando llegue'));assert.ok(msg.includes('RD$ 450'));
+  assert.ok(msg.endsWith((lang==='en'?'/en/shop':'/tienda')+'?id=0018'));
+  assert.doesNotMatch(msg,/0019|temu\.com|256|512/);
+  const privateLink=await render(lang,products,'?id=0019');assert.ok(privateLink.catalog.hidden);
  });
 }
