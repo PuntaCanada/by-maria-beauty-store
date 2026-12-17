@@ -485,5 +485,61 @@
     ],
     "category": "beauty",
     "condition": "new"
+  },
+  {
+    "id": "0022",
+    "model": "M0009",
+    "name": {
+      "es": "Top corsé rojo con mangas abullonadas",
+      "en": "Red corset-style top with puff sleeves"
+    },
+    "description": {
+      "es": "Top rojo de estilo corsé con escote corazón, mangas abullonadas y puños fruncidos. Acabado brillante según las fotos del proveedor. Material y medidas por confirmar al recibirlo. Solo se ofrece el top; otros artículos de las imágenes no están confirmados.",
+      "en": "Red corset-style top with a sweetheart neckline, puff sleeves and gathered cuffs. Shiny finish according to supplier photos. Material and measurements to be confirmed on arrival. Only the top is offered; other items in the images are not confirmed."
+    },
+    "price": 1500,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/top-M0009-frente.webp",
+      "/assets/top-M0009-atras.webp",
+      "/assets/top-M0009-manga.webp",
+      "/assets/top-M0009-detalle.webp"
+    ],
+    "category": "clothing",
+    "condition": "new",
+    "size": "S",
+    "color": {
+      "es": "Rojo",
+      "en": "Red"
+    }
+  },
+  {
+    "id": "0023",
+    "model": "M0009",
+    "name": {
+      "es": "Top corsé rojo con mangas abullonadas",
+      "en": "Red corset-style top with puff sleeves"
+    },
+    "description": {
+      "es": "Top rojo de estilo corsé con escote corazón, mangas abullonadas y puños fruncidos. Acabado brillante según las fotos del proveedor. Material y medidas por confirmar al recibirlo. Solo se ofrece el top; otros artículos de las imágenes no están confirmados.",
+      "en": "Red corset-style top with a sweetheart neckline, puff sleeves and gathered cuffs. Shiny finish according to supplier photos. Material and measurements to be confirmed on arrival. Only the top is offered; other items in the images are not confirmed."
+    },
+    "price": 1500,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/top-M0009-frente.webp",
+      "/assets/top-M0009-atras.webp",
+      "/assets/top-M0009-manga.webp",
+      "/assets/top-M0009-detalle.webp"
+    ],
+    "category": "clothing",
+    "condition": "new",
+    "size": "M",
+    "color": {
+      "es": "Rojo",
+      "en": "Red"
+    }
   }
 ]
