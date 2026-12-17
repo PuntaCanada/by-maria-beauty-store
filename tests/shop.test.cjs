@@ -386,3 +386,19 @@ for(const lang of ['es','en']){
   const malformed=await render(lang,[{...p,negotiable:'yes'}]);assert.ok(malformed.catalog.hidden);
  });
 }
+
+for(const lang of ['es','en']){
+ test(lang+' beauty category prefers current eyelash photo without changing available-stock priority',async()=>{
+  const lash=products.find(p=>p.id==='0008'),shaver=products.find(p=>p.id==='0021');
+  for(const stock of [[shaver,lash],[{...lash,status:'sold',preview:false},shaver],[{...lash,photos:['/assets/new-lash.webp']},shaver]]){
+   const home=await render(lang,stock);
+   assert.equal(home.categoryGrid.children[3].children[0].src,stock.find(p=>p.id==='0008').photos[0]);
+   assert.equal(home.categoryGrid.children[3].href,(lang==='en'?'/en/shop':'/tienda')+'?category=beauty');
+   const cat=await render(lang,stock,'?category=beauty');assert.equal(cat.catalog.children[0].id,'product-0021');
+  }
+  for(const stock of [[shaver],[shaver,{...lash,hidden:true}]]){
+   const home=await render(lang,stock);assert.equal(home.categoryGrid.children[3].children[0].src,shaver.photos[0]);
+  }
+  const empty=await render(lang,[base]);assert.equal(empty.categoryGrid.children[3].children[0].src,'/assets/category-beauty.svg');
+ });
+}

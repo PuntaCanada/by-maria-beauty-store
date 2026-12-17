@@ -123,7 +123,8 @@ function renderCategories(items){
   const tile=el(collection.length?'a':'div',undefined,'category-tile'+(collection.length?'':' upcoming')+(active===key?' selected':''));
   if(collection.length){tile.href=path+'?category='+key;if(active===key)tile.setAttribute('aria-current','true')}
   const wornClothingPhoto=key==='clothing'?collection[0]?.photos.find(photo=>photo.endsWith('-modelo-frente.webp')):undefined;
-  const picture=el('img');picture.src=pinnedCategoryArt[key]||wornClothingPhoto||collection[0]?.photos[0]||categoryArt[key];picture.alt='';picture.width=640;picture.height=400;picture.loading='lazy';picture.decoding='async';
+  const beautyCover=key==='beauty'?collection.find(model=>model.variants.some(variant=>variant.model==='M0005'))?.photos[0]:undefined;
+  const picture=el('img');picture.src=pinnedCategoryArt[key]||wornClothingPhoto||beautyCover||collection[0]?.photos[0]||categoryArt[key];picture.alt='';picture.width=640;picture.height=400;picture.loading='lazy';picture.decoding='async';
   const info=el('div',undefined,'category-info');info.append(el('h3',name),el('p',collection.length?(collection.length===1?t('1 producto','1 product'):collection.length+' '+t('productos','products')):t('Próximamente','Coming soon')));
   if(collection.length)info.append(el('span',t('Ver colección ›','View collection ›'),'category-action'));
   tile.append(picture,info);
@@ -211,7 +212,7 @@ function renderShop(items){
  }
  draw();
 }
-fetch('/shop-products.json?v=20261217-05',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()}).then(data=>{
+fetch('/shop-products.json?v=20261217-06',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()}).then(data=>{
  if(!Array.isArray(data)||data.some(p=>!valid(p))||new Set(data.map(p=>p.id)).size!==data.length)throw Error('invalid catalog');
  const visible=data.filter(p=>p.hidden!==true),target=visible.find(p=>p.id===id);
  const sameModel=(a,b)=>modelKey(a)===modelKey(b);

@@ -44,3 +44,6 @@ Every product inquiry includes the selected public unit ID, localized size and c
 
 ## Negotiable asking prices
 Optional boolean `negotiable: true` explicitly marks a confirmed asking price as negotiable in both languages and in the WhatsApp inquiry. Never treat it as the final transaction amount. No change to the sold-out or unconfirmed price policy.
+
+## Beauty category cover
+Prefer the first current authentic photo of the visible eyelash model M0005 for Makeup & Beauty, independently of stock-based product sorting. If the model is hidden or removed, use the normal category cover selection. The shaver and all other products retain their own galleries and availability sorting.
