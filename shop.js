@@ -69,15 +69,18 @@ function modelGroups(items){
  for(const p of group(items)){const key=modelKey(p);if(!map.has(key))map.set(key,[]);map.get(key).push(p)}
  return [...map.entries()].map(([key,variants])=>{variants.sort(compareVariants);return {key,variants,status:variants[0].status,price:variants[0].price,photos:variants[0].photos}});
 }
+const shaverAdvertisement='/assets/afeitadora-M0008-anuncio.webp';
 function gallery(p,onChange){
  const root=el('div',undefined,'photos'), stage=el('div',undefined,'photo-stage');
  const urls=p.photos, total=urls.length; let index=0, start=null, swiped=false, zoomed=false;
+ const adNote=t('Imagen publicitaria con foto real y referencia. Variante exacta, autonomía, resistencia al agua y origen sin verificar; no usar con agua basándose en esta imagen.','Advertising graphic with an actual photo and reference image. Exact variant, battery life, water resistance and origin unverified; do not rely on this image for use with water.');
  const button=(text,name,cls)=>{const b=el('button',text,cls);b.type='button';b.setAttribute('aria-label',name);return b};
  const imageButton=button('',t('Ampliar foto','Enlarge photo'),'photo-open');
  const image=el('img');image.loading='lazy';imageButton.append(image);stage.append(imageButton);root.append(stage);
  const dialog=el('dialog',undefined,'photo-dialog');dialog.setAttribute('aria-label',t('Galería de fotos','Photo gallery'));
  const bar=el('div',undefined,'photo-toolbar'), close=button('×',t('Cerrar','Close')), zoom=button(t('Ampliar','Zoom in'),t('Ampliar foto','Zoom in'));
  const full=el('img'), viewport=el('div',undefined,'photo-viewport'), fullCount=el('span');fullCount.setAttribute('aria-live','polite');viewport.append(full);bar.append(close,zoom,fullCount);dialog.append(bar,viewport);root.append(dialog);
+ if(urls.includes(shaverAdvertisement)){root.append(el('p',adNote,'preview-note'));dialog.append(el('p',adNote,'preview-note'));}
  const count=el('span',undefined,'photo-count'), thumbs=el('div',undefined,'photo-thumbs');count.setAttribute('aria-live','polite');
  const resetZoom=()=>{zoomed=false;viewport.classList.remove('zoomed');zoom.textContent=t('Ampliar','Zoom in');zoom.setAttribute('aria-label',t('Ampliar foto','Zoom in'))};
  function update(n){index=(n+total)%total;const alt=label(p.name)+' – '+(index+1)+' / '+total;image.src=urls[index];image.alt=alt;if(dialog.open){full.src=urls[index];full.alt=alt}count.textContent=fullCount.textContent=(index+1)+' / '+total;[...thumbs.children].forEach((b,i)=>b.setAttribute('aria-pressed',String(i===index)));resetZoom()}
@@ -212,9 +215,9 @@ function renderShop(items){
  }
  draw();
 }
-fetch('/shop-products.json?v=20261217-06',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()}).then(data=>{
+fetch('/shop-products.json?v=20261217-07',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()}).then(data=>{
  if(!Array.isArray(data)||data.some(p=>!valid(p))||new Set(data.map(p=>p.id)).size!==data.length)throw Error('invalid catalog');
- const visible=data.filter(p=>p.hidden!==true),target=visible.find(p=>p.id===id);
+ const visible=data.filter(p=>p.hidden!==true).map(p=>{if(!p.photos.includes(shaverAdvertisement)||(p.id==='0021'&&p.status==='available'&&p.price===5000&&p.negotiable===true))return p;const photos=p.photos.filter(photo=>photo!==shaverAdvertisement);return {...p,photos}}).filter(p=>p.photos.length),target=visible.find(p=>p.id===id);
  const sameModel=(a,b)=>modelKey(a)===modelKey(b);
  const selectedCategory=!id&&!favoritesPage&&Object.hasOwn(categories,requestedCategory)?requestedCategory:null;
  const items=id?(target?visible.filter(p=>p.id===id||sameModel(p,target)):[]):selectedCategory?visible.filter(p=>category(p)===selectedCategory):visible;

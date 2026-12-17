@@ -369,7 +369,7 @@ for(const lang of ['es','en']){
 for(const lang of ['es','en']){
  test(lang+' available shaver 0021: original photos, negotiable price, priority, permanent inquiry',async()=>{
   const units=products.filter(p=>p.model==='M0008');assert.equal(units.length,1);const p=units[0];
-  assert.equal(p.id,'0021');assert.equal(p.price,5000);assert.equal(p.negotiable,true);assert.equal(p.status,'available');assert.equal(p.preview,undefined);assert.equal(p.category,'beauty');assert.equal(p.photos.length,2);
+  assert.equal(p.id,'0021');assert.equal(p.price,5000);assert.equal(p.negotiable,true);assert.equal(p.status,'available');assert.equal(p.preview,undefined);assert.equal(p.category,'beauty');assert.equal(p.photos.length,3);assert.deepEqual(p.photos,['/assets/afeitadora-M0008-anuncio.webp','/assets/afeitadora-M0008-adaptador.webp','/assets/afeitadora-M0008-contenido.webp']);
   assert.deepEqual(Object.keys(p).sort(),['category','condition','description','id','model','name','negotiable','photos','price','status'].sort());
   for(const image of p.photos)assert.ok(fs.statSync('.'+image).size>0);
   const cat=await render(lang,products,'?category=beauty');assert.equal(cat.catalog.children.length,3);assert.equal(cat.catalog.children[0].id,'product-0021');
@@ -379,6 +379,9 @@ for(const lang of ['es','en']){
   assert.ok(walk(card).some(x=>x.textContent===(lang==='en'?'Available':'Disponible')));assert.ok(walk(card).some(x=>x.textContent===(lang==='en'?'1 unit available':'1 unidad disponible')));
   assert.ok(!walk(card).some(x=>x.className.startsWith('photo-status')));
   const main=walk(card).find(x=>x.className==='photo-open');assert.equal(main.children[0].src,p.photos[0]);walk(card).find(x=>x.className==='photo-next').fire('click');assert.equal(main.children[0].src,p.photos[1]);
+  walk(card).find(x=>x.className==='photo-next').fire('click');assert.equal(main.children[0].src,p.photos[2]);
+  assert.ok(walk(card).some(x=>x.className==='preview-note'&&x.textContent.includes(lang==='en'?'unverified':'sin verificar')));
+  for(const changed of [{...p,price:4500},{...p,status:'sold'},{...p,negotiable:false},{...p,status:'reserved'}]){const x=await render(lang,[changed],'?id=0021');assert.equal(walk(x.catalog).find(x=>x.className==='photo-open').children[0].src,p.photos[1]);assert.ok(!walk(x.catalog).some(x=>x.src===p.photos[0]));}
   const wa=walk(card).find(x=>x.className==='cta whatsapp-cta');const msg=decodeURIComponent(wa.href.split('?text=')[1]);
   assert.ok(msg.includes(lang==='en'?'Is it available?':'¿Está disponible?'));assert.ok(msg.includes(price+(lang==='en'?' (negotiable)':' (negociable)')));assert.ok(msg.endsWith((lang==='en'?'/en/shop':'/tienda')+'?id=0021'));assert.doesNotMatch(msg,/privateSale|costDop|temu/);
   const sold=await render(lang,[{...p,status:'sold'}],'?id=0021');const soldMessage=decodeURIComponent(walk(sold.catalog).find(x=>x.className==='cta whatsapp-cta').href);

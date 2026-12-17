@@ -47,3 +47,6 @@ Optional boolean `negotiable: true` explicitly marks a confirmed asking price as
 
 ## Beauty category cover
 Prefer the first current authentic photo of the visible eyelash model M0005 for Makeup & Beauty, independently of stock-based product sorting. If the model is hidden or removed, use the normal category cover selection. The shaver and all other products retain their own galleries and availability sorting.
+
+## Owner-provided shaver advertisement
+The owner explicitly requested the supplied promotional layout as the first image for article 0021. It is not a substitute for the two original product photos, which follow it. The graphic labels the reference image; a bilingual gallery note flags the unverified equipment claims. Since the embedded 5,000 DOP negotiable asking price is static, the graphic is automatically omitted when availability, price or negotiability changes. No other product is affected.
