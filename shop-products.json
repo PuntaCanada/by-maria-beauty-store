@@ -463,5 +463,26 @@
     ],
     "category": "wigs",
     "condition": "new"
+  },
+  {
+    "id": "0021",
+    "model": "M0008",
+    "name": {
+      "es": "Afeitadora eléctrica Braun Series 3",
+      "en": "Braun Series 3 electric shaver"
+    },
+    "description": {
+      "es": "Afeitadora eléctrica Braun Series 3, nueva y sin uso, en su caja original. Incluye cable de carga, tapa protectora, cepillo y adaptador universal de viaje tal como se muestran en las fotos reales. Disponible en Higüey. Precio negociable.",
+      "en": "New, unused Braun Series 3 electric shaver in its original box. Includes charging cable, protective cap, cleaning brush and universal travel adapter as shown in the actual photos. Available in Higüey. Price negotiable."
+    },
+    "price": 5000,
+    "negotiable": true,
+    "status": "available",
+    "photos": [
+      "/assets/afeitadora-M0008-adaptador.webp",
+      "/assets/afeitadora-M0008-contenido.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
   }
 ]

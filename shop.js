@@ -47,7 +47,7 @@ const conditions={new:t('Nuevo','New'),like_new:t('Como nuevo','Like new'),used:
 const condition=p=>p.condition||'new';
 const statusLabel={available:t('Disponible','Available'),reserved:t('Reservado','Reserved'),ordered:t('Próximamente','Coming soon'),sold:t('Agotado','Sold out')};
 const photoOK=s=>typeof s==='string'&&/^\/assets\/[a-zA-Z0-9_./-]+\.(?:webp|jpg|jpeg|png)$/i.test(s)&&!s.includes('..');
-function valid(p){return p&&typeof p.id==='string'&&/^\d{4}$/.test(p.id)&&p.id!=='0000'&&(p.model===undefined||(typeof p.model==='string'&&/^[a-zA-Z0-9_-]{1,80}$/.test(p.model)))&&(p.category===undefined||Object.hasOwn(categories,p.category))&&(p.size===undefined||(typeof p.size==='string'&&p.size.trim().length>0&&p.size.length<=40))&&(p.color===undefined||localized(p.color))&&(p.condition===undefined||Object.hasOwn(conditions,p.condition))&&localized(p.name)&&localized(p.description)&&['available','reserved','sold','ordered'].includes(p.status)&&((p.status==='ordered'&&p.price===null)||(Number.isFinite(p.price)&&p.price>0))&&(p.status==='ordered'?p.preview===true:p.preview!==true)&&Array.isArray(p.photos)&&p.photos.length>0&&p.photos.every(photoOK);}
+function valid(p){return p&&typeof p.id==='string'&&/^\d{4}$/.test(p.id)&&p.id!=='0000'&&(p.model===undefined||(typeof p.model==='string'&&/^[a-zA-Z0-9_-]{1,80}$/.test(p.model)))&&(p.category===undefined||Object.hasOwn(categories,p.category))&&(p.size===undefined||(typeof p.size==='string'&&p.size.trim().length>0&&p.size.length<=40))&&(p.color===undefined||localized(p.color))&&(p.condition===undefined||Object.hasOwn(conditions,p.condition))&&(p.negotiable===undefined||typeof p.negotiable==='boolean')&&localized(p.name)&&localized(p.description)&&['available','reserved','sold','ordered'].includes(p.status)&&((p.status==='ordered'&&p.price===null)||(Number.isFinite(p.price)&&p.price>0))&&(p.status==='ordered'?p.preview===true:p.preview!==true)&&Array.isArray(p.photos)&&p.photos.length>0&&p.photos.every(photoOK);}
 function link(href,label,cls){const a=el('a',label,cls);a.href=href;return a}
 const crumbs=document.querySelector('#shop-breadcrumbs'),shopNav=document.querySelector('#shop-home-link');
 const backToShop=()=>link(path,t('← Volver a la tienda','← Back to shop'),'shop-back');
@@ -98,12 +98,12 @@ function productInquiry(p,msg){
  if(p.color)lines.push(t('Color: ','Color: ')+label(p.color));
  if(p.status!=='sold'&&Number.isFinite(p.price)&&p.price>0){
   const money=new Intl.NumberFormat(en?'en-US':'es-DO',{maximumFractionDigits:2}).format(p.price);
-  lines.push(t('Precio anunciado: RD$ ','Listed price: RD$ ')+money);
+  lines.push(t('Precio anunciado: RD$ ','Listed price: RD$ ')+money+(p.negotiable?t(' (negociable)',' (negotiable)'):''));
  }
  lines.push('https://by-maria-beauty-store.pages.dev'+path+'?id='+p.id);
  return lines.join('\n');
 }
-function card(p,onChange){const a=el('article',undefined,'product');a.id='product-'+p.id;const photos=gallery(p,onChange);a.append(photos,el('p',t('Artículo #','Item #')+p.id,'status'),el('h2',label(p.name)),el('p',label(p.description)),el('p',t('Estado: ','Condition: ')+conditions[condition(p)],'product-condition'),el('p',p.status==='ordered'?t('Imágenes ilustrativas; las fotos reales se publicarán al recibir el producto.','Illustrative images; actual photos will be posted upon receipt.'):undefined,'preview-note'),el('p',p.status==='ordered'&&p.price===null?t('Precio por confirmar','Price to be confirmed'):p.status==='sold'?t('Consultar precio y disponibilidad','Ask about price and availability'):('RD$ '+new Intl.NumberFormat(en?'en-US':'es-DO',{maximumFractionDigits:2}).format(p.price)+(p.maxPrice>p.price?' – RD$ '+new Intl.NumberFormat(en?'en-US':'es-DO',{maximumFractionDigits:2}).format(p.maxPrice):'')),'price'),el('p',({available:t('Disponible','Available'),reserved:t('Reservado','Reserved'),sold:t('Agotado','Sold out'),ordered:t('Disponible muy pronto','Available soon')})[p.status],'status'));
+function card(p,onChange){const a=el('article',undefined,'product');a.id='product-'+p.id;const photos=gallery(p,onChange);a.append(photos,el('p',t('Artículo #','Item #')+p.id,'status'),el('h2',label(p.name)),el('p',label(p.description)),el('p',t('Estado: ','Condition: ')+conditions[condition(p)],'product-condition'),el('p',p.status==='ordered'?t('Imágenes ilustrativas; las fotos reales se publicarán al recibir el producto.','Illustrative images; actual photos will be posted upon receipt.'):undefined,'preview-note'),el('p',p.status==='ordered'&&p.price===null?t('Precio por confirmar','Price to be confirmed'):p.status==='sold'?t('Consultar precio y disponibilidad','Ask about price and availability'):('RD$ '+new Intl.NumberFormat(en?'en-US':'es-DO',{maximumFractionDigits:2}).format(p.price)+(p.maxPrice>p.price?' – RD$ '+new Intl.NumberFormat(en?'en-US':'es-DO',{maximumFractionDigits:2}).format(p.maxPrice):'')+(p.negotiable?t(' · Negociable',' · Negotiable'):'')),'price'),el('p',({available:t('Disponible','Available'),reserved:t('Reservado','Reserved'),sold:t('Agotado','Sold out'),ordered:t('Disponible muy pronto','Available soon')})[p.status],'status'));
 if(p.status!=='ordered'&&p.count!==undefined)a.append(el('p',p.count+' '+t(p.count===1?'unidad disponible':'unidades disponibles',p.count===1?'unit available':'units available'),'status'));
  const details=[categories[category(p)],p.size?t('Talla: ','Size: ')+p.size:'',p.color?t('Color: ','Color: ')+label(p.color):''].filter(Boolean);a.append(el('p',details.join(' · '),'product-details'));
  a.append(link(path+'?id='+p.id,t('Ver artículo / compartir','View item / share')));
@@ -211,7 +211,7 @@ function renderShop(items){
  }
  draw();
 }
-fetch('/shop-products.json?v=20261217-04',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()}).then(data=>{
+fetch('/shop-products.json?v=20261217-05',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()}).then(data=>{
  if(!Array.isArray(data)||data.some(p=>!valid(p))||new Set(data.map(p=>p.id)).size!==data.length)throw Error('invalid catalog');
  const visible=data.filter(p=>p.hidden!==true),target=visible.find(p=>p.id===id);
  const sameModel=(a,b)=>modelKey(a)===modelKey(b);
