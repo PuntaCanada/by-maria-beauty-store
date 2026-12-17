@@ -80,4 +80,24 @@ test('Floating WhatsApp links offer a Spanish inquiry without JavaScript', () =>
   }
 });
 
-test('Bilingual partner directories and discreet homepage links',()=>{assert.ok(home.includes('id="partners-link" href="/partners.html"'));assert.ok(dictionary.includes("language==='en'?'/en/partners.html':'/partners.html'"));assert.ok(dictionary.includes('Related projects · Self-promotion'));const sitemap=fs.readFileSync('sitemap.xml','utf8');for(const lang of ['es','en']){const path=lang==='es'?'partners.html':'en/partners.html';const page=fs.readFileSync(path,'utf8');const links=[...page.matchAll(/<li><a href="([^"]+)"/g)].map(m=>m[1]);assert.deepEqual(links,["https://comparanetrd.pages.dev/","https://islaviva-rd.pages.dev/","https://vuelosrd.pages.dev/","https://oficiord.pages.dev/","https://recarganet-rd.pages.dev/","https://gewinnradar.pages.dev/","https://demoradar.pages.dev/","https://ahorrord.pages.dev/","https://hablard.pages.dev/","https://transporterd.pages.dev/","https://aprenderd.pages.dev/","https://handyfix.pages.dev/","https://dateiwerk.pages.dev/","https://voicefix.pages.dev/"]);assert.equal(new Set(links).size,14);assert.match(page,/simulat|simulaci/i);assert.ok(page.includes('<html lang="'+lang+'">'));assert.ok(page.includes('<link rel="canonical" href="https://by-maria-beauty-store.pages.dev/'+path+'">'));assert.ok(sitemap.includes('<loc>https://by-maria-beauty-store.pages.dev/'+path+'</loc>'));for(const other of ['es','en','x-default'])assert.ok(page.includes('hreflang="'+other+'" href="https://by-maria-beauty-store.pages.dev/'+(other==='en'?'en/':'')+'partners.html"'));}});
+test('Bilingual partner directories and discreet homepage links',()=>{assert.ok(home.includes('id="partners-link" href="/partners"'));assert.ok(dictionary.includes("language==='en'?'/en/partners':'/partners'"));assert.ok(dictionary.includes('Related projects · Self-promotion'));const sitemap=fs.readFileSync('sitemap.xml','utf8');for(const lang of ['es','en']){const path=lang==='es'?'partners.html':'en/partners.html';const page=fs.readFileSync(path,'utf8');const canonical=path.replace(/\.html$/,'');const links=[...page.matchAll(/<li><a href="([^"]+)"/g)].map(m=>m[1]);assert.deepEqual(links,["https://comparanetrd.pages.dev/","https://islaviva-rd.pages.dev/","https://vuelosrd.pages.dev/","https://oficiord.pages.dev/","https://recarganet-rd.pages.dev/","https://gewinnradar.pages.dev/","https://demoradar.pages.dev/","https://ahorrord.pages.dev/","https://hablard.pages.dev/","https://transporterd.pages.dev/","https://aprenderd.pages.dev/","https://handyfix.pages.dev/","https://dateiwerk.pages.dev/","https://voicefix.pages.dev/"]);assert.equal(new Set(links).size,14);assert.match(page,/simulat|simulaci/i);assert.ok(page.includes('<html lang="'+lang+'">'));assert.ok(page.includes('<link rel="canonical" href="https://by-maria-beauty-store.pages.dev/'+canonical+'">'));assert.ok(sitemap.includes('<loc>https://by-maria-beauty-store.pages.dev/'+canonical+'</loc>'));for(const other of ['es','en','x-default'])assert.ok(page.includes('hreflang="'+other+'" href="https://by-maria-beauty-store.pages.dev/'+(other==='en'?'en/':'')+'partners"'));}});
+
+test('shop metadata and structured data describe the local catalog without inventing inventory',()=>{
+ for(const [route,file,lang,keyword] of [['/tienda','tienda.html','es','Pelucas'],['/en/shop','en/shop.html','en','Wigs']]){
+   const page=fs.readFileSync(file,'utf8');
+   assert.ok(page.includes('<title>'+keyword));
+   assert.ok(page.includes('https://by-maria-beauty-store.pages.dev'+route+'"'));
+   const schema=JSON.parse(page.match(/<script type="application\/ld\+json">([^<]+)<\/script>/)[1]);
+   assert.equal(schema['@type'],'CollectionPage');
+   assert.equal(schema.inLanguage,lang);
+   assert.equal(schema.url,'https://by-maria-beauty-store.pages.dev'+route);
+   assert.doesNotMatch(JSON.stringify(schema),/InStock|aggregateRating|streetAddress/);
+ }
+ for(const page of [home,braids]){
+   const schemas=[...page.matchAll(/<script type="application\/ld\+json">([^<]+)<\/script>/g)].map(m=>JSON.parse(m[1]));
+   const service=schemas.find(s=>s['@type']==='Service');
+   assert.equal(service.areaServed.name,'Higüey');
+   assert.doesNotMatch(JSON.stringify(service),/streetAddress|aggregateRating|openingHours/);
+ }
+ assert.match(fs.readFileSync('404.html','utf8'),/name="robots" content="noindex"/);
+});
