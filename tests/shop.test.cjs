@@ -305,3 +305,25 @@ for(const lang of ['es','en']){
   const privateLink=await render(lang,products,'?id=0019');assert.ok(privateLink.catalog.hidden);
  });
 }
+
+for(const lang of ['es','en']){
+ test(lang+' ordered wig 0020: approved preview, four originals, unverified supplier dimensions and permanent inquiry',async()=>{
+  const units=products.filter(p=>p.model==='M0007');assert.equal(units.length,1);const p=units[0];
+  assert.equal(p.id,'0020');assert.equal(p.price,3500);assert.equal(p.status,'ordered');assert.equal(p.preview,true);assert.equal(p.category,'wigs');assert.equal(p.photos.length,4);assert.equal(new Set(p.photos).size,4);
+  assert.deepEqual(Object.keys(p).sort(),['category','condition','description','id','model','name','photos','preview','price','status'].sort());
+  for(const image of p.photos)assert.ok(fs.statSync('.'+image).size>0);
+  assert.ok(p.description[lang].includes('26'));assert.ok(p.description[lang].includes('13'));assert.ok(p.description[lang].includes(lang==='en'?'not yet been verified':'aún no se han verificado'));
+  const home=await render(lang,products);assert.equal(home.categoryGrid.children[0].children[0].src,'/assets/category-pelucas.webp');
+  const cat=await render(lang,products,'?category=wigs');assert.equal(cat.catalog.children.length,2);assert.ok(cat.catalog.children.some(c=>c.id==='product-0020'));assert.ok(cat.catalog.children.some(c=>c.id==='product-0001'));
+  const page=await render(lang,products,'?id=0020');const card=page.catalog.children[0];assert.equal(card.id,'product-0020');
+  const price='RD$ '+new Intl.NumberFormat(lang==='en'?'en-US':'es-DO').format(3500);
+  assert.ok(walk(card).some(x=>x.textContent===price));
+  assert.ok(walk(card).some(x=>x.textContent===(lang==='en'?'COMING SOON':'PRÓXIMAMENTE')));
+  const main=walk(card).find(x=>x.className==='photo-open');assert.equal(main.children[0].src,p.photos[0]);
+  for(const photo of p.photos.slice(1)){walk(card).find(x=>x.className==='photo-next').fire('click');assert.equal(main.children[0].src,photo);}
+  main.fire('click');assert.ok(walk(card).some(x=>x.tagName==='dialog'&&x.open));
+  const wa=walk(card).find(x=>x.className==='cta whatsapp-cta');const msg=decodeURIComponent(wa.href.split('?text=')[1]);
+  assert.ok(msg.includes(lang==='en'?'when it arrives':'cuando llegue'));assert.ok(msg.includes(price));assert.ok(msg.endsWith((lang==='en'?'/en/shop':'/tienda')+'?id=0020'));
+  assert.doesNotMatch(msg,/2148|2[.,]148|601101241680280|temu/);
+ });
+}
