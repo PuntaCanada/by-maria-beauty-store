@@ -314,7 +314,7 @@ for(const lang of ['es','en']){
   for(const image of p.photos)assert.ok(fs.statSync('.'+image).size>0);
   assert.ok(p.description[lang].includes('26'));assert.ok(p.description[lang].includes('13'));assert.ok(p.description[lang].includes(lang==='en'?'not yet been verified':'aún no se han verificado'));
   const home=await render(lang,products);assert.equal(home.categoryGrid.children[0].children[0].src,'/assets/category-pelucas.webp');
-  const cat=await render(lang,products,'?category=wigs');assert.equal(cat.catalog.children.length,2);assert.ok(cat.catalog.children.some(c=>c.id==='product-0020'));assert.ok(cat.catalog.children.some(c=>c.id==='product-0001'));
+  const cat=await render(lang,products,'?category=wigs');assert.equal(cat.catalog.children.length,3);assert.ok(cat.catalog.children.some(c=>c.id==='product-0020'));assert.ok(cat.catalog.children.some(c=>c.id==='product-0001'));
   const page=await render(lang,products,'?id=0020');const card=page.catalog.children[0];assert.equal(card.id,'product-0020');
   const price='RD$ '+new Intl.NumberFormat(lang==='en'?'en-US':'es-DO').format(3500);
   assert.ok(walk(card).some(x=>x.textContent===price));
@@ -325,5 +325,24 @@ for(const lang of ['es','en']){
   const wa=walk(card).find(x=>x.className==='cta whatsapp-cta');const msg=decodeURIComponent(wa.href.split('?text=')[1]);
   assert.ok(msg.includes(lang==='en'?'when it arrives':'cuando llegue'));assert.ok(msg.includes(price));assert.ok(msg.endsWith((lang==='en'?'/en/shop':'/tienda')+'?id=0020'));
   assert.doesNotMatch(msg,/2148|2[.,]148|601101241680280|temu/);
+ });
+}
+
+for(const lang of ['es','en']){
+ test(lang+' ordered bob wig 0003: stable article, five originals, price and upcoming WhatsApp inquiry',async()=>{
+  const units=products.filter(p=>p.model==='M0003');assert.equal(units.length,1);const p=units[0];
+  assert.equal(p.id,'0003');assert.equal(p.price,1500);assert.equal(p.status,'ordered');assert.equal(p.preview,true);assert.equal(p.category,'wigs');assert.equal(p.photos.length,5);assert.equal(new Set(p.photos).size,5);
+  assert.deepEqual(Object.keys(p).sort(),['category','color','condition','description','id','model','name','photos','preview','price','status'].sort());
+  for(const image of p.photos)assert.ok(fs.statSync('.'+image).size>0);
+  assert.ok(p.description[lang].includes('12'));assert.ok(p.description[lang].includes('Protein Silk'));
+  const home=await render(lang,products);assert.equal(home.categoryGrid.children[0].children[0].src,'/assets/category-pelucas.webp');
+  const cat=await render(lang,products,'?category=wigs');assert.deepEqual(cat.catalog.children.map(c=>c.id).sort(),['product-0001','product-0003','product-0020']);
+  const page=await render(lang,products,'?id=0003');const card=page.catalog.children[0];assert.equal(card.id,'product-0003');
+  const price='RD$ '+new Intl.NumberFormat(lang==='en'?'en-US':'es-DO').format(1500);
+  assert.ok(walk(card).some(x=>x.textContent===price));assert.ok(walk(card).some(x=>x.textContent===(lang==='en'?'COMING SOON':'PRÓXIMAMENTE')));
+  const main=walk(card).find(x=>x.className==='photo-open');assert.equal(main.children[0].src,p.photos[0]);for(const photo of p.photos.slice(1)){walk(card).find(x=>x.className==='photo-next').fire('click');assert.equal(main.children[0].src,photo);}
+  main.fire('click');assert.ok(walk(card).some(x=>x.tagName==='dialog'&&x.open));
+  const wa=walk(card).find(x=>x.className==='cta whatsapp-cta');const msg=decodeURIComponent(wa.href.split('?text=')[1]);
+  assert.ok(msg.includes(lang==='en'?'when it arrives':'cuando llegue'));assert.ok(msg.includes(price));assert.ok(msg.includes(p.color[lang]));assert.ok(msg.endsWith((lang==='en'?'/en/shop':'/tienda')+'?id=0003'));assert.doesNotMatch(msg,/749|606798597700431|temu/);
  });
 }

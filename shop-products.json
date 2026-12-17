@@ -24,6 +24,34 @@
     "condition": "new"
   },
   {
+    "id": "0003",
+    "model": "M0003",
+    "name": {
+      "es": "Peluca bob castaña con mechas rubias",
+      "en": "Brown bob wig with blonde highlights"
+    },
+    "description": {
+      "es": "Peluca de corte bob liso con raya en el centro, base castaña y mechas rubias. Según las imágenes y los datos del proveedor: largo de 12 pulgadas (aprox. 30 cm), material denominado «Protein Silk». La composición exacta, el largo y el color de la malla interior se verificarán al recibirla.",
+      "en": "Straight bob wig with a middle part, brown base and blonde highlights. According to supplier images and information: 12 inches (approx. 30 cm) long, material described as “Protein Silk”. Exact composition, length and inner cap color will be checked on arrival."
+    },
+    "price": 1500,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/peluca-M0003-modelo.webp",
+      "/assets/peluca-M0003-vistas.webp",
+      "/assets/peluca-M0003-longitud.webp",
+      "/assets/peluca-M0003-interior.webp",
+      "/assets/peluca-M0003-comparacion.webp"
+    ],
+    "category": "wigs",
+    "color": {
+      "es": "Castaño con mechas rubias",
+      "en": "Brown with blonde highlights"
+    },
+    "condition": "new"
+  },
+  {
     "id": "0004",
     "model": "M0004",
     "name": {
