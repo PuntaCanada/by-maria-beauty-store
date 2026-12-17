@@ -541,5 +541,55 @@
       "es": "Rojo",
       "en": "Red"
     }
+  },
+  {
+    "id": "0024",
+    "model": "M0010",
+    "name": {
+      "es": "Vestido largo halter crema con estampado de palmeras",
+      "en": "Cream palm-print halter dress"
+    },
+    "description": {
+      "es": "Vestido largo de estilo halter en tono crema con estampado de palmeras marrón, tirantes cruzados para anudar y abertura lateral, según la imagen del proveedor. Material, largo y medidas por confirmar al recibirlo. Solo incluye el vestido; joyas, bolso y zapatos no incluidos.",
+      "en": "Long cream halter-style dress with a brown palm print, crossed tie straps and a side slit, according to the supplier image. Fabric, length and measurements to be confirmed on arrival. Dress only; jewelry, bag and shoes are not included."
+    },
+    "price": 1700,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/vestido-M0010-frente.webp"
+    ],
+    "category": "clothing",
+    "condition": "new",
+    "size": "S",
+    "color": {
+      "es": "Crema / marrón",
+      "en": "Cream / brown"
+    }
+  },
+  {
+    "id": "0025",
+    "model": "M0010",
+    "name": {
+      "es": "Vestido largo halter crema con estampado de palmeras",
+      "en": "Cream palm-print halter dress"
+    },
+    "description": {
+      "es": "Vestido largo de estilo halter en tono crema con estampado de palmeras marrón, tirantes cruzados para anudar y abertura lateral, según la imagen del proveedor. Material, largo y medidas por confirmar al recibirlo. Solo incluye el vestido; joyas, bolso y zapatos no incluidos.",
+      "en": "Long cream halter-style dress with a brown palm print, crossed tie straps and a side slit, according to the supplier image. Fabric, length and measurements to be confirmed on arrival. Dress only; jewelry, bag and shoes are not included."
+    },
+    "price": 1700,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/vestido-M0010-frente.webp"
+    ],
+    "category": "clothing",
+    "condition": "new",
+    "size": "M",
+    "color": {
+      "es": "Crema / marrón",
+      "en": "Cream / brown"
+    }
   }
 ]
