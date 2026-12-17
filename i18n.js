@@ -34,7 +34,7 @@ function refresh(){
  if(document.documentElement.lang!==language)document.documentElement.lang=language;
  for(const a of document.querySelectorAll('.shop-link'))a.href=language==='en'?'/en/shop':'/tienda';
  const partners=document.querySelector('#partners-link');
- if(partners)partners.setAttribute('href',language==='en'?'/en/partners.html':'/partners.html');
+ if(partners)partners.setAttribute('href',language==='en'?'/en/partners':'/partners');
  for(const btn of document.querySelectorAll('[data-lang]')){
   const active=btn.getAttribute('data-lang')===language;
   btn.setAttribute('aria-pressed',active?'true':'false');
