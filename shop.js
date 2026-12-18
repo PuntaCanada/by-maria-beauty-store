@@ -215,7 +215,7 @@ function renderShop(items){
  }
  draw();
 }
-fetch('/shop-products.json?v=20261217-10',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()}).then(data=>{
+fetch('/shop-products.json?v=20261218-1',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()}).then(data=>{
  if(!Array.isArray(data)||data.some(p=>!valid(p))||new Set(data.map(p=>p.id)).size!==data.length)throw Error('invalid catalog');
  const visible=data.filter(p=>p.hidden!==true).map(p=>{if(!p.photos.includes(shaverAdvertisement)||(p.id==='0021'&&p.status==='available'&&p.price===5000&&p.negotiable===true))return p;const photos=p.photos.filter(photo=>photo!==shaverAdvertisement);return {...p,photos}}).filter(p=>p.photos.length),target=visible.find(p=>p.id===id);
  const sameModel=(a,b)=>modelKey(a)===modelKey(b);
