@@ -801,5 +801,31 @@
       "es": "Negro",
       "en": "Black"
     }
+  },
+  {
+    "id": "0034",
+    "model": "M0015",
+    "name": {
+      "es": "Peluca bob negra lisa con raya lateral, 35 cm",
+      "en": "Straight black bob wig with side part, 35 cm"
+    },
+    "description": {
+      "es": "Peluca negra lisa de estilo bob con raya lateral y largo de 35 cm según las imágenes del proveedor. Material y ajuste pendientes de verificar al recibirla.",
+      "en": "Straight black bob-style wig with a side part, measuring 35 cm according to supplier images. Material and fit to be verified on arrival."
+    },
+    "price": 1350,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/peluca-M0015-perfil.webp",
+      "/assets/peluca-M0015-frente.webp",
+      "/assets/peluca-M0015-largo.webp"
+    ],
+    "category": "wigs",
+    "condition": "new",
+    "color": {
+      "es": "Negro",
+      "en": "Black"
+    }
   }
 ]
