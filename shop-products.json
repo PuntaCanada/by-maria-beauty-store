@@ -882,5 +882,113 @@
       "es": "Castaño",
       "en": "Brown"
     }
+  },
+  {
+    "id": "0037",
+    "model": "M0018",
+    "name": {
+      "es": "Top corto con escote cuadrado",
+      "en": "Square-neck crop top"
+    },
+    "description": {
+      "es": "Top corto sin mangas con tirantes anchos y escote cuadrado. Talla XS. Precio por una pieza, no por el conjunto. Composición y medidas por confirmar al recibirlo.",
+      "en": "Sleeveless crop top with wide straps and a square neckline. Size XS. Price per individual top, not per set. Fabric composition and measurements to be verified on arrival."
+    },
+    "price": 400,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/top-M0018-rojo.webp",
+      "/assets/top-M0018-colores-frente.webp",
+      "/assets/top-M0018-colores-atras.webp"
+    ],
+    "category": "clothing",
+    "size": "XS",
+    "color": {
+      "es": "Rojo",
+      "en": "Red"
+    },
+    "condition": "new"
+  },
+  {
+    "id": "0038",
+    "model": "M0018",
+    "name": {
+      "es": "Top corto con escote cuadrado",
+      "en": "Square-neck crop top"
+    },
+    "description": {
+      "es": "Top corto sin mangas con tirantes anchos y escote cuadrado. Talla XS. Precio por una pieza, no por el conjunto. Composición y medidas por confirmar al recibirlo.",
+      "en": "Sleeveless crop top with wide straps and a square neckline. Size XS. Price per individual top, not per set. Fabric composition and measurements to be verified on arrival."
+    },
+    "price": 400,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/top-M0018-vino.webp",
+      "/assets/top-M0018-colores-frente.webp",
+      "/assets/top-M0018-colores-atras.webp"
+    ],
+    "category": "clothing",
+    "size": "XS",
+    "color": {
+      "es": "Borgoña",
+      "en": "Burgundy"
+    },
+    "condition": "new"
+  },
+  {
+    "id": "0039",
+    "model": "M0018",
+    "name": {
+      "es": "Top corto con escote cuadrado",
+      "en": "Square-neck crop top"
+    },
+    "description": {
+      "es": "Top corto sin mangas con tirantes anchos y escote cuadrado. Talla XS. Precio por una pieza, no por el conjunto. Composición y medidas por confirmar al recibirlo.",
+      "en": "Sleeveless crop top with wide straps and a square neckline. Size XS. Price per individual top, not per set. Fabric composition and measurements to be verified on arrival."
+    },
+    "price": 400,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/top-M0018-blanco.webp",
+      "/assets/top-M0018-colores-frente.webp",
+      "/assets/top-M0018-colores-atras.webp"
+    ],
+    "category": "clothing",
+    "size": "XS",
+    "color": {
+      "es": "Blanco",
+      "en": "White"
+    },
+    "condition": "new"
+  },
+  {
+    "id": "0040",
+    "model": "M0018",
+    "name": {
+      "es": "Top corto con escote cuadrado",
+      "en": "Square-neck crop top"
+    },
+    "description": {
+      "es": "Top corto sin mangas con tirantes anchos y escote cuadrado. Talla XS. Precio por una pieza, no por el conjunto. Composición y medidas por confirmar al recibirlo.",
+      "en": "Sleeveless crop top with wide straps and a square neckline. Size XS. Price per individual top, not per set. Fabric composition and measurements to be verified on arrival."
+    },
+    "price": 400,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/top-M0018-negro.webp",
+      "/assets/top-M0018-colores-frente.webp",
+      "/assets/top-M0018-colores-atras.webp"
+    ],
+    "category": "clothing",
+    "size": "XS",
+    "color": {
+      "es": "Negro",
+      "en": "Black"
+    },
+    "condition": "new"
   }
 ]
