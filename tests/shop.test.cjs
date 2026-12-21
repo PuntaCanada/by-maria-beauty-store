@@ -314,7 +314,7 @@ for(const lang of ['es','en']){
   for(const image of p.photos)assert.ok(fs.statSync('.'+image).size>0);
   assert.ok(p.description[lang].includes('26'));assert.ok(p.description[lang].includes('13'));assert.ok(p.description[lang].includes(lang==='en'?'not yet been verified':'aún no se han verificado'));
   const home=await render(lang,products);assert.equal(home.categoryGrid.children[0].children[0].src,'/assets/category-pelucas.webp');
-  const cat=await render(lang,products,'?category=wigs');assert.equal(cat.catalog.children.length,5);assert.ok(cat.catalog.children.some(c=>c.id==='product-0027'));assert.ok(cat.catalog.children.some(c=>c.id==='product-0020'));assert.ok(cat.catalog.children.some(c=>c.id==='product-0001'));
+  const cat=await render(lang,products,'?category=wigs');assert.equal(cat.catalog.children.length,6);assert.ok(cat.catalog.children.some(c=>c.id==='product-0033'));assert.ok(cat.catalog.children.some(c=>c.id==='product-0027'));assert.ok(cat.catalog.children.some(c=>c.id==='product-0020'));assert.ok(cat.catalog.children.some(c=>c.id==='product-0001'));
   const page=await render(lang,products,'?id=0020');const card=page.catalog.children[0];assert.equal(card.id,'product-0020');
   const price='RD$ '+new Intl.NumberFormat(lang==='en'?'en-US':'es-DO').format(3500);
   assert.ok(walk(card).some(x=>x.textContent===price));
@@ -337,7 +337,7 @@ for(const lang of ['es','en']){
   for(const image of p.photos)assert.ok(fs.statSync('.'+image).size>0);
   assert.ok(p.description[lang].includes('12'));assert.ok(p.description[lang].includes('Protein Silk'));
   const home=await render(lang,products);assert.equal(home.categoryGrid.children[0].children[0].src,'/assets/category-pelucas.webp');
-  const cat=await render(lang,products,'?category=wigs');assert.deepEqual(cat.catalog.children.map(c=>c.id).sort(),['product-0001','product-0002','product-0003','product-0020','product-0027']);
+  const cat=await render(lang,products,'?category=wigs');assert.deepEqual(cat.catalog.children.map(c=>c.id).sort(),['product-0001','product-0002','product-0003','product-0020','product-0027','product-0033']);
   const page=await render(lang,products,'?id=0003');const card=page.catalog.children[0];assert.equal(card.id,'product-0003');
   const price='RD$ '+new Intl.NumberFormat(lang==='en'?'en-US':'es-DO').format(1500);
   assert.ok(walk(card).some(x=>x.textContent===price));assert.ok(walk(card).some(x=>x.textContent===(lang==='en'?'COMING SOON':'PRÓXIMAMENTE')));
@@ -356,7 +356,7 @@ for(const lang of ['es','en']){
   for(const image of p.photos)assert.ok(fs.statSync('.'+image).size>0);
   assert.ok(p.description[lang].includes('20'));assert.ok(p.description[lang].includes(lang==='en'?'synthetic fiber':'fibra sintética'));
   const home=await render(lang,products);assert.equal(home.categoryGrid.children[0].children[0].src,'/assets/category-pelucas.webp');
-  const cat=await render(lang,products,'?category=wigs');assert.deepEqual(cat.catalog.children.map(c=>c.id).sort(),['product-0001','product-0002','product-0003','product-0020','product-0027']);
+  const cat=await render(lang,products,'?category=wigs');assert.deepEqual(cat.catalog.children.map(c=>c.id).sort(),['product-0001','product-0002','product-0003','product-0020','product-0027','product-0033']);
   const page=await render(lang,products,'?id=0002');const card=page.catalog.children[0];assert.equal(card.id,'product-0002');
   const price='RD$ '+new Intl.NumberFormat(lang==='en'?'en-US':'es-DO').format(2000);
   assert.ok(walk(card).some(x=>x.textContent===price));assert.ok(walk(card).some(x=>x.textContent===(lang==='en'?'COMING SOON':'PRÓXIMAMENTE')));
@@ -448,3 +448,5 @@ for(const lang of ['es','en']){
 }
 
 for(const lang of ['es','en']){ test(lang+' sandals 0030–0032: grouped color and size variants and individual galleries',async()=>{const rows=products.filter(p=>p.model==='M0013');assert.deepEqual(rows.map(p=>[p.id,p.color.en,p.size,p.price]),[['0030','Silver','US 8',1300],['0031','Gold','US 8',1300],['0032','Gold','US 9',1300]]);assert.equal(rows[1].photos[0],'/assets/sandalias-M0013-dorado.webp');assert.deepEqual(rows[1].photos,rows[2].photos);assert.notDeepEqual(rows[0].photos,rows[1].photos);assert.ok(fs.statSync('.'+rows[1].photos[0]).size>0);const list=await render(lang,products,'?category=clothing');assert.equal(list.catalog.children.filter(c=>['product-0030','product-0031','product-0032'].includes(c.id)).length,1);const c=list.catalog.children.find(x=>x.id==='product-0030');const option=s=>walk(c).find(x=>x.className.startsWith('variant-option')&&x.textContent===s);option(lang==='en'?'Gold':'Dorado').fire('click');assert.equal(c.id,'product-0031');assert.equal(walk(c).find(x=>x.className==='photo-open').children[0].src,rows[1].photos[0]);option('US 9').fire('click');assert.equal(c.id,'product-0032');for(const p of rows){const page=await render(lang,products,'?id='+p.id);const c=page.catalog.children[0];assert.equal(c.id,'product-'+p.id);const msg=decodeURIComponent(walk(c).find(x=>x.className==='cta whatsapp-cta').href.split('?text=')[1]);assert.ok(msg.endsWith((lang==='en'?'/en/shop':'/tienda')+'?id='+p.id));assert.doesNotMatch(msg,/684|temu|libfile/);}});}
+
+for(const lang of ['es','en']){ test(lang+' black bob 0033: ordered preview, three photos and price',async()=>{const p=products.find(x=>x.id==='0033');assert.equal(p.model,'M0014');assert.equal(p.price,1100);assert.equal(p.status,'ordered');assert.equal(p.preview,true);assert.equal(p.photos.length,3);assert.equal(p.color.en,'Black');assert.ok(p.photos.every(x=>fs.statSync('.'+x).size>0));assert.ok(Object.keys(p).every(k=>['id','model','name','description','price','status','preview','photos','category','condition','color'].includes(k)));const page=await render(lang,products,'?id=0033');const c=page.catalog.children[0];assert.equal(c.id,'product-0033');assert.ok(walk(c).some(x=>x.textContent===(lang==='en'?'COMING SOON':'PRÓXIMAMENTE')));const main=walk(c).find(x=>x.className==='photo-open');assert.equal(main.children[0].src,p.photos[0]);for(const photo of p.photos.slice(1)){walk(c).find(x=>x.className==='photo-next').fire('click');assert.equal(main.children[0].src,photo);}const msg=decodeURIComponent(walk(c).find(x=>x.className==='cta whatsapp-cta').href.split('?text=')[1]);assert.ok(msg.endsWith((lang==='en'?'/en/shop':'/tienda')+'?id=0033'));assert.doesNotMatch(msg,/525|temu|libfile/);});}

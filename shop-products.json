@@ -775,5 +775,31 @@
       "en": "Gold"
     },
     "size": "US 9"
+  },
+  {
+    "id": "0033",
+    "model": "M0014",
+    "name": {
+      "es": "Peluca bob negra lisa con flequillo",
+      "en": "Straight black bob wig with bangs"
+    },
+    "description": {
+      "es": "Peluca negra de estilo bob, lisa, con flequillo recto y corte a la altura de la mandíbula según las imágenes del proveedor. Material, largo exacto y ajuste pendientes de verificar al recibirla.",
+      "en": "Straight black bob-style wig with blunt bangs and a jaw-length cut according to supplier images. Material, exact length and fit to be verified on arrival."
+    },
+    "price": 1100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/peluca-M0014-modelo.webp",
+      "/assets/peluca-M0014-comparacion.webp",
+      "/assets/peluca-M0014-cuidados.webp"
+    ],
+    "category": "wigs",
+    "condition": "new",
+    "color": {
+      "es": "Negro",
+      "en": "Black"
+    }
   }
 ]
