@@ -724,6 +724,56 @@
       "es": "Plateado",
       "en": "Silver"
     },
-    "size": "US 8 (CN 40)"
+    "size": "US 8"
+  },
+  {
+    "id": "0031",
+    "model": "M0013",
+    "name": {
+      "es": "Sandalias planas doradas con brillo",
+      "en": "Gold glitter flat sandals"
+    },
+    "description": {
+      "es": "Sandalias planas doradas con tiras brillantes y punta cuadrada según la foto del proveedor. Tallas US 8 y US 9; materiales, medidas y ajuste por confirmar al recibirlas.",
+      "en": "Women's flat gold sandals with glitter straps and square toe according to supplier photo. US sizes 8 and 9; materials, measurements and fit to be confirmed on arrival."
+    },
+    "price": 1300,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/sandalias-M0013-dorado.webp"
+    ],
+    "category": "clothing",
+    "condition": "new",
+    "color": {
+      "es": "Dorado",
+      "en": "Gold"
+    },
+    "size": "US 8"
+  },
+  {
+    "id": "0032",
+    "model": "M0013",
+    "name": {
+      "es": "Sandalias planas doradas con brillo",
+      "en": "Gold glitter flat sandals"
+    },
+    "description": {
+      "es": "Sandalias planas doradas con tiras brillantes y punta cuadrada según la foto del proveedor. Tallas US 8 y US 9; materiales, medidas y ajuste por confirmar al recibirlas.",
+      "en": "Women's flat gold sandals with glitter straps and square toe according to supplier photo. US sizes 8 and 9; materials, measurements and fit to be confirmed on arrival."
+    },
+    "price": 1300,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/sandalias-M0013-dorado.webp"
+    ],
+    "category": "clothing",
+    "condition": "new",
+    "color": {
+      "es": "Dorado",
+      "en": "Gold"
+    },
+    "size": "US 9"
   }
 ]
