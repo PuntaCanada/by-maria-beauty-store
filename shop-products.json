@@ -855,5 +855,32 @@
       "es": "Castaño con mechas rubias doradas",
       "en": "Brown with golden blonde highlights"
     }
+  },
+  {
+    "id": "0036",
+    "model": "M0017",
+    "name": {
+      "es": "Peluca larga ondulada castaña con raya al medio, 62 cm",
+      "en": "Long wavy brown wig with middle part, 62 cm"
+    },
+    "description": {
+      "es": "Peluca castaña de ondas suaves y raya al medio. Largo de 62 cm y redecilla para el cabello incluida según las imágenes del proveedor. Material, medidas y contenido pendientes de verificar al recibirla.",
+      "en": "Brown wig with soft waves and a middle part. Length 62 cm and hair net included according to supplier images. Material, measurements and package contents to be verified on arrival."
+    },
+    "price": 1500,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/peluca-M0017-comparacion.webp",
+      "/assets/peluca-M0017-modelo.webp",
+      "/assets/peluca-M0017-largo.webp",
+      "/assets/peluca-M0017-set.webp"
+    ],
+    "category": "wigs",
+    "condition": "new",
+    "color": {
+      "es": "Castaño",
+      "en": "Brown"
+    }
   }
 ]
