@@ -1,13 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://by-maria-beauty-store.pages.dev/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://by-maria-beauty-store.pages.dev/</loc><lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://by-maria-beauty-store.pages.dev/trenzas</loc>
   </url>
   <url><loc>https://by-maria-beauty-store.pages.dev/partners</loc><xhtml:link rel="alternate" hreflang="es" href="https://by-maria-beauty-store.pages.dev/partners"/><xhtml:link rel="alternate" hreflang="en" href="https://by-maria-beauty-store.pages.dev/en/partners"/><xhtml:link rel="alternate" hreflang="x-default" href="https://by-maria-beauty-store.pages.dev/partners"/></url>
   <url><loc>https://by-maria-beauty-store.pages.dev/en/partners</loc><xhtml:link rel="alternate" hreflang="es" href="https://by-maria-beauty-store.pages.dev/partners"/><xhtml:link rel="alternate" hreflang="en" href="https://by-maria-beauty-store.pages.dev/en/partners"/><xhtml:link rel="alternate" hreflang="x-default" href="https://by-maria-beauty-store.pages.dev/partners"/></url>
-  <url><loc>https://by-maria-beauty-store.pages.dev/tienda</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://by-maria-beauty-store.pages.dev/tienda"/><xhtml:link rel="alternate" hreflang="en" href="https://by-maria-beauty-store.pages.dev/en/shop"/><xhtml:link rel="alternate" hreflang="x-default" href="https://by-maria-beauty-store.pages.dev/tienda"/></url>
-  <url><loc>https://by-maria-beauty-store.pages.dev/en/shop</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://by-maria-beauty-store.pages.dev/tienda"/><xhtml:link rel="alternate" hreflang="en" href="https://by-maria-beauty-store.pages.dev/en/shop"/><xhtml:link rel="alternate" hreflang="x-default" href="https://by-maria-beauty-store.pages.dev/tienda"/></url>
+  <url><loc>https://by-maria-beauty-store.pages.dev/tienda</loc><lastmod>2026-12-21</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://by-maria-beauty-store.pages.dev/tienda"/><xhtml:link rel="alternate" hreflang="en" href="https://by-maria-beauty-store.pages.dev/en/shop"/><xhtml:link rel="alternate" hreflang="x-default" href="https://by-maria-beauty-store.pages.dev/tienda"/></url>
+  <url><loc>https://by-maria-beauty-store.pages.dev/en/shop</loc><lastmod>2026-12-21</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://by-maria-beauty-store.pages.dev/tienda"/><xhtml:link rel="alternate" hreflang="en" href="https://by-maria-beauty-store.pages.dev/en/shop"/><xhtml:link rel="alternate" hreflang="x-default" href="https://by-maria-beauty-store.pages.dev/tienda"/></url>
+  <url><loc>https://by-maria-beauty-store.pages.dev/pelucas</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://by-maria-beauty-store.pages.dev/productos-de-belleza</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://by-maria-beauty-store.pages.dev/ropa-de-mujer</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://by-maria-beauty-store.pages.dev/pestanas-y-cejas</loc><lastmod>2026-12-21</lastmod></url>
 </urlset>

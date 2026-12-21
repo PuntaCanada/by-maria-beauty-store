@@ -2,7 +2,7 @@
 const en=document.documentElement.lang==='en', lang=en?'en':'es', path=en?'/en/shop':'/tienda';
 const t=(es,english)=>en?english:es;
 const catalog=document.querySelector('#shop-catalog'), empty=document.querySelector('#shop-empty'), notice=document.querySelector('#shop-notice');
-const params=new URLSearchParams(location.search), id=params.get('id'), requestedCategory=params.get('category'), favoritesPage=!id&&params.get('favorites')==='1';
+const params=new URLSearchParams(location.search), id=params.get('id'), requestedCategory=document.documentElement.dataset.shopCategory||params.get('category'), favoritesPage=!id&&params.get('favorites')==='1';
 const switcher=document.querySelector('[data-language]');
 if(id&&/^\d{4}$/.test(id))switcher.href+=( '?id='+id );
 else if(favoritesPage)switcher.href+='?favorites=1';
@@ -124,7 +124,7 @@ function renderCategories(items){
  for(const [key,name] of Object.entries(categories)){
   const collection=modelGroups(items.filter(p=>category(p)===key)).sort((a,b)=>rank.indexOf(a.status)-rank.indexOf(b.status));
   const tile=el(collection.length?'a':'div',undefined,'category-tile'+(collection.length?'':' upcoming')+(active===key?' selected':''));
-  if(collection.length){tile.href=path+'?category='+key;if(active===key)tile.setAttribute('aria-current','true')}
+  if(collection.length){tile.href=!en&&({wigs:'/pelucas',beauty:'/productos-de-belleza',clothing:'/ropa-de-mujer'})[key]||path+'?category='+key;if(active===key)tile.setAttribute('aria-current','true')}
   const wornClothingPhoto=key==='clothing'?collection[0]?.photos.find(photo=>photo.endsWith('-modelo-frente.webp')):undefined;
   const beautyCover=key==='beauty'?collection.find(model=>model.variants.some(variant=>variant.model==='M0005'))?.photos[0]:undefined;
   const picture=el('img');picture.src=pinnedCategoryArt[key]||wornClothingPhoto||beautyCover||collection[0]?.photos[0]||categoryArt[key];picture.alt='';picture.width=640;picture.height=400;picture.loading='lazy';picture.decoding='async';
@@ -227,11 +227,11 @@ fetch('/shop-products.json?v=20261218-1',{cache:'no-store'}).then(r=>{if(!r.ok)t
  }
  if(selectedCategory){
   const heading=document.querySelector('.intro h1');
-  heading.textContent=categories[selectedCategory];
+  if(!document.documentElement.dataset.shopCategory)heading.textContent=categories[selectedCategory];
   notice.hidden=false;notice.replaceChildren(backToShop());breadcrumbs(categories[selectedCategory]);
   if(!items.length){empty.hidden=true;results.hidden=false;results.textContent=t('Próximamente','Coming soon')}
  }
- if(id){notice.hidden=false;notice.replaceChildren(backToShop());breadcrumbs(target?label(target.name):t('Artículo','Item'),target);if(!items.length){notice.prepend(document.createTextNode(t('Artículo no encontrado. ','Item not found. ')));empty.hidden=true}}
+ if(id){if(target){const name=label(target.name),detail=label(target.description),url=location.origin+path+'?id='+target.id;document.title=name+t(' en Higüey | By María Beauty & Store',' in Higüey | By María Beauty & Store');document.querySelector('meta[name="description"]').content=detail.slice(0,200);document.querySelector('link[rel="canonical"]').href=url;document.querySelectorAll('link[rel="alternate"][hreflang]').forEach(a=>{const l=a.hreflang;a.href=location.origin+(l==='en'?'/en/shop':'/tienda')+'?id='+target.id});document.querySelector('.intro h1').textContent=name;}notice.hidden=false;notice.replaceChildren(backToShop());breadcrumbs(target?label(target.name):t('Artículo','Item'),target);if(!items.length){notice.prepend(document.createTextNode(t('Artículo no encontrado. ','Item not found. ')));empty.hidden=true}}
  renderCategories(visible);
  if(items.length)renderShop(items);
  if(id&&target)demandEvent('shop-product-view',target.id);
