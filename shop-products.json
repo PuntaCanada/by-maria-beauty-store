@@ -614,5 +614,116 @@
     ],
     "category": "wigs",
     "condition": "new"
+  },
+  {
+    "id": "0027",
+    "model": "M0011",
+    "name": {
+      "es": "Peluca larga ondulada con reflejos marrones, 71,12 cm",
+      "en": "Long wavy wig with brown highlights, 71.12 cm"
+    },
+    "description": {
+      "es": "Peluca ondulada de 28 pulgadas (71,12 cm) en tono marrón oscuro con reflejos, SP4/30, según las imágenes del proveedor. Las imágenes indican raya al medio, red interior elástica, cuatro peines y correa ajustable; el proveedor la anuncia como mezcla de cabello humano. Composición, medidas y características pendientes de verificar al recibirla.",
+      "en": "28-inch (71.12 cm) wavy wig in dark brown with highlights, shade SP4/30, according to supplier images. Images indicate a center part, elastic inner net, four combs and adjustable strap; advertised by the supplier as a human hair blend. Composition, dimensions and features to be verified on arrival."
+    },
+    "price": 3200,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/peluca-M0011-modelo.webp",
+      "/assets/peluca-M0011-comparacion.webp",
+      "/assets/peluca-M0011-maniqui.webp",
+      "/assets/peluca-M0011-atras.webp",
+      "/assets/peluca-M0011-interior.webp",
+      "/assets/peluca-M0011-cuidados.webp",
+      "/assets/peluca-M0011-notas.webp"
+    ],
+    "category": "wigs",
+    "condition": "new",
+    "color": {
+      "es": "Marrón oscuro con reflejos (SP4/30)",
+      "en": "Dark brown with highlights (SP4/30)"
+    }
+  },
+  {
+    "id": "0028",
+    "model": "M0012",
+    "name": {
+      "es": "Vestido corto rosa satinado con fruncido",
+      "en": "Pink satin-look ruched mini dress"
+    },
+    "description": {
+      "es": "Vestido corto rosa ajustado, con acabado brillante, fruncido lateral y tirantes finos ajustables según las imágenes del proveedor. Disponible en tallas S y M; tejido, medidas y ajuste por confirmar al recibirlo. Solo incluye el vestido.",
+      "en": "Fitted pink mini dress with a shiny satin-look finish, side ruching and thin adjustable straps according to supplier images. Sizes S and M; fabric, measurements and fit to be confirmed on arrival. Dress only."
+    },
+    "price": 1000,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/vestido-M0012-modelo-frente.webp",
+      "/assets/vestido-M0012-frente.webp",
+      "/assets/vestido-M0012-lateral.webp",
+      "/assets/vestido-M0012-atras.webp"
+    ],
+    "category": "clothing",
+    "condition": "new",
+    "color": {
+      "es": "Rosa",
+      "en": "Pink"
+    },
+    "size": "S"
+  },
+  {
+    "id": "0029",
+    "model": "M0012",
+    "name": {
+      "es": "Vestido corto rosa satinado con fruncido",
+      "en": "Pink satin-look ruched mini dress"
+    },
+    "description": {
+      "es": "Vestido corto rosa ajustado, con acabado brillante, fruncido lateral y tirantes finos ajustables según las imágenes del proveedor. Disponible en tallas S y M; tejido, medidas y ajuste por confirmar al recibirlo. Solo incluye el vestido.",
+      "en": "Fitted pink mini dress with a shiny satin-look finish, side ruching and thin adjustable straps according to supplier images. Sizes S and M; fabric, measurements and fit to be confirmed on arrival. Dress only."
+    },
+    "price": 1000,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/vestido-M0012-modelo-frente.webp",
+      "/assets/vestido-M0012-frente.webp",
+      "/assets/vestido-M0012-lateral.webp",
+      "/assets/vestido-M0012-atras.webp"
+    ],
+    "category": "clothing",
+    "condition": "new",
+    "color": {
+      "es": "Rosa",
+      "en": "Pink"
+    },
+    "size": "M"
+  },
+  {
+    "id": "0030",
+    "model": "M0013",
+    "name": {
+      "es": "Sandalias planas plateadas con brillo",
+      "en": "Silver glitter flat sandals"
+    },
+    "description": {
+      "es": "Sandalias planas plateadas de mujer con tiras brillantes, detalles dorados y punta cuadrada según la foto del proveedor. Talla de etiqueta US 8 (CN 40); materiales, medidas y ajuste por confirmar al recibirlas.",
+      "en": "Women's flat silver sandals with glitter straps, gold-tone detailing and square toe according to supplier photo. Label size US 8 (CN 40); materials, dimensions and fit to be confirmed on arrival."
+    },
+    "price": 1300,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/sandalias-M0013-plata.webp"
+    ],
+    "category": "clothing",
+    "condition": "new",
+    "color": {
+      "es": "Plateado",
+      "en": "Silver"
+    },
+    "size": "US 8 (CN 40)"
   }
 ]
