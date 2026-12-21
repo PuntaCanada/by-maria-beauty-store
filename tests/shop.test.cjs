@@ -307,8 +307,8 @@ for(const lang of ['es','en']){
 }
 
 for(const lang of ['es','en']){
- test(lang+' ordered wig 0020: approved preview, four originals, unverified supplier dimensions and permanent inquiry',async()=>{
-  const units=products.filter(p=>p.model==='M0007');assert.equal(units.length,1);const p=units[0];
+ test(lang+' ordered wigs 0020/0026: same model, approved preview, four originals, unverified supplier dimensions and permanent inquiries',async()=>{
+  const units=products.filter(p=>p.model==='M0007');assert.deepEqual(units.map(p=>p.id),['0020','0026']);const p=units[0];assert.deepEqual(units[1],{...p,id:'0026'});
   assert.equal(p.id,'0020');assert.equal(p.price,3500);assert.equal(p.status,'ordered');assert.equal(p.preview,true);assert.equal(p.category,'wigs');assert.equal(p.photos.length,4);assert.equal(new Set(p.photos).size,4);
   assert.deepEqual(Object.keys(p).sort(),['category','condition','description','id','model','name','photos','preview','price','status'].sort());
   for(const image of p.photos)assert.ok(fs.statSync('.'+image).size>0);
@@ -324,7 +324,8 @@ for(const lang of ['es','en']){
   main.fire('click');assert.ok(walk(card).some(x=>x.tagName==='dialog'&&x.open));
   const wa=walk(card).find(x=>x.className==='cta whatsapp-cta');const msg=decodeURIComponent(wa.href.split('?text=')[1]);
   assert.ok(msg.includes(lang==='en'?'when it arrives':'cuando llegue'));assert.ok(msg.includes(price));assert.ok(msg.endsWith((lang==='en'?'/en/shop':'/tienda')+'?id=0020'));
-  assert.doesNotMatch(msg,/2148|2[.,]148|601101241680280|temu/);
+  assert.doesNotMatch(msg,/2148|2[.,]148|1318|1[.,]318|601101241680280|temu/);
+  const restock=await render(lang,products,'?id=0026');assert.equal(restock.catalog.children.length,1);const restockMsg=decodeURIComponent(walk(restock.catalog.children[0]).find(x=>x.className==='cta whatsapp-cta').href.split('?text=')[1]);assert.ok(restockMsg.endsWith((lang==='en'?'/en/shop':'/tienda')+'?id=0026'));assert.ok(restockMsg.includes(price));assert.doesNotMatch(restockMsg,/1318|1[.,]318|temu/);
  });
 }
 

@@ -591,5 +591,28 @@
       "es": "Crema / marrón",
       "en": "Cream / brown"
     }
+  },
+  {
+    "id": "0026",
+    "model": "M0007",
+    "name": {
+      "es": "Peluca lace front ondulada, marrón oscuro",
+      "en": "Dark brown wavy lace-front wig"
+    },
+    "description": {
+      "es": "Peluca larga ondulada, de tono marrón oscuro según las imágenes originales del proveedor. Las imágenes indican un largo de 26 pulgadas (66,04 cm) y un encaje frontal de 13 pulgadas (33,02 cm) de ancho; la longitud, el color exacto y el material aún no se han verificado.",
+      "en": "Long wavy wig in a dark brown tone according to original supplier images. Images indicate a length of 26 inches (66.04 cm) and a 13-inch (33.02 cm) frontal lace width; length, exact color and hair material have not yet been verified."
+    },
+    "price": 3500,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/peluca-M0007-modelo.webp",
+      "/assets/peluca-M0007-maniqui.webp",
+      "/assets/peluca-M0007-lace.webp",
+      "/assets/peluca-M0007-comparacion.webp"
+    ],
+    "category": "wigs",
+    "condition": "new"
   }
 ]
