@@ -827,5 +827,33 @@
       "es": "Negro",
       "en": "Black"
     }
+  },
+  {
+    "id": "0035",
+    "model": "M0016",
+    "name": {
+      "es": "Peluca larga ondulada castaña con mechas rubias, 76,2 cm",
+      "en": "Long wavy brown wig with blonde highlights, 76.2 cm"
+    },
+    "description": {
+      "es": "Peluca larga con ondas amplias y mechas rubias doradas sobre una base castaña. Largo de 76,2 cm (30 pulgadas) según las imágenes del proveedor. Material y ajuste pendientes de verificar al recibirla.",
+      "en": "Long wig with flowing waves and golden blonde highlights on a brown base. Length 76.2 cm (30 inches) according to supplier images. Material and fit to be verified on arrival."
+    },
+    "price": 2600,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/peluca-M0016-modelo.webp",
+      "/assets/peluca-M0016-posterior.webp",
+      "/assets/peluca-M0016-largo.webp",
+      "/assets/peluca-M0016-estilo.webp",
+      "/assets/peluca-M0016-360.webp"
+    ],
+    "category": "wigs",
+    "condition": "new",
+    "color": {
+      "es": "Castaño con mechas rubias doradas",
+      "en": "Brown with golden blonde highlights"
+    }
   }
 ]
