@@ -894,7 +894,7 @@
       "es": "Top corto sin mangas con tirantes anchos y escote cuadrado. Talla XS. Precio por una pieza, no por el conjunto. Composición y medidas por confirmar al recibirlo.",
       "en": "Sleeveless crop top with wide straps and a square neckline. Size XS. Price per individual top, not per set. Fabric composition and measurements to be verified on arrival."
     },
-    "price": 400,
+    "price": 550,
     "status": "ordered",
     "preview": true,
     "photos": [
@@ -921,7 +921,7 @@
       "es": "Top corto sin mangas con tirantes anchos y escote cuadrado. Talla XS. Precio por una pieza, no por el conjunto. Composición y medidas por confirmar al recibirlo.",
       "en": "Sleeveless crop top with wide straps and a square neckline. Size XS. Price per individual top, not per set. Fabric composition and measurements to be verified on arrival."
     },
-    "price": 400,
+    "price": 550,
     "status": "ordered",
     "preview": true,
     "photos": [
@@ -948,7 +948,7 @@
       "es": "Top corto sin mangas con tirantes anchos y escote cuadrado. Talla XS. Precio por una pieza, no por el conjunto. Composición y medidas por confirmar al recibirlo.",
       "en": "Sleeveless crop top with wide straps and a square neckline. Size XS. Price per individual top, not per set. Fabric composition and measurements to be verified on arrival."
     },
-    "price": 400,
+    "price": 550,
     "status": "ordered",
     "preview": true,
     "photos": [
@@ -975,7 +975,7 @@
       "es": "Top corto sin mangas con tirantes anchos y escote cuadrado. Talla XS. Precio por una pieza, no por el conjunto. Composición y medidas por confirmar al recibirlo.",
       "en": "Sleeveless crop top with wide straps and a square neckline. Size XS. Price per individual top, not per set. Fabric composition and measurements to be verified on arrival."
     },
-    "price": 400,
+    "price": 550,
     "status": "ordered",
     "preview": true,
     "photos": [
@@ -988,6 +988,174 @@
     "color": {
       "es": "Negro",
       "en": "Black"
+    },
+    "condition": "new"
+  },
+  {
+    "id": "0041",
+    "model": "M0019",
+    "name": {
+      "es": "Top asimétrico de un hombro",
+      "en": "Asymmetric one-shoulder top"
+    },
+    "description": {
+      "es": "Top de un solo hombro, con fruncido lateral y bajo asimétrico. Disponible en naranja, blanco y estampado floral. Precio por una pieza, no por el conjunto. Composición y medidas por confirmar al recibirlo.",
+      "en": "One-shoulder top with side ruching and an asymmetric hem. Available in orange, white and floral print. Price per individual top, not per set. Fabric composition and measurements to be verified on arrival."
+    },
+    "price": 550,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/top-M0019-conjunto-frente.webp",
+      "/assets/top-M0019-conjunto-atras.webp",
+      "/assets/top-M0019-colores.webp",
+      "/assets/top-M0019-detalle.webp"
+    ],
+    "category": "clothing",
+    "size": "S",
+    "color": {
+      "es": "Naranja",
+      "en": "Orange"
+    },
+    "condition": "new"
+  },
+  {
+    "id": "0042",
+    "model": "M0019",
+    "name": {
+      "es": "Top asimétrico de un hombro",
+      "en": "Asymmetric one-shoulder top"
+    },
+    "description": {
+      "es": "Top de un solo hombro, con fruncido lateral y bajo asimétrico. Disponible en naranja, blanco y estampado floral. Precio por una pieza, no por el conjunto. Composición y medidas por confirmar al recibirlo.",
+      "en": "One-shoulder top with side ruching and an asymmetric hem. Available in orange, white and floral print. Price per individual top, not per set. Fabric composition and measurements to be verified on arrival."
+    },
+    "price": 550,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/top-M0019-conjunto-frente.webp",
+      "/assets/top-M0019-conjunto-atras.webp",
+      "/assets/top-M0019-colores.webp",
+      "/assets/top-M0019-detalle.webp"
+    ],
+    "category": "clothing",
+    "size": "S",
+    "color": {
+      "es": "Blanco",
+      "en": "White"
+    },
+    "condition": "new"
+  },
+  {
+    "id": "0043",
+    "model": "M0019",
+    "name": {
+      "es": "Top asimétrico de un hombro",
+      "en": "Asymmetric one-shoulder top"
+    },
+    "description": {
+      "es": "Top de un solo hombro, con fruncido lateral y bajo asimétrico. Disponible en naranja, blanco y estampado floral. Precio por una pieza, no por el conjunto. Composición y medidas por confirmar al recibirlo.",
+      "en": "One-shoulder top with side ruching and an asymmetric hem. Available in orange, white and floral print. Price per individual top, not per set. Fabric composition and measurements to be verified on arrival."
+    },
+    "price": 550,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/top-M0019-conjunto-frente.webp",
+      "/assets/top-M0019-conjunto-atras.webp",
+      "/assets/top-M0019-colores.webp",
+      "/assets/top-M0019-detalle.webp"
+    ],
+    "category": "clothing",
+    "size": "S",
+    "color": {
+      "es": "Crema con flores naranjas",
+      "en": "Cream with orange flowers"
+    },
+    "condition": "new"
+  },
+  {
+    "id": "0044",
+    "model": "M0019",
+    "name": {
+      "es": "Top asimétrico de un hombro",
+      "en": "Asymmetric one-shoulder top"
+    },
+    "description": {
+      "es": "Top de un solo hombro, con fruncido lateral y bajo asimétrico. Disponible en naranja, blanco y estampado floral. Precio por una pieza, no por el conjunto. Composición y medidas por confirmar al recibirlo.",
+      "en": "One-shoulder top with side ruching and an asymmetric hem. Available in orange, white and floral print. Price per individual top, not per set. Fabric composition and measurements to be verified on arrival."
+    },
+    "price": 550,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/top-M0019-conjunto-frente.webp",
+      "/assets/top-M0019-conjunto-atras.webp",
+      "/assets/top-M0019-colores.webp",
+      "/assets/top-M0019-detalle.webp"
+    ],
+    "category": "clothing",
+    "size": "M",
+    "color": {
+      "es": "Naranja",
+      "en": "Orange"
+    },
+    "condition": "new"
+  },
+  {
+    "id": "0045",
+    "model": "M0019",
+    "name": {
+      "es": "Top asimétrico de un hombro",
+      "en": "Asymmetric one-shoulder top"
+    },
+    "description": {
+      "es": "Top de un solo hombro, con fruncido lateral y bajo asimétrico. Disponible en naranja, blanco y estampado floral. Precio por una pieza, no por el conjunto. Composición y medidas por confirmar al recibirlo.",
+      "en": "One-shoulder top with side ruching and an asymmetric hem. Available in orange, white and floral print. Price per individual top, not per set. Fabric composition and measurements to be verified on arrival."
+    },
+    "price": 550,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/top-M0019-conjunto-frente.webp",
+      "/assets/top-M0019-conjunto-atras.webp",
+      "/assets/top-M0019-colores.webp",
+      "/assets/top-M0019-detalle.webp"
+    ],
+    "category": "clothing",
+    "size": "M",
+    "color": {
+      "es": "Blanco",
+      "en": "White"
+    },
+    "condition": "new"
+  },
+  {
+    "id": "0046",
+    "model": "M0019",
+    "name": {
+      "es": "Top asimétrico de un hombro",
+      "en": "Asymmetric one-shoulder top"
+    },
+    "description": {
+      "es": "Top de un solo hombro, con fruncido lateral y bajo asimétrico. Disponible en naranja, blanco y estampado floral. Precio por una pieza, no por el conjunto. Composición y medidas por confirmar al recibirlo.",
+      "en": "One-shoulder top with side ruching and an asymmetric hem. Available in orange, white and floral print. Price per individual top, not per set. Fabric composition and measurements to be verified on arrival."
+    },
+    "price": 550,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/top-M0019-conjunto-frente.webp",
+      "/assets/top-M0019-conjunto-atras.webp",
+      "/assets/top-M0019-colores.webp",
+      "/assets/top-M0019-detalle.webp"
+    ],
+    "category": "clothing",
+    "size": "M",
+    "color": {
+      "es": "Crema con flores naranjas",
+      "en": "Cream with orange flowers"
     },
     "condition": "new"
   }
