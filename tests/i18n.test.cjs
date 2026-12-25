@@ -8,7 +8,7 @@ test('Both language buttons show real vector flags',()=>{
  assert.match(html,/data-lang="es"/);
  assert.match(html,/data-lang="en"/);
  assert.equal((html.match(/class="lang-flag"/g)||[]).length,2);
- assert.match(html,/src="\/i18n\.js"/);
+ assert.ok(html.includes('src="/i18n.js?v='+JSON.parse(fs.readFileSync('app-version.json','utf8')).release+'"'));
  assert.match(html,/data-whatsapp/);
  assert.match(html,/cloud\.umami\.is\/script\.js/);
  new vm.Script(i18n);
