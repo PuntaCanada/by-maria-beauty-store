@@ -89,3 +89,6 @@
 
 /pestanas-y-cejas
   Cache-Control: no-store
+
+/shop-promotions.json
+  Cache-Control: no-store

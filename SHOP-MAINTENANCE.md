@@ -50,3 +50,5 @@ Prefer the first current authentic photo of the visible eyelash model M0005 for 
 
 ## Owner-provided shaver advertisement
 The owner explicitly requested the supplied promotional layout as the first image for article 0021. It is not a substitute for the two original product photos, which follow it. The graphic labels the reference image; a bilingual gallery note flags the unverified equipment claims. Since the embedded 5,000 DOP negotiable asking price is static, the graphic is automatically omitted when availability, price or negotiability changes. No other product is affected.
+
+See [PROMOTIONS.md](PROMOTIONS.md) before changing catalog or campaigns.
