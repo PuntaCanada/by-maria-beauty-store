@@ -246,12 +246,13 @@ for(const lang of ['es','en']){
 
 
 for(const lang of ['es','en']){
- test(lang+' ordered eyelashes: one card, ten exact unit links and approved price',async()=>{
+ test(lang+' ordered eyelashes: one card, forty exact unit links and approved price',async()=>{
   const units=products.filter(p=>p.model==='M0005');
-  assert.equal(units.length,10);
+  assert.equal(units.length,40);
+  assert.deepEqual(units.map(p=>p.id),[...Array.from({length:10},(_,i)=>String(8+i).padStart(4,'0')),...Array.from({length:30},(_,i)=>String(54+i).padStart(4,'0'))]);
   const home=await render(lang,products);
   assert.equal(home.categoryGrid.children[3].tagName,'a');
-  assert.ok(home.categoryGrid.children[3].href.endsWith('?category=beauty'));
+  assert.equal(home.categoryGrid.children[3].href,lang==='en'?'/en/shop?category=beauty':'/productos-de-belleza');
   const category=await render(lang,products,'?category=beauty');
   assert.equal(category.catalog.children.length,3);
   assert.ok(category.catalog.children.some(card=>card.id==='product-0008'));
