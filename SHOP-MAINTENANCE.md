@@ -52,3 +52,7 @@ Prefer the first current authentic photo of the visible eyelash model M0005 for 
 The owner explicitly requested the supplied promotional layout as the first image for article 0021. It is not a substitute for the two original product photos, which follow it. The graphic labels the reference image; a bilingual gallery note flags the unverified equipment claims. Since the embedded 5,000 DOP negotiable asking price is static, the graphic is automatically omitted when availability, price or negotiability changes. No other product is affected.
 
 See [PROMOTIONS.md](PROMOTIONS.md) before changing catalog or campaigns.
+
+### Wig hair material
+
+Optional public field `hairMaterial` for wigs: `human_hair`, `synthetic`, `heat_resistant_synthetic`, `human_hair_blend`, `unknown`. Missing or unrecognized values display as unconfirmed. Use documented material claims only; never infer composition from appearance, price, marketing terms such as Protein Silk, or a seller image alone. All non-unknown values display explicitly as supplier claims, not independently verified guarantees; document verified facts in the localized description. The general synthetic filter includes heat-resistant synthetic fibers. Non-wig categories do not show the filter. Keep all units of the same model consistent once the composition is established. Catalog changes invalidate existing promotion approvals; recheck privately before enabling a campaign.

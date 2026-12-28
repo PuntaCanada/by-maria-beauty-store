@@ -26,7 +26,7 @@ async function checkPromotionLink(e,p,wa){
  if(!p.promotionId)return;
  e.preventDefault();
  try{
-  const fresh=await fetch('/shop-products.json?v=20261228-01',{cache:'no-store'});
+  const fresh=await fetch('/shop-products.json?v=20261228-02',{cache:'no-store'});
   if(!fresh.ok)throw Error('catalog');
   const data=await fresh.json(),campaigns=await getCampaigns(data),now=promoApi.active(campaigns);
   const updated=promoApi.apply(data,now).find(x=>x.id===p.id);
@@ -77,6 +77,10 @@ function whatsappIcon(){const img=el('img');img.className='whatsapp-icon';img.sr
 const localized=v=>v&&typeof v.es==='string'&&v.es.trim()&&typeof v.en==='string'&&v.en.trim();
 const categories={wigs:t('Pelucas','Wigs'),clothing:t('Ropa','Clothing'),accessories:t('Accesorios','Accessories'),beauty:t('Maquillaje y belleza','Makeup & Beauty')};
 const category=p=>p.category||'wigs';
+const hairMaterials={human_hair:t('Cabello humano','Human hair'),synthetic:t('Fibra sintética','Synthetic fiber'),heat_resistant_synthetic:t('Fibra sintética resistente al calor','Heat-resistant synthetic fiber'),human_hair_blend:t('Mezcla con cabello humano','Human hair blend'),unknown:t('Material no confirmado','Material not confirmed')};
+const hairMaterial=p=>category(p)==='wigs'&&Object.hasOwn(hairMaterials,p.hairMaterial)?p.hairMaterial:'unknown';
+const matchesHair=(p,choice)=>!choice||(category(p)==='wigs'&&(hairMaterial(p)===choice||(choice==='synthetic'&&hairMaterial(p)==='heat_resistant_synthetic')));
+const hairMaterialText=p=>hairMaterial(p)==='unknown'?hairMaterials.unknown:hairMaterials[hairMaterial(p)]+t(' (según proveedor)',' (supplier claim)');
 const conditions={new:t('Nuevo','New'),like_new:t('Como nuevo','Like new'),used:t('Usado','Used')};
 const condition=p=>p.condition||'new';
 const statusLabel={available:t('Disponible','Available'),reserved:t('Reservado','Reserved'),ordered:t('Próximamente','Coming soon'),sold:t('Agotado','Sold out')};
@@ -93,9 +97,9 @@ function breadcrumbs(section,target){
  crumbs.replaceChildren(...parts);crumbs.hidden=false;
 }
 if(!id&&!favoritesPage&&!Object.hasOwn(categories,requestedCategory))shopNav.setAttribute('aria-current','page');
-function group(items){const groups=new Map();for(const p of items){const key=p.model?'model:'+JSON.stringify([p.model,category(p),condition(p),p.size||'',p.color?.es||'',p.color?.en||'']):'item:'+p.id;const a=groups.get(key)||[];a.push(p);groups.set(key,a)}return [...groups.values()].map(units=>{const available=units.filter(p=>p.status==='available'),reserved=units.filter(p=>p.status==='reserved');const ordered=units.filter(p=>p.status==='ordered');const candidates=available.length?available:reserved.length?reserved:ordered.length?ordered:units;const representative=candidates.slice().sort((a,b)=>a.price-b.price||a.id.localeCompare(b.id))[0];const p=candidates.find(u=>u.id===id&&u.price===representative.price)||representative;return {...p,count:available.length,unitIds:units.map(u=>u.id),maxPrice:Math.max(...candidates.map(u=>u.price??0)),status:available.length?'available':reserved.length?'reserved':ordered.length?'ordered':'sold'}})}
+function group(items){const groups=new Map();for(const p of items){const key=p.model?'model:'+JSON.stringify([p.model,category(p),condition(p),hairMaterial(p),p.size||'',p.color?.es||'',p.color?.en||'']):'item:'+p.id;const a=groups.get(key)||[];a.push(p);groups.set(key,a)}return [...groups.values()].map(units=>{const available=units.filter(p=>p.status==='available'),reserved=units.filter(p=>p.status==='reserved');const ordered=units.filter(p=>p.status==='ordered');const candidates=available.length?available:reserved.length?reserved:ordered.length?ordered:units;const representative=candidates.slice().sort((a,b)=>a.price-b.price||a.id.localeCompare(b.id))[0];const p=candidates.find(u=>u.id===id&&u.price===representative.price)||representative;return {...p,count:available.length,unitIds:units.map(u=>u.id),maxPrice:Math.max(...candidates.map(u=>u.price??0)),status:available.length?'available':reserved.length?'reserved':ordered.length?'ordered':'sold'}})}
 // Group physical units by exact variant, then variants by editorial model.
-const modelKey=p=>p.model?'model:'+JSON.stringify([p.model,category(p),condition(p)]):'item:'+p.id;
+const modelKey=p=>p.model?'model:'+JSON.stringify([p.model,category(p),condition(p),hairMaterial(p)]):'item:'+p.id;
 const colorKey=p=>JSON.stringify([p.color?.es||'',p.color?.en||'']);
 const compareVariants=(a,b)=>rank.indexOf(a.status)-rank.indexOf(b.status)||(a.price??Infinity)-(b.price??Infinity)||a.id.localeCompare(b.id);
 function modelGroups(items){
@@ -144,7 +148,7 @@ function productInquiry(p,msg){
 function card(p,onChange){const a=el('article',undefined,'product');a.id='product-'+p.id;const photos=gallery(p,onChange);a.append(photos,el('p',t('Artículo #','Item #')+p.id,'status'),el('h2',label(p.name)),el('p',label(p.description)),el('p',t('Estado: ','Condition: ')+conditions[condition(p)],'product-condition'),el('p',p.status==='ordered'?t('Imágenes ilustrativas; las fotos reales se publicarán al recibir el producto.','Illustrative images; actual photos will be posted upon receipt.'):undefined,'preview-note'),el('p',p.status==='ordered'&&p.price===null?t('Precio por confirmar','Price to be confirmed'):p.status==='sold'?t('Consultar precio y disponibilidad','Ask about price and availability'):('RD$ '+new Intl.NumberFormat(en?'en-US':'es-DO',{maximumFractionDigits:2}).format(p.price)+(p.maxPrice>p.price?' – RD$ '+new Intl.NumberFormat(en?'en-US':'es-DO',{maximumFractionDigits:2}).format(p.maxPrice):'')+(p.negotiable&&!p.promotionId?t(' · Negociable',' · Negotiable'):'')),'price'),el('p',({available:t('Disponible','Available'),reserved:t('Reservado','Reserved'),sold:t('Agotado','Sold out'),ordered:t('Disponible muy pronto','Available soon')})[p.status],'status'));
 if(p.promotionId){const old=el('p',moneyText(p.normalPrice),'promotion-old-price');const priceNode=a.children[a.children.length-2];priceNode.className+=' promotion-price';a.insertBefore(old,priceNode);a.append(el('p',t('Precio de oferta','Offer price')+' · '+(p.discountBps/100)+'%','promotion-label'));}
 if(p.status!=='ordered'&&p.count!==undefined)a.append(el('p',p.count+' '+t(p.count===1?'unidad disponible':'unidades disponibles',p.count===1?'unit available':'units available'),'status'));
- const details=[categories[category(p)],p.size?t('Talla: ','Size: ')+p.size:'',p.color?t('Color: ','Color: ')+label(p.color):''].filter(Boolean);a.append(el('p',details.join(' · '),'product-details'));
+ const details=[categories[category(p)],p.size?t('Talla: ','Size: ')+p.size:'',p.color?t('Color: ','Color: ')+label(p.color):'',category(p)==='wigs'?t('Material: ','Material: ')+hairMaterialText(p):''].filter(Boolean);a.append(el('p',details.join(' · '),'product-details'));
  a.append(link(path+'?id='+p.id,t('Ver artículo / compartir','View item / share')));
 {const msg=p.status==='sold'?t('¡Hola, María! Me interesa el artículo '+p.id+' ('+label(p.name)+'). He visto que ya está vendido. ¿Volverá a estar disponible y cuál sería el precio?','Hello María! I am interested in item '+p.id+' ('+label(p.name)+'). I see it is sold. Will it be available again, and what would the price be?'):p.status==='ordered'?t('¡Hola, María! Me interesa el próximo artículo '+p.id+' ('+label(p.name)+'). ¿Podrías informarme cuando llegue?','Hello María! I am interested in upcoming item '+p.id+' ('+label(p.name)+'). Could you let me know when it arrives?'):p.status==='reserved'?t('¡Hola, María! Me interesa el artículo '+p.id+' ('+label(p.name)+'). ¿Podrías avisarme si vuelve a estar disponible?','Hello María! I am interested in item '+p.id+' ('+label(p.name)+'). Could you let me know if it becomes available again?'):t('¡Hola, María! Me interesa el artículo '+p.id+' ('+label(p.name)+'). ¿Está disponible?','Hello María! I am interested in item '+p.id+' ('+label(p.name)+'). Is it available?');const wa=link('https://wa.me/18293249535?text='+encodeURIComponent(productInquiry(p,msg)),(p.status==='available'?t('Consultar por WhatsApp','Ask on WhatsApp'):p.status==='sold'?t('Consultar reposición por WhatsApp','Ask about restocking on WhatsApp'):p.status==='ordered'?t('Consultar próxima llegada por WhatsApp','Ask about upcoming arrival on WhatsApp'):t('Consultar disponibilidad por WhatsApp','Ask about availability on WhatsApp')),'cta whatsapp-cta');wa.target='_blank';wa.rel='noopener noreferrer';wa.dataset.umamiEvent='shop-product-whatsapp';wa.dataset.umamiEventProduct=p.id;wa.prepend(whatsappIcon());if(p.status==='sold')wa.addEventListener('click',()=>demandEvent('shop-restock-interest',p.id));if(p.promotionId)wa.addEventListener('click',e=>void checkPromotionLink(e,p,wa));a.append(wa)}return a}
 const filters=document.querySelector('#shop-filters'),results=document.querySelector('#shop-results');
@@ -220,17 +224,32 @@ function modelCard(model,preferred,onChange){
  render();return host;
 }
 function renderShop(items){
- const controls=[],state={};
- function select(key,title,choices){
-  if(choices.length<2&&!(key==='category'&&state.category))return;
+ const controls=[],state={};let materialBox=null,materialInput=null,materialSummary=null;
+ function select(key,title,choices,parent=filters,force=false){
+  if(!force&&choices.length<2&&!(key==='category'&&state.category))return;
   const wrap=el('label',undefined,'filter-field'),input=el('select');input.id='filter-'+key;
   wrap.append(el('span',title));const all=el('option',t('Todos','All'));all.value='';input.append(all);
   for(const [value,name] of choices){const option=el('option',name);option.value=value;input.append(option)}
-  input.value=state[key]||'';state[key]=input.value;input.addEventListener('change',()=>{state[key]=input.value;draw()});wrap.append(input);filters.append(wrap);controls.push(input);
+  input.value=state[key]||'';state[key]=input.value;input.addEventListener('change',()=>{state[key]=input.value;syncMaterial();draw()});wrap.append(input);parent.append(wrap);controls.push(input);return input;
+ }
+ function syncMaterial(){
+  if(!materialBox)return;
+  materialBox.hidden=!!state.category&&state.category!=='wigs';
+  if(materialBox.hidden){state.hair='';materialInput.value=''}
+  materialSummary.textContent=t('Material del cabello','Hair material')+(state.hair?' · '+hairMaterials[state.hair]:'');
  }
  function distinct(values){return [...new Set(values.filter(Boolean))].sort((a,b)=>a.localeCompare(b,lang)).map(v=>[v,v])}
  if(!id){
   select('category',t('Categoría','Category'),Object.entries(categories).filter(([key])=>items.some(p=>category(p)===key)));
+  if(items.some(p=>category(p)==='wigs')){
+   materialBox=el('details',undefined,'material-filter');
+   materialBox.open=!(window.matchMedia?.('(max-width: 600px)')?.matches);
+   materialSummary=el('summary',t('Material del cabello','Hair material'));materialBox.append(materialSummary);
+   const options=Object.entries(hairMaterials).map(([k,v])=>[k,k==='synthetic'?v+t(' (todas)',' (all types)'):v]);
+   materialInput=select('hair',t('Tipo de material (según proveedor)','Material type (supplier claim)'),options,materialBox,true);
+   materialBox.append(el('p',t('La composición indicada por el proveedor no está verificada.','Supplier claims about composition are not verified.'),'material-filter-note'));
+   filters.append(materialBox);syncMaterial();
+  }
   select('size',t('Talla','Size'),distinct(items.map(p=>p.size)));
   select('color',t('Color','Color'),distinct(items.map(p=>p.color&&label(p.color))));
   select('condition',t('Estado','Condition'),Object.entries(conditions).filter(([s])=>items.some(p=>condition(p)===s)));
@@ -240,10 +259,10 @@ function renderShop(items){
    for(const [value,name] of [['',t('Sin ordenar','Default order')],['asc',t('Menor a mayor','Low to high')],['desc',t('Mayor a menor','High to low')]]){const option=el('option',name);option.value=value;input.append(option)}
    input.value='';state.price='';input.addEventListener('change',()=>{state.price=input.value;draw()});wrap.append(input);filters.append(wrap);controls.push(input);
   }
-  if(controls.length){const reset=el('button',t('Limpiar filtros','Clear filters'),'filter-reset');reset.type='button';reset.addEventListener('click',()=>{for(const key of Object.keys(state))state[key]='';for(const c of controls)c.value='';draw()});filters.append(reset);filters.hidden=false}
+  if(controls.length){const reset=el('button',t('Limpiar filtros','Clear filters'),'filter-reset');reset.type='button';reset.addEventListener('click',()=>{for(const key of Object.keys(state))state[key]='';for(const c of controls)c.value='';syncMaterial();draw()});filters.append(reset);filters.hidden=false}
  }
  function draw(){
-  const matching=items.filter(p=>(!state.category||category(p)===state.category)&&(!state.size||p.size===state.size)&&(!state.color||(p.color&&label(p.color)===state.color))&&(!state.condition||condition(p)===state.condition)&&(!state.status||p.status===state.status));
+  const matching=items.filter(p=>(!state.category||category(p)===state.category)&&matchesHair(p,state.hair)&&(!state.size||p.size===state.size)&&(!state.color||(p.color&&label(p.color)===state.color))&&(!state.condition||condition(p)===state.condition)&&(!state.status||p.status===state.status));
   const shown=modelGroups(matching).map(m=>({...m,variants:favoritesPage?m.variants.filter(isFavorite):m.variants})).filter(m=>m.variants.length).map(m=>({...m,status:m.variants[0].status,price:m.variants[0].price})).sort((a,b)=>rank.indexOf(a.status)-rank.indexOf(b.status));
   if(state.price)shown.sort((a,b)=>{if((a.status==='sold')!==(b.status==='sold'))return a.status==='sold'?1:-1;const ap=a.status==='sold'||a.price===null?null:a.price,bp=b.status==='sold'||b.price===null?null:b.price;return ap===null?(bp===null?0:1):bp===null?-1:state.price==='asc'?ap-bp:bp-ap});
   catalog.replaceChildren(...shown.map(m=>modelCard(m,id,favoritesPage?draw:null)));catalog.hidden=!shown.length;empty.hidden=true;
@@ -251,7 +270,7 @@ function renderShop(items){
  }
  draw();
 }
-fetch('/shop-products.json?v=20261228-01',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()}).then(async data=>{
+fetch('/shop-products.json?v=20261228-02',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()}).then(async data=>{
  if(!Array.isArray(data)||data.some(p=>!valid(p))||new Set(data.map(p=>p.id)).size!==data.length)throw Error('invalid catalog');
  if(promoApi){
   approvedCampaigns=await getCampaigns(data);shownCampaign=promoApi.active(approvedCampaigns);

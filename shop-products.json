@@ -1,6 +1,7 @@
 [
   {
     "id": "0001",
+    "hairMaterial": "heat_resistant_synthetic",
     "name": {
       "es": "Peluca ondulada – negro y rojo vino",
       "en": "Wavy wig – black and wine red"
@@ -25,6 +26,7 @@
   },
   {
     "id": "0002",
+    "hairMaterial": "synthetic",
     "model": "M0002",
     "name": {
       "es": "Peluca ondulada negra y castaña",
@@ -52,6 +54,7 @@
   },
   {
     "id": "0003",
+    "hairMaterial": "unknown",
     "model": "M0003",
     "name": {
       "es": "Peluca bob castaña con mechas rubias",
@@ -443,6 +446,7 @@
   },
   {
     "id": "0020",
+    "hairMaterial": "unknown",
     "model": "M0007",
     "name": {
       "es": "Peluca lace front ondulada, marrón oscuro",
@@ -594,6 +598,7 @@
   },
   {
     "id": "0026",
+    "hairMaterial": "unknown",
     "model": "M0007",
     "name": {
       "es": "Peluca lace front ondulada, marrón oscuro",
@@ -617,6 +622,7 @@
   },
   {
     "id": "0027",
+    "hairMaterial": "human_hair_blend",
     "model": "M0011",
     "name": {
       "es": "Peluca larga ondulada con reflejos marrones, 71,12 cm",
@@ -778,6 +784,7 @@
   },
   {
     "id": "0033",
+    "hairMaterial": "unknown",
     "model": "M0014",
     "name": {
       "es": "Peluca bob negra lisa con flequillo",
@@ -804,6 +811,7 @@
   },
   {
     "id": "0034",
+    "hairMaterial": "unknown",
     "model": "M0015",
     "name": {
       "es": "Peluca bob negra lisa con raya lateral, 35 cm",
@@ -830,6 +838,7 @@
   },
   {
     "id": "0035",
+    "hairMaterial": "unknown",
     "model": "M0016",
     "name": {
       "es": "Peluca larga ondulada castaña con mechas rubias, 76,2 cm",
@@ -858,6 +867,7 @@
   },
   {
     "id": "0036",
+    "hairMaterial": "unknown",
     "model": "M0017",
     "name": {
       "es": "Peluca larga ondulada castaña con raya al medio, 62 cm",
