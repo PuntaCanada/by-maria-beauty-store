@@ -24,4 +24,17 @@
 
 .shop-promotion{background:#762c48;color:#fff4ea;padding:1rem 1.25rem;border-radius:12px;margin:1rem 0;text-align:center}.shop-promotion[hidden]{display:none}.shop-promotion strong{font-size:clamp(1.15rem,4vw,1.65rem)}.shop-promotion p{margin:.5rem 0 0}.promotion-old-price{text-decoration:line-through;opacity:.8}.promotion-label{font-weight:700;color:inherit}.promotion-price{font-weight:800}
 
-.material-filter{flex:1 1 255px;min-width:0;border:1px solid #66523e;border-radius:8px;padding:8px 12px;color:var(--ink)}.material-filter[hidden]{display:none}.material-filter summary{cursor:pointer;min-height:32px;align-content:center;font-size:15px;overflow-wrap:anywhere}.material-filter[open] summary{margin-bottom:8px}.material-filter-note{font-size:12px;color:var(--muted);margin:7px 0 0}.material-filter .filter-field{width:100%}@media(max-width:600px){.material-filter{flex-basis:100%}}
+/* Match the regular filter fields on desktop; only the narrow layout needs a disclosure. */
+.material-filter{flex:1 1 155px;min-width:0;margin:0;padding:0;border:0;color:var(--ink)}
+.material-filter[hidden]{display:none}
+.material-filter summary,.material-filter-note{display:none}
+.material-filter .filter-field{width:100%;margin:0}
+@media(min-width:601px){
+ .material-filter .filter-field select{width:100%}
+}
+@media(max-width:600px){
+ .material-filter{flex:1 1 100%;border:1px solid #66523e;border-radius:8px;padding:8px 12px}
+ .material-filter summary{display:list-item;cursor:pointer;min-height:44px;align-content:center;font-size:15px;overflow-wrap:anywhere}
+ .material-filter[open] summary{margin-bottom:8px}
+ .material-filter-note{display:block;font-size:12px;color:var(--muted);margin:7px 0 0}
+}

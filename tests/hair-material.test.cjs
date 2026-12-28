@@ -14,11 +14,11 @@ async function render(lang,data,query='',options={}){
  const nodes={};for(const id of ['shop-catalog','shop-empty','shop-notice','shop-filters','shop-results','shop-categories','category-grid','category-all','shop-favorites-link','favorite-notice','shop-demand-consent','shop-demand-opt-in','shop-breadcrumbs','shop-home-link'])nodes['#'+id]=new E('section');nodes['#shop-empty'].hidden=false;nodes['.intro h1']=new E('h1');
  const switcher=new E('a');switcher.href=lang==='en'?'/tienda':'/en/shop';switcher.dataset.language=lang==='en'?'es':'en';nodes['[data-language]']=switcher;
  const document={documentElement:{lang,dataset:{}},querySelector:s=>nodes[s],createElement:t=>new E(t),createTextNode:t=>{const e=new E('#text');e.textContent=t;return e}};
- const store=options.store||{};const events=[];
+ const store=options.store||{};const events=[];const media={matches:options.mobile===true,addEventListener(type,fn){if(type==='change')this.change=fn}};
  const script=options.analytics?source.replace('const demandAnalyticsEnabled=false','const demandAnalyticsEnabled=true'):source;
- vm.runInNewContext(script,{document,location:{search:query},fetch:async(url,opt)=>{assert.match(url,/^\/shop-products\.json\?v=/);assert.equal(opt.cache,'no-store');return {ok:true,json:async()=>data}},localStorage:{getItem:k=>store[k]??null,setItem:(k,v)=>{if(options.blockStorage)throw Error('blocked');store[k]=v}},navigator:{doNotTrack:options.dnt?'1':'0'},window:{matchMedia:()=>({matches:options.mobile===true}),umami:{track:(name,data)=>{events.push({name,data});return Promise.resolve()}}},URLSearchParams,Intl});
+ vm.runInNewContext(script,{document,location:{search:query},fetch:async(url,opt)=>{assert.match(url,/^\/shop-products\.json\?v=/);assert.equal(opt.cache,'no-store');return {ok:true,json:async()=>data}},localStorage:{getItem:k=>store[k]??null,setItem:(k,v)=>{if(options.blockStorage)throw Error('blocked');store[k]=v}},navigator:{doNotTrack:options.dnt?'1':'0'},window:{matchMedia:()=>media,umami:{track:(name,data)=>{events.push({name,data});return Promise.resolve()}}},URLSearchParams,Intl});
  for(let n=0;n<20;n++)await Promise.resolve();
- return {catalog:nodes['#shop-catalog'],empty:nodes['#shop-empty'],notice:nodes['#shop-notice'],filters:nodes['#shop-filters'],results:nodes['#shop-results'],switcher,overview:nodes['#shop-categories'],categoryGrid:nodes['#category-grid'],heading:nodes['.intro h1'],favoriteNav:nodes['#shop-favorites-link'],favoriteNotice:nodes['#favorite-notice'],events,store,crumbs:nodes['#shop-breadcrumbs'],shopNav:nodes['#shop-home-link']};
+ return {resize(mobile){media.matches=mobile;media.change?.()},catalog:nodes['#shop-catalog'],empty:nodes['#shop-empty'],notice:nodes['#shop-notice'],filters:nodes['#shop-filters'],results:nodes['#shop-results'],switcher,overview:nodes['#shop-categories'],categoryGrid:nodes['#category-grid'],heading:nodes['.intro h1'],favoriteNav:nodes['#shop-favorites-link'],favoriteNotice:nodes['#favorite-notice'],events,store,crumbs:nodes['#shop-breadcrumbs'],shopNav:nodes['#shop-home-link']};
 }
 
 const fixtureIds=new Set(['0001','0002','0003','0020','0026','0027','0033','0034','0035','0036','0018','0047','0037']);
@@ -41,6 +41,7 @@ for(const lang of ['es','en']){
  });
  test(lang+' material is hidden and cleared on other categories; desktop opens it',async()=>{
   const v=await render(lang,fixtures);const box=walk(v.filters).find(x=>x.className==='material-filter');assert.equal(box.open,true);
+  v.resize(true);assert.equal(box.open,false);v.resize(false);assert.equal(box.open,true);
   set(v,'hair','synthetic');set(v,'category','beauty');assert.ok(box.hidden);assert.equal(filter(v,'hair').value,'');assert.ok(ids(v).includes('0018')||ids(v).includes('0047')||ids(v).includes('0017'));
   set(v,'category','wigs');assert.equal(box.hidden,false);assert.ok(ids(v).includes('0027'));
   const other=await render(lang,fixtures,'?category=clothing');assert.equal(filter(other,'hair'),undefined);

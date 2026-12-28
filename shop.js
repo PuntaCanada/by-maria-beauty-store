@@ -26,7 +26,7 @@ async function checkPromotionLink(e,p,wa){
  if(!p.promotionId)return;
  e.preventDefault();
  try{
-  const fresh=await fetch('/shop-products.json?v=20261228-02',{cache:'no-store'});
+  const fresh=await fetch('/shop-products.json?v=20261228-03',{cache:'no-store'});
   if(!fresh.ok)throw Error('catalog');
   const data=await fresh.json(),campaigns=await getCampaigns(data),now=promoApi.active(campaigns);
   const updated=promoApi.apply(data,now).find(x=>x.id===p.id);
@@ -243,10 +243,14 @@ function renderShop(items){
   select('category',t('Categoría','Category'),Object.entries(categories).filter(([key])=>items.some(p=>category(p)===key)));
   if(items.some(p=>category(p)==='wigs')){
    materialBox=el('details',undefined,'material-filter');
-   materialBox.open=!(window.matchMedia?.('(max-width: 600px)')?.matches);
+   const compactMaterial=window.matchMedia?.('(max-width: 600px)');
+   const updateMaterialLayout=()=>{materialBox.open=!(compactMaterial?.matches);};
+   updateMaterialLayout();
+   if(compactMaterial?.addEventListener)compactMaterial.addEventListener('change',updateMaterialLayout);
+   else compactMaterial?.addListener?.(updateMaterialLayout);
    materialSummary=el('summary',t('Material del cabello','Hair material'));materialBox.append(materialSummary);
    const options=Object.entries(hairMaterials).map(([k,v])=>[k,k==='synthetic'?v+t(' (todas)',' (all types)'):v]);
-   materialInput=select('hair',t('Tipo de material (según proveedor)','Material type (supplier claim)'),options,materialBox,true);
+   materialInput=select('hair',t('Material (según proveedor)','Material (supplier claim)'),options,materialBox,true);
    materialBox.append(el('p',t('La composición indicada por el proveedor no está verificada.','Supplier claims about composition are not verified.'),'material-filter-note'));
    filters.append(materialBox);syncMaterial();
   }
@@ -270,7 +274,7 @@ function renderShop(items){
  }
  draw();
 }
-fetch('/shop-products.json?v=20261228-02',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()}).then(async data=>{
+fetch('/shop-products.json?v=20261228-03',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('catalog');return r.json()}).then(async data=>{
  if(!Array.isArray(data)||data.some(p=>!valid(p))||new Set(data.map(p=>p.id)).size!==data.length)throw Error('invalid catalog');
  if(promoApi){
   approvedCampaigns=await getCampaigns(data);shownCampaign=promoApi.active(approvedCampaigns);
