@@ -257,14 +257,14 @@ for(const lang of ['es','en']){
   assert.equal(category.catalog.children.length,3);
   assert.ok(category.catalog.children.some(card=>card.id==='product-0008'));
   for(const p of units){
-   assert.equal(p.price,75);assert.equal(p.status,'ordered');
+   assert.equal(p.price,100);assert.equal(p.status,'ordered');
    assert.equal(p.photos.length,3);
    const detail=await render(lang,products,'?id='+p.id);
    assert.equal(detail.catalog.children[0].id,'product-'+p.id);
    const wa=walk(detail.catalog).find(x=>x.className==='cta whatsapp-cta');
    assert.ok(decodeURIComponent(wa.href).endsWith('?id='+p.id));
-   assert.ok(decodeURIComponent(wa.href).includes((lang==='en'?'Listed price: RD$ ':'Precio anunciado: RD$ ')+'75'));
-   assert.ok(walk(detail.catalog).some(x=>x.textContent==='RD$ 75'));
+   assert.ok(decodeURIComponent(wa.href).includes((lang==='en'?'Listed price: RD$ ':'Precio anunciado: RD$ ')+'100'));
+   assert.ok(walk(detail.catalog).some(x=>x.textContent==='RD$ 100'));
   }
  });
 }
