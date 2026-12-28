@@ -119,9 +119,14 @@ function gallery(p,onChange){
  const bar=el('div',undefined,'photo-toolbar'), close=button('×',t('Cerrar','Close')), zoom=button(t('Ampliar','Zoom in'),t('Ampliar foto','Zoom in'));
  const full=el('img'), viewport=el('div',undefined,'photo-viewport'), fullCount=el('span');fullCount.setAttribute('aria-live','polite');viewport.append(full);bar.append(close,zoom,fullCount);dialog.append(bar,viewport);root.append(dialog);
  if(urls.includes(shaverAdvertisement)){root.append(el('p',adNote,'preview-note'));dialog.append(el('p',adNote,'preview-note'));}
+ const dressCover='/assets/vestido-M0020-frente.webp';
+ const dressNoteText=t('Solo el vestido · No incluye zapatos ni bolso.','Dress only · Shoes and handbag not included.');
+ const dressNote=urls.includes(dressCover)?el('span',dressNoteText,'dress-photo-note'):null;
+ const dressDialogNote=dressNote?el('p',dressNoteText,'dress-dialog-note'):null;
+ if(dressNote){stage.append(dressNote);dialog.replaceChildren(bar,dressDialogNote,viewport);}
  const count=el('span',undefined,'photo-count'), thumbs=el('div',undefined,'photo-thumbs');count.setAttribute('aria-live','polite');
  const resetZoom=()=>{zoomed=false;viewport.classList.remove('zoomed');zoom.textContent=t('Ampliar','Zoom in');zoom.setAttribute('aria-label',t('Ampliar foto','Zoom in'))};
- function update(n){index=(n+total)%total;const alt=label(p.name)+' – '+(index+1)+' / '+total;image.src=urls[index];image.alt=alt;if(dialog.open){full.src=urls[index];full.alt=alt}count.textContent=fullCount.textContent=(index+1)+' / '+total;[...thumbs.children].forEach((b,i)=>b.setAttribute('aria-pressed',String(i===index)));resetZoom()}
+ function update(n){index=(n+total)%total;const alt=label(p.name)+' – '+(index+1)+' / '+total;image.src=urls[index];image.alt=alt;if(dressNote){dressNote.hidden=dressDialogNote.hidden=urls[index]!==dressCover;}if(dialog.open){full.src=urls[index];full.alt=alt}count.textContent=fullCount.textContent=(index+1)+' / '+total;[...thumbs.children].forEach((b,i)=>b.setAttribute('aria-pressed',String(i===index)));resetZoom()}
  function arrows(parent){const prev=button('‹',t('Foto anterior','Previous photo'),'photo-prev'),next=button('›',t('Foto siguiente','Next photo'),'photo-next');prev.addEventListener('click',()=>update(index-1));next.addEventListener('click',()=>update(index+1));parent.append(prev,next)}
  if(total>1){arrows(stage);stage.append(count);arrows(dialog);urls.forEach((url,i)=>{const b=button('',t('Ver foto ','View photo ')+(i+1));const thumb=el('img');thumb.src=url;thumb.alt='';thumb.loading='lazy';b.append(thumb);b.addEventListener('click',()=>update(i));thumbs.append(b)});root.append(thumbs)}
  imageButton.addEventListener('click',()=>{if(swiped){swiped=false;return}dialog.showModal();update(index);close.focus()});
