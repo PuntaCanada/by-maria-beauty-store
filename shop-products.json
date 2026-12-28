@@ -2017,5 +2017,59 @@
     ],
     "category": "beauty",
     "condition": "new"
+  },
+  {
+    "id": "0084",
+    "model": "M0020",
+    "name": {
+      "es": "Vestido corto satinado color vino",
+      "en": "Wine-red satin-look mini dress"
+    },
+    "description": {
+      "es": "Vestido corto de acabado satinado, escote en V, tirantes finos ajustables y fruncido en la cintura. Solo el vestido; no incluye zapatos ni bolso. Imágenes originales del proveedor como referencia; composición, medidas y acabado por verificar al recibirlo.",
+      "en": "Satin-look mini dress with a V-neck, thin adjustable straps and gathered waist. Dress only; shoes and handbag are not included. Original supplier images for reference; fabric composition, measurements and finish to be verified on arrival."
+    },
+    "price": 1100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/vestido-M0020-frente.webp",
+      "/assets/vestido-M0020-atras.webp",
+      "/assets/vestido-M0020-detalle.webp"
+    ],
+    "category": "clothing",
+    "size": "S",
+    "color": {
+      "es": "Vino",
+      "en": "Wine red"
+    },
+    "condition": "new"
+  },
+  {
+    "id": "0085",
+    "model": "M0020",
+    "name": {
+      "es": "Vestido corto satinado color vino",
+      "en": "Wine-red satin-look mini dress"
+    },
+    "description": {
+      "es": "Vestido corto de acabado satinado, escote en V, tirantes finos ajustables y fruncido en la cintura. Solo el vestido; no incluye zapatos ni bolso. Imágenes originales del proveedor como referencia; composición, medidas y acabado por verificar al recibirlo.",
+      "en": "Satin-look mini dress with a V-neck, thin adjustable straps and gathered waist. Dress only; shoes and handbag are not included. Original supplier images for reference; fabric composition, measurements and finish to be verified on arrival."
+    },
+    "price": 1100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/vestido-M0020-frente.webp",
+      "/assets/vestido-M0020-atras.webp",
+      "/assets/vestido-M0020-detalle.webp"
+    ],
+    "category": "clothing",
+    "size": "M",
+    "color": {
+      "es": "Vino",
+      "en": "Wine red"
+    },
+    "condition": "new"
   }
 ]
