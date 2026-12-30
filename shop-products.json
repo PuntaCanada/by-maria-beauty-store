@@ -61,12 +61,11 @@
       "en": "Brown bob wig with blonde highlights"
     },
     "description": {
-      "es": "Peluca de corte bob liso con raya en el centro, base castaña y mechas rubias. Según las imágenes y los datos del proveedor: largo de 12 pulgadas (aprox. 30 cm), material denominado «Protein Silk». La composición exacta, el largo y el color de la malla interior se verificarán al recibirla.",
-      "en": "Straight bob wig with a middle part, brown base and blonde highlights. According to supplier images and information: 12 inches (approx. 30 cm) long, material described as “Protein Silk”. Exact composition, length and inner cap color will be checked on arrival."
+      "es": "Peluca de corte bob liso con raya en el centro, base castaña y mechas rubias. Según las imágenes y los datos del proveedor: largo de 12 pulgadas (aprox. 30 cm), material denominado «Protein Silk». La composición exacta, el largo y el color de la malla interior aún no se han verificado.",
+      "en": "Straight bob wig with a middle part, brown base and blonde highlights. According to supplier images and information: 12 inches (approx. 30 cm) long, material described as “Protein Silk”. Exact composition, length and inner cap color have not yet been verified."
     },
     "price": 1500,
-    "status": "ordered",
-    "preview": true,
+    "status": "available",
     "photos": [
       "/assets/peluca-M0003-modelo.webp",
       "/assets/peluca-M0003-vistas.webp",
