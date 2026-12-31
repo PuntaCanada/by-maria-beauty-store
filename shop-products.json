@@ -1,2226 +1,2227 @@
 [
-    {
-        "id": "0001",
-        "hairMaterial": "heat_resistant_synthetic",
-        "name": {
-            "es": "Peluca ondulada – negro y rojo vino",
-            "en": "Wavy wig – black and wine red"
-        },
-        "description": {
-            "es": "Peluca larga y ondulada de 18 pulgadas (45,72 cm), con raíz negra, tonos borgoña (rojo vino) y raya en el medio. Según las especificaciones del modelo, está confeccionada con fibra sintética resistente al calor. Su combinación de colores y ondas le da un estilo elegante y moderno.",
-            "en": "Long, wavy 18-inch (45.72 cm) wig with black roots, burgundy (wine-red) tones and a middle part. According to the model specifications, it is made from heat-resistant synthetic fiber. The combination of colors and waves creates an elegant, modern look."
-        },
-        "price": 1500,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/peluca-0001-frente.webp",
-            "/assets/peluca-0001-atras.webp"
-        ],
-        "category": "wigs",
-        "color": {
-            "es": "Negro / borgoña",
-            "en": "Black / burgundy"
-        },
-        "condition": "new"
-    },
-    {
-        "id": "0002",
-        "hairMaterial": "synthetic",
-        "model": "M0002",
-        "name": {
-            "es": "Peluca ondulada negra y castaña",
-            "en": "Black to brown ombre wavy wig"
-        },
-        "description": {
-            "es": "Peluca larga con ondas voluminosas y un degradado de negro a castaño. Según las imágenes y los datos del proveedor: largo de 20 pulgadas (aprox. 50 cm) y fibra sintética. La composición exacta, el largo y el color de la malla interior se verificarán al recibirla.",
-            "en": "Long wig with voluminous waves and a black-to-brown ombre gradient. According to supplier images and information: 20 inches (approximately 50 cm) long and synthetic fiber. Exact composition, length and inner cap color will be checked on arrival."
-        },
-        "price": 2000,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/peluca-M0002-modelo.webp",
-            "/assets/peluca-M0002-longitud.webp",
-            "/assets/peluca-M0002-interior.webp",
-            "/assets/peluca-M0002-posterior.webp"
-        ],
-        "category": "wigs",
-        "color": {
-            "es": "Negro / castaño",
-            "en": "Black / brown"
-        },
-        "condition": "new"
-    },
-    {
-        "id": "0003",
-        "hairMaterial": "unknown",
-        "model": "M0003",
-        "name": {
-            "es": "Peluca bob castaña con mechas rubias",
-            "en": "Brown bob wig with blonde highlights"
-        },
-        "description": {
-            "es": "Peluca de corte bob liso con raya en el centro, base castaña y mechas rubias. Según las imágenes y los datos del proveedor: largo de 12 pulgadas (aprox. 30 cm), material denominado «Protein Silk». La composición exacta, el largo y el color de la malla interior aún no se han verificado.",
-            "en": "Straight bob wig with a middle part, brown base and blonde highlights. According to supplier images and information: 12 inches (approx. 30 cm) long, material described as “Protein Silk”. Exact composition, length and inner cap color have not yet been verified."
-        },
-        "price": 1500,
-        "status": "available",
-        "photos": [
-            "/assets/peluca-M0003-modelo.webp",
-            "/assets/peluca-M0003-vistas.webp",
-            "/assets/peluca-M0003-longitud.webp",
-            "/assets/peluca-M0003-interior.webp",
-            "/assets/peluca-M0003-comparacion.webp"
-        ],
-        "category": "wigs",
-        "color": {
-            "es": "Castaño con mechas rubias",
-            "en": "Brown with blonde highlights"
-        },
-        "condition": "new"
-    },
-    {
-        "id": "0004",
-        "model": "M0004",
-        "name": {
-            "es": "Top corsé blanco con lazos y flores",
-            "en": "White corset-style top with bows and flowers"
-        },
-        "description": {
-            "es": "Top blanco corto de estilo corsé, con copas sin relleno, parte inferior de malla semitransparente, detalles florales en el escote y tirantes de cinta que se atan en lazos. Imágenes ilustrativas del proveedor. Material exacto y medidas aún no verificados.",
-            "en": "White cropped corset-style top with unpadded cups, a semi-sheer mesh lower section, floral neckline details and ribbon straps tied into bows. Supplier illustrative images. Exact fabric composition and measurements have not yet been verified."
-        },
-        "price": 700,
-        "status": "available",
-        "photos": [
-            "/assets/top-M0004-frente.webp",
-            "/assets/top-M0004-atras.webp",
-            "/assets/top-M0004-modelo-frente.webp",
-            "/assets/top-M0004-modelo-atras.webp",
-            "/assets/top-M0004-detalle-1.webp",
-            "/assets/top-M0004-detalle-2.webp"
-        ],
-        "category": "clothing",
-        "size": "S",
-        "color": {
-            "es": "Blanco",
-            "en": "White"
-        },
-        "condition": "new"
-    },
-    {
-        "id": "0005",
-        "model": "M0004",
-        "name": {
-            "es": "Top corsé blanco con lazos y flores",
-            "en": "White corset-style top with bows and flowers"
-        },
-        "description": {
-            "es": "Top blanco corto de estilo corsé, con copas sin relleno, parte inferior de malla semitransparente, detalles florales en el escote y tirantes de cinta que se atan en lazos. Imágenes ilustrativas del proveedor. Material exacto y medidas aún no verificados.",
-            "en": "White cropped corset-style top with unpadded cups, a semi-sheer mesh lower section, floral neckline details and ribbon straps tied into bows. Supplier illustrative images. Exact fabric composition and measurements have not yet been verified."
-        },
-        "price": 700,
-        "status": "available",
-        "photos": [
-            "/assets/top-M0004-frente.webp",
-            "/assets/top-M0004-atras.webp",
-            "/assets/top-M0004-modelo-frente.webp",
-            "/assets/top-M0004-modelo-atras.webp",
-            "/assets/top-M0004-detalle-1.webp",
-            "/assets/top-M0004-detalle-2.webp"
-        ],
-        "category": "clothing",
-        "size": "M",
-        "color": {
-            "es": "Blanco",
-            "en": "White"
-        },
-        "condition": "new"
-    },
-    {
-        "id": "0006",
-        "model": "M0004",
-        "name": {
-            "es": "Top corsé lila con lazos y flores",
-            "en": "Lilac corset-style top with bows and flowers"
-        },
-        "description": {
-            "es": "Top lila corto de estilo corsé, con copas sin relleno, parte inferior de malla semitransparente, detalles florales en el escote y tirantes de cinta que se atan en lazos. Imágenes ilustrativas del proveedor. Material exacto y medidas pendientes de comprobación al recibirlo.",
-            "en": "Lilac cropped corset-style top with unpadded cups, a semi-sheer mesh lower section, floral neckline details and ribbon straps tied into bows. Supplier illustrative images. Exact fabric composition and measurements to be checked upon receipt."
-        },
-        "price": 700,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/top-M0004-lila-frente.webp",
-            "/assets/top-M0004-lila-atras.webp",
-            "/assets/top-M0004-lila-modelo-frente.webp",
-            "/assets/top-M0004-lila-modelo-atras.webp"
-        ],
-        "category": "clothing",
-        "size": "S",
-        "color": {
-            "es": "Lila",
-            "en": "Lilac"
-        },
-        "condition": "new"
-    },
-    {
-        "id": "0007",
-        "model": "M0004",
-        "name": {
-            "es": "Top corsé lila con lazos y flores",
-            "en": "Lilac corset-style top with bows and flowers"
-        },
-        "description": {
-            "es": "Top lila corto de estilo corsé, con copas sin relleno, parte inferior de malla semitransparente, detalles florales en el escote y tirantes de cinta que se atan en lazos. Imágenes ilustrativas del proveedor. Material exacto y medidas pendientes de comprobación al recibirlo.",
-            "en": "Lilac cropped corset-style top with unpadded cups, a semi-sheer mesh lower section, floral neckline details and ribbon straps tied into bows. Supplier illustrative images. Exact fabric composition and measurements to be checked upon receipt."
-        },
-        "price": 700,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/top-M0004-lila-frente.webp",
-            "/assets/top-M0004-lila-atras.webp",
-            "/assets/top-M0004-lila-modelo-frente.webp",
-            "/assets/top-M0004-lila-modelo-atras.webp"
-        ],
-        "category": "clothing",
-        "size": "M",
-        "color": {
-            "es": "Lila",
-            "en": "Lilac"
-        },
-        "condition": "new"
-    },
-    {
-        "id": "0008",
-        "model": "M0005",
-        "name": {
-            "es": "Pestañas postizas – un par",
-            "en": "False eyelashes – one pair"
-        },
-        "description": {
-            "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
-            "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
-        },
-        "price": 100,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/pestanas-M0005-par.webp",
-            "/assets/pestanas-M0005-colores.webp",
-            "/assets/pestanas-M0005-cajas.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0009",
-        "model": "M0005",
-        "name": {
-            "es": "Pestañas postizas – un par",
-            "en": "False eyelashes – one pair"
-        },
-        "description": {
-            "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
-            "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
-        },
-        "price": 100,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/pestanas-M0005-par.webp",
-            "/assets/pestanas-M0005-colores.webp",
-            "/assets/pestanas-M0005-cajas.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0010",
-        "model": "M0005",
-        "name": {
-            "es": "Pestañas postizas – un par",
-            "en": "False eyelashes – one pair"
-        },
-        "description": {
-            "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
-            "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
-        },
-        "price": 100,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/pestanas-M0005-par.webp",
-            "/assets/pestanas-M0005-colores.webp",
-            "/assets/pestanas-M0005-cajas.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0011",
-        "model": "M0005",
-        "name": {
-            "es": "Pestañas postizas – un par",
-            "en": "False eyelashes – one pair"
-        },
-        "description": {
-            "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
-            "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
-        },
-        "price": 100,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/pestanas-M0005-par.webp",
-            "/assets/pestanas-M0005-colores.webp",
-            "/assets/pestanas-M0005-cajas.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0012",
-        "model": "M0005",
-        "name": {
-            "es": "Pestañas postizas – un par",
-            "en": "False eyelashes – one pair"
-        },
-        "description": {
-            "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
-            "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
-        },
-        "price": 100,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/pestanas-M0005-par.webp",
-            "/assets/pestanas-M0005-colores.webp",
-            "/assets/pestanas-M0005-cajas.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0013",
-        "model": "M0005",
-        "name": {
-            "es": "Pestañas postizas – un par",
-            "en": "False eyelashes – one pair"
-        },
-        "description": {
-            "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
-            "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
-        },
-        "price": 100,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/pestanas-M0005-par.webp",
-            "/assets/pestanas-M0005-colores.webp",
-            "/assets/pestanas-M0005-cajas.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0014",
-        "model": "M0005",
-        "name": {
-            "es": "Pestañas postizas – un par",
-            "en": "False eyelashes – one pair"
-        },
-        "description": {
-            "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
-            "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
-        },
-        "price": 100,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/pestanas-M0005-par.webp",
-            "/assets/pestanas-M0005-colores.webp",
-            "/assets/pestanas-M0005-cajas.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0015",
-        "model": "M0005",
-        "name": {
-            "es": "Pestañas postizas – un par",
-            "en": "False eyelashes – one pair"
-        },
-        "description": {
-            "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
-            "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
-        },
-        "price": 100,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/pestanas-M0005-par.webp",
-            "/assets/pestanas-M0005-colores.webp",
-            "/assets/pestanas-M0005-cajas.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0016",
-        "model": "M0005",
-        "name": {
-            "es": "Pestañas postizas – un par",
-            "en": "False eyelashes – one pair"
-        },
-        "description": {
-            "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
-            "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
-        },
-        "price": 100,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/pestanas-M0005-par.webp",
-            "/assets/pestanas-M0005-colores.webp",
-            "/assets/pestanas-M0005-cajas.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0017",
-        "model": "M0005",
-        "name": {
-            "es": "Pestañas postizas – un par",
-            "en": "False eyelashes – one pair"
-        },
-        "description": {
-            "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
-            "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
-        },
-        "price": 100,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/pestanas-M0005-par.webp",
-            "/assets/pestanas-M0005-colores.webp",
-            "/assets/pestanas-M0005-cajas.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0018",
-        "model": "M0006",
-        "name": {
-            "es": "Spray fijador para pelucas lace ZORAELY – 55 ml",
-            "en": "ZORAELY lace melting spray – 55 ml"
-        },
-        "description": {
-            "es": "Spray para fijar y difuminar el borde de encaje de una peluca. Un frasco de 55 ml. Imágenes originales del proveedor como referencia; sus afirmaciones de rendimiento y los detalles se verificarán al recibirlo.",
-            "en": "Spray intended to secure and blend the lace edge of a wig. One 55 ml bottle. Original supplier images for reference; performance claims and details have not yet been verified."
-        },
-        "price": 450,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/lace-spray-M0006-aplicacion.webp",
-            "/assets/lace-spray-M0006-modelo.webp",
-            "/assets/lace-spray-M0006-medidas.webp",
-            "/assets/lace-spray-M0006-encaje.webp",
-            "/assets/lace-spray-M0006-comparacion.webp",
-            "/assets/lace-spray-M0006-acabado.webp",
-            "/assets/lace-spray-M0006-referencia.webp",
-            "/assets/lace-spray-M0006-instrucciones.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0020",
-        "hairMaterial": "unknown",
-        "model": "M0007",
-        "name": {
-            "es": "Peluca lace front ondulada, marrón oscuro",
-            "en": "Dark brown wavy lace-front wig"
-        },
-        "description": {
-            "es": "Peluca larga ondulada, de tono marrón oscuro según las imágenes originales del proveedor. Las imágenes indican un largo de 26 pulgadas (66,04 cm) y un encaje frontal de 13 pulgadas (33,02 cm) de ancho; la longitud, el color exacto y el material aún no se han verificado.",
-            "en": "Long wavy wig in a dark brown tone according to original supplier images. Images indicate a length of 26 inches (66.04 cm) and a 13-inch (33.02 cm) frontal lace width; length, exact color and hair material have not yet been verified."
-        },
-        "price": 3500,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/peluca-M0007-modelo.webp",
-            "/assets/peluca-M0007-maniqui.webp",
-            "/assets/peluca-M0007-lace.webp",
-            "/assets/peluca-M0007-comparacion.webp"
-        ],
-        "category": "wigs",
-        "condition": "new"
-    },
-    {
-        "id": "0021",
-        "model": "M0008",
-        "name": {
-            "es": "Afeitadora eléctrica Braun Series 3",
-            "en": "Braun Series 3 electric shaver"
-        },
-        "description": {
-            "es": "Afeitadora eléctrica Braun Series 3, nueva y sin uso, en su caja original. Incluye cable de carga, tapa protectora, cepillo y adaptador universal de viaje tal como se muestran en las fotos reales. Disponible en Higüey. Precio negociable.",
-            "en": "New, unused Braun Series 3 electric shaver in its original box. Includes charging cable, protective cap, cleaning brush and universal travel adapter as shown in the actual photos. Available in Higüey. Price negotiable."
-        },
-        "price": 5000,
-        "negotiable": true,
-        "status": "available",
-        "photos": [
-            "/assets/afeitadora-M0008-anuncio.webp",
-            "/assets/afeitadora-M0008-adaptador.webp",
-            "/assets/afeitadora-M0008-contenido.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0022",
-        "model": "M0009",
-        "name": {
-            "es": "Top corsé rojo con mangas abullonadas",
-            "en": "Red corset-style top with puff sleeves"
-        },
-        "description": {
-            "es": "Top rojo de estilo corsé con escote corazón, mangas abullonadas y puños fruncidos. Acabado brillante según las fotos del proveedor. Material y medidas aún no verificados. Solo se ofrece el top; otros artículos de las imágenes no están confirmados.",
-            "en": "Red corset-style top with a sweetheart neckline, puff sleeves and gathered cuffs. Shiny finish according to supplier photos. Material and measurements have not yet been verified. Only the top is offered; other items in the images are not confirmed."
-        },
-        "price": 1500,
-        "status": "available",
-        "photos": [
-            "/assets/top-M0009-frente.webp",
-            "/assets/top-M0009-atras.webp",
-            "/assets/top-M0009-manga.webp",
-            "/assets/top-M0009-detalle.webp"
-        ],
-        "category": "clothing",
-        "condition": "new",
-        "size": "S",
-        "color": {
-            "es": "Rojo",
-            "en": "Red"
-        }
-    },
-    {
-        "id": "0023",
-        "model": "M0009",
-        "name": {
-            "es": "Top corsé rojo con mangas abullonadas",
-            "en": "Red corset-style top with puff sleeves"
-        },
-        "description": {
-            "es": "Top rojo de estilo corsé con escote corazón, mangas abullonadas y puños fruncidos. Acabado brillante según las fotos del proveedor. Material y medidas aún no verificados. Solo se ofrece el top; otros artículos de las imágenes no están confirmados.",
-            "en": "Red corset-style top with a sweetheart neckline, puff sleeves and gathered cuffs. Shiny finish according to supplier photos. Material and measurements have not yet been verified. Only the top is offered; other items in the images are not confirmed."
-        },
-        "price": 1500,
-        "status": "available",
-        "photos": [
-            "/assets/top-M0009-frente.webp",
-            "/assets/top-M0009-atras.webp",
-            "/assets/top-M0009-manga.webp",
-            "/assets/top-M0009-detalle.webp"
-        ],
-        "category": "clothing",
-        "condition": "new",
-        "size": "M",
-        "color": {
-            "es": "Rojo",
-            "en": "Red"
-        }
-    },
-    {
-        "id": "0024",
-        "model": "M0010",
-        "name": {
-            "es": "Vestido largo halter crema con estampado de palmeras",
-            "en": "Cream palm-print halter dress"
-        },
-        "description": {
-            "es": "Vestido largo de estilo halter en tono crema con estampado de palmeras marrón, tirantes cruzados para anudar y abertura lateral, según la imagen del proveedor. Material, largo y medidas aún no verificados. Solo incluye el vestido; joyas, bolso y zapatos no incluidos.",
-            "en": "Long cream halter-style dress with a brown palm print, crossed tie straps and a side slit, according to the supplier image. Fabric, length and measurements have not yet been verified. Dress only; jewelry, bag and shoes are not included."
-        },
-        "price": 1700,
-        "status": "available",
-        "photos": [
-            "/assets/vestido-M0010-frente.webp"
-        ],
-        "category": "clothing",
-        "condition": "new",
-        "size": "S",
-        "color": {
-            "es": "Crema / marrón",
-            "en": "Cream / brown"
-        }
-    },
-    {
-        "id": "0025",
-        "model": "M0010",
-        "name": {
-            "es": "Vestido largo halter crema con estampado de palmeras",
-            "en": "Cream palm-print halter dress"
-        },
-        "description": {
-            "es": "Vestido largo de estilo halter en tono crema con estampado de palmeras marrón, tirantes cruzados para anudar y abertura lateral, según la imagen del proveedor. Material, largo y medidas aún no verificados. Solo incluye el vestido; joyas, bolso y zapatos no incluidos.",
-            "en": "Long cream halter-style dress with a brown palm print, crossed tie straps and a side slit, according to the supplier image. Fabric, length and measurements have not yet been verified. Dress only; jewelry, bag and shoes are not included."
-        },
-        "price": 1700,
-        "status": "available",
-        "photos": [
-            "/assets/vestido-M0010-frente.webp"
-        ],
-        "category": "clothing",
-        "condition": "new",
-        "size": "M",
-        "color": {
-            "es": "Crema / marrón",
-            "en": "Cream / brown"
-        }
-    },
-    {
-        "id": "0026",
-        "hairMaterial": "unknown",
-        "model": "M0007",
-        "name": {
-            "es": "Peluca lace front ondulada, marrón oscuro",
-            "en": "Dark brown wavy lace-front wig"
-        },
-        "description": {
-            "es": "Peluca larga ondulada, de tono marrón oscuro según las imágenes originales del proveedor. Las imágenes indican un largo de 26 pulgadas (66,04 cm) y un encaje frontal de 13 pulgadas (33,02 cm) de ancho; la longitud, el color exacto y el material aún no se han verificado.",
-            "en": "Long wavy wig in a dark brown tone according to original supplier images. Images indicate a length of 26 inches (66.04 cm) and a 13-inch (33.02 cm) frontal lace width; length, exact color and hair material have not yet been verified."
-        },
-        "price": 3500,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/peluca-M0007-modelo.webp",
-            "/assets/peluca-M0007-maniqui.webp",
-            "/assets/peluca-M0007-lace.webp",
-            "/assets/peluca-M0007-comparacion.webp"
-        ],
-        "category": "wigs",
-        "condition": "new"
-    },
-    {
-        "id": "0027",
-        "hairMaterial": "human_hair_blend",
-        "model": "M0011",
-        "name": {
-            "es": "Peluca larga ondulada con reflejos marrones, 71,12 cm",
-            "en": "Long wavy wig with brown highlights, 71.12 cm"
-        },
-        "description": {
-            "es": "Peluca ondulada de 28 pulgadas (71,12 cm) en tono marrón oscuro con reflejos, SP4/30, según las imágenes del proveedor. Las imágenes indican raya al medio, red interior elástica, cuatro peines y correa ajustable; el proveedor la anuncia como mezcla de cabello humano. Composición, medidas y características pendientes de verificar al recibirla.",
-            "en": "28-inch (71.12 cm) wavy wig in dark brown with highlights, shade SP4/30, according to supplier images. Images indicate a center part, elastic inner net, four combs and adjustable strap; advertised by the supplier as a human hair blend. Composition, dimensions and features to be verified on arrival."
-        },
-        "price": 3200,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/peluca-M0011-modelo.webp",
-            "/assets/peluca-M0011-comparacion.webp",
-            "/assets/peluca-M0011-maniqui.webp",
-            "/assets/peluca-M0011-atras.webp",
-            "/assets/peluca-M0011-interior.webp",
-            "/assets/peluca-M0011-cuidados.webp",
-            "/assets/peluca-M0011-notas.webp"
-        ],
-        "category": "wigs",
-        "condition": "new",
-        "color": {
-            "es": "Marrón oscuro con reflejos (SP4/30)",
-            "en": "Dark brown with highlights (SP4/30)"
-        }
-    },
-    {
-        "id": "0028",
-        "model": "M0012",
-        "name": {
-            "es": "Vestido corto rosa satinado con fruncido",
-            "en": "Pink satin-look ruched mini dress"
-        },
-        "description": {
-            "es": "Vestido corto rosa ajustado, con acabado brillante, fruncido lateral y tirantes finos ajustables según las imágenes del proveedor. Disponible en tallas S y M; tejido, medidas y ajuste por confirmar al recibirlo. Solo incluye el vestido.",
-            "en": "Fitted pink mini dress with a shiny satin-look finish, side ruching and thin adjustable straps according to supplier images. Sizes S and M; fabric, measurements and fit to be confirmed on arrival. Dress only."
-        },
-        "price": 1000,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/vestido-M0012-modelo-frente.webp",
-            "/assets/vestido-M0012-frente.webp",
-            "/assets/vestido-M0012-lateral.webp",
-            "/assets/vestido-M0012-atras.webp"
-        ],
-        "category": "clothing",
-        "condition": "new",
-        "color": {
-            "es": "Rosa",
-            "en": "Pink"
-        },
-        "size": "S"
-    },
-    {
-        "id": "0029",
-        "model": "M0012",
-        "name": {
-            "es": "Vestido corto rosa satinado con fruncido",
-            "en": "Pink satin-look ruched mini dress"
-        },
-        "description": {
-            "es": "Vestido corto rosa ajustado, con acabado brillante, fruncido lateral y tirantes finos ajustables según las imágenes del proveedor. Disponible en tallas S y M; tejido, medidas y ajuste por confirmar al recibirlo. Solo incluye el vestido.",
-            "en": "Fitted pink mini dress with a shiny satin-look finish, side ruching and thin adjustable straps according to supplier images. Sizes S and M; fabric, measurements and fit to be confirmed on arrival. Dress only."
-        },
-        "price": 1000,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/vestido-M0012-modelo-frente.webp",
-            "/assets/vestido-M0012-frente.webp",
-            "/assets/vestido-M0012-lateral.webp",
-            "/assets/vestido-M0012-atras.webp"
-        ],
-        "category": "clothing",
-        "condition": "new",
-        "color": {
-            "es": "Rosa",
-            "en": "Pink"
-        },
-        "size": "M"
-    },
-    {
-        "id": "0030",
-        "model": "M0013",
-        "name": {
-            "es": "Sandalias planas plateadas con brillo",
-            "en": "Silver glitter flat sandals"
-        },
-        "description": {
-            "es": "Sandalias planas plateadas de mujer con tiras brillantes, detalles dorados y punta cuadrada según la foto del proveedor. Talla de etiqueta US 8 (CN 40); materiales, medidas y ajuste por confirmar al recibirlas.",
-            "en": "Women's flat silver sandals with glitter straps, gold-tone detailing and square toe according to supplier photo. Label size US 8 (CN 40); materials, dimensions and fit to be confirmed on arrival."
-        },
-        "price": 1300,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/sandalias-M0013-plata.webp"
-        ],
-        "category": "clothing",
-        "condition": "new",
-        "color": {
-            "es": "Plateado",
-            "en": "Silver"
-        },
-        "size": "US 8"
-    },
-    {
-        "id": "0031",
-        "model": "M0013",
-        "name": {
-            "es": "Sandalias planas doradas con brillo",
-            "en": "Gold glitter flat sandals"
-        },
-        "description": {
-            "es": "Sandalias planas doradas con tiras brillantes y punta cuadrada según la foto del proveedor. Tallas US 8 y US 9; materiales, medidas y ajuste aún no verificados.",
-            "en": "Women's flat gold sandals with glitter straps and square toe according to supplier photo. US sizes 8 and 9; materials, measurements and fit have not yet been verified."
-        },
-        "price": 1300,
-        "status": "available",
-        "photos": [
-            "/assets/sandalias-M0013-dorado.webp"
-        ],
-        "category": "clothing",
-        "condition": "new",
-        "color": {
-            "es": "Dorado",
-            "en": "Gold"
-        },
-        "size": "US 8"
-    },
-    {
-        "id": "0032",
-        "model": "M0013",
-        "name": {
-            "es": "Sandalias planas doradas con brillo",
-            "en": "Gold glitter flat sandals"
-        },
-        "description": {
-            "es": "Sandalias planas doradas con tiras brillantes y punta cuadrada según la foto del proveedor. Tallas US 8 y US 9; materiales, medidas y ajuste por confirmar al recibirlas.",
-            "en": "Women's flat gold sandals with glitter straps and square toe according to supplier photo. US sizes 8 and 9; materials, measurements and fit to be confirmed on arrival."
-        },
-        "price": 1300,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/sandalias-M0013-dorado.webp"
-        ],
-        "category": "clothing",
-        "condition": "new",
-        "color": {
-            "es": "Dorado",
-            "en": "Gold"
-        },
-        "size": "US 9"
-    },
-    {
-        "id": "0033",
-        "hairMaterial": "unknown",
-        "model": "M0014",
-        "name": {
-            "es": "Peluca bob negra lisa con flequillo",
-            "en": "Straight black bob wig with bangs"
-        },
-        "description": {
-            "es": "Peluca negra de estilo bob, lisa, con flequillo recto y corte a la altura de la mandíbula según las imágenes del proveedor. Material, largo exacto y ajuste pendientes de verificar al recibirla.",
-            "en": "Straight black bob-style wig with blunt bangs and a jaw-length cut according to supplier images. Material, exact length and fit to be verified on arrival."
-        },
-        "price": 1100,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/peluca-M0014-modelo.webp",
-            "/assets/peluca-M0014-comparacion.webp",
-            "/assets/peluca-M0014-cuidados.webp"
-        ],
-        "category": "wigs",
-        "condition": "new",
-        "color": {
-            "es": "Negro",
-            "en": "Black"
-        }
-    },
-    {
-        "id": "0034",
-        "hairMaterial": "unknown",
-        "model": "M0015",
-        "name": {
-            "es": "Peluca bob negra lisa con raya lateral, 35 cm",
-            "en": "Straight black bob wig with side part, 35 cm"
-        },
-        "description": {
-            "es": "Peluca negra lisa de estilo bob con raya lateral y largo de 35 cm según las imágenes del proveedor. Material y ajuste pendientes de verificar al recibirla.",
-            "en": "Straight black bob-style wig with a side part, measuring 35 cm according to supplier images. Material and fit to be verified on arrival."
-        },
-        "price": 1350,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/peluca-M0015-perfil.webp",
-            "/assets/peluca-M0015-frente.webp",
-            "/assets/peluca-M0015-largo.webp"
-        ],
-        "category": "wigs",
-        "condition": "new",
-        "color": {
-            "es": "Negro",
-            "en": "Black"
-        }
-    },
-    {
-        "id": "0035",
-        "hairMaterial": "unknown",
-        "model": "M0016",
-        "name": {
-            "es": "Peluca larga ondulada castaña con mechas rubias, 76,2 cm",
-            "en": "Long wavy brown wig with blonde highlights, 76.2 cm"
-        },
-        "description": {
-            "es": "Peluca larga con ondas amplias y mechas rubias doradas sobre una base castaña. Largo de 76,2 cm (30 pulgadas) según las imágenes del proveedor. Material y ajuste pendientes de verificar al recibirla.",
-            "en": "Long wig with flowing waves and golden blonde highlights on a brown base. Length 76.2 cm (30 inches) according to supplier images. Material and fit to be verified on arrival."
-        },
-        "price": 2600,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/peluca-M0016-modelo.webp",
-            "/assets/peluca-M0016-posterior.webp",
-            "/assets/peluca-M0016-largo.webp",
-            "/assets/peluca-M0016-estilo.webp",
-            "/assets/peluca-M0016-360.webp"
-        ],
-        "category": "wigs",
-        "condition": "new",
-        "color": {
-            "es": "Castaño con mechas rubias doradas",
-            "en": "Brown with golden blonde highlights"
-        }
-    },
-    {
-        "id": "0036",
-        "hairMaterial": "unknown",
-        "model": "M0017",
-        "name": {
-            "es": "Peluca larga ondulada castaña con raya al medio, 62 cm",
-            "en": "Long wavy brown wig with middle part, 62 cm"
-        },
-        "description": {
-            "es": "Peluca castaña de ondas suaves y raya al medio. Largo de 62 cm y redecilla para el cabello incluida según las imágenes del proveedor. Material, medidas y contenido pendientes de verificación física.",
-            "en": "Brown wig with soft waves and a middle part. Length 62 cm and hair net included according to supplier images. Material, measurements and package contents pending physical verification."
-        },
-        "price": 1500,
-        "status": "available",
-        "photos": [
-            "/assets/peluca-M0017-comparacion.webp",
-            "/assets/peluca-M0017-modelo.webp",
-            "/assets/peluca-M0017-largo.webp",
-            "/assets/peluca-M0017-set.webp"
-        ],
-        "category": "wigs",
-        "condition": "new",
-        "color": {
-            "es": "Castaño",
-            "en": "Brown"
-        }
-    },
-    {
-        "id": "0037",
-        "model": "M0018",
-        "name": {
-            "es": "Top corto con escote cuadrado",
-            "en": "Square-neck crop top"
-        },
-        "description": {
-            "es": "Top corto sin mangas con tirantes anchos y escote cuadrado. Talla XS. Precio por una pieza, no por el conjunto. Composición y medidas por confirmar al recibirlo.",
-            "en": "Sleeveless crop top with wide straps and a square neckline. Size XS. Price per individual top, not per set. Fabric composition and measurements to be verified on arrival."
-        },
-        "price": 550,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/top-M0018-rojo.webp",
-            "/assets/top-M0018-colores-frente.webp",
-            "/assets/top-M0018-colores-atras.webp"
-        ],
-        "category": "clothing",
-        "size": "XS",
-        "color": {
-            "es": "Rojo",
-            "en": "Red"
-        },
-        "condition": "new"
-    },
-    {
-        "id": "0038",
-        "model": "M0018",
-        "name": {
-            "es": "Top corto con escote cuadrado",
-            "en": "Square-neck crop top"
-        },
-        "description": {
-            "es": "Top corto sin mangas con tirantes anchos y escote cuadrado. Talla XS. Precio por una pieza, no por el conjunto. Composición y medidas por confirmar al recibirlo.",
-            "en": "Sleeveless crop top with wide straps and a square neckline. Size XS. Price per individual top, not per set. Fabric composition and measurements to be verified on arrival."
-        },
-        "price": 550,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/top-M0018-vino.webp",
-            "/assets/top-M0018-colores-frente.webp",
-            "/assets/top-M0018-colores-atras.webp"
-        ],
-        "category": "clothing",
-        "size": "XS",
-        "color": {
-            "es": "Borgoña",
-            "en": "Burgundy"
-        },
-        "condition": "new"
-    },
-    {
-        "id": "0039",
-        "model": "M0018",
-        "name": {
-            "es": "Top corto con escote cuadrado",
-            "en": "Square-neck crop top"
-        },
-        "description": {
-            "es": "Top corto sin mangas con tirantes anchos y escote cuadrado. Talla XS. Precio por una pieza, no por el conjunto. Composición y medidas por confirmar al recibirlo.",
-            "en": "Sleeveless crop top with wide straps and a square neckline. Size XS. Price per individual top, not per set. Fabric composition and measurements to be verified on arrival."
-        },
-        "price": 550,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/top-M0018-blanco.webp",
-            "/assets/top-M0018-colores-frente.webp",
-            "/assets/top-M0018-colores-atras.webp"
-        ],
-        "category": "clothing",
-        "size": "XS",
-        "color": {
-            "es": "Blanco",
-            "en": "White"
-        },
-        "condition": "new"
-    },
-    {
-        "id": "0040",
-        "model": "M0018",
-        "name": {
-            "es": "Top corto con escote cuadrado",
-            "en": "Square-neck crop top"
-        },
-        "description": {
-            "es": "Top corto sin mangas con tirantes anchos y escote cuadrado. Talla XS. Precio por una pieza, no por el conjunto. Composición y medidas por confirmar al recibirlo.",
-            "en": "Sleeveless crop top with wide straps and a square neckline. Size XS. Price per individual top, not per set. Fabric composition and measurements to be verified on arrival."
-        },
-        "price": 550,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/top-M0018-negro.webp",
-            "/assets/top-M0018-colores-frente.webp",
-            "/assets/top-M0018-colores-atras.webp"
-        ],
-        "category": "clothing",
-        "size": "XS",
-        "color": {
-            "es": "Negro",
-            "en": "Black"
-        },
-        "condition": "new"
-    },
-    {
-        "id": "0041",
-        "model": "M0019",
-        "name": {
-            "es": "Top asimétrico de un hombro",
-            "en": "Asymmetric one-shoulder top"
-        },
-        "description": {
-            "es": "Top de un solo hombro, con fruncido lateral y bajo asimétrico. Disponible en naranja, blanco y estampado floral. Precio por una pieza, no por el conjunto. Composición y medidas por confirmar al recibirlo.",
-            "en": "One-shoulder top with side ruching and an asymmetric hem. Available in orange, white and floral print. Price per individual top, not per set. Fabric composition and measurements to be verified on arrival."
-        },
-        "price": 550,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/top-M0019-conjunto-frente.webp",
-            "/assets/top-M0019-conjunto-atras.webp",
-            "/assets/top-M0019-colores.webp",
-            "/assets/top-M0019-detalle.webp"
-        ],
-        "category": "clothing",
-        "size": "S",
-        "color": {
-            "es": "Naranja",
-            "en": "Orange"
-        },
-        "condition": "new"
-    },
-    {
-        "id": "0042",
-        "model": "M0019",
-        "name": {
-            "es": "Top asimétrico de un hombro",
-            "en": "Asymmetric one-shoulder top"
-        },
-        "description": {
-            "es": "Top de un solo hombro, con fruncido lateral y bajo asimétrico. Disponible en naranja, blanco y estampado floral. Precio por una pieza, no por el conjunto. Composición y medidas por confirmar al recibirlo.",
-            "en": "One-shoulder top with side ruching and an asymmetric hem. Available in orange, white and floral print. Price per individual top, not per set. Fabric composition and measurements to be verified on arrival."
-        },
-        "price": 550,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/top-M0019-conjunto-frente.webp",
-            "/assets/top-M0019-conjunto-atras.webp",
-            "/assets/top-M0019-colores.webp",
-            "/assets/top-M0019-detalle.webp"
-        ],
-        "category": "clothing",
-        "size": "S",
-        "color": {
-            "es": "Blanco",
-            "en": "White"
-        },
-        "condition": "new"
-    },
-    {
-        "id": "0043",
-        "model": "M0019",
-        "name": {
-            "es": "Top asimétrico de un hombro",
-            "en": "Asymmetric one-shoulder top"
-        },
-        "description": {
-            "es": "Top de un solo hombro, con fruncido lateral y bajo asimétrico. Disponible en naranja, blanco y estampado floral. Precio por una pieza, no por el conjunto. Composición y medidas por confirmar al recibirlo.",
-            "en": "One-shoulder top with side ruching and an asymmetric hem. Available in orange, white and floral print. Price per individual top, not per set. Fabric composition and measurements to be verified on arrival."
-        },
-        "price": 550,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/top-M0019-conjunto-frente.webp",
-            "/assets/top-M0019-conjunto-atras.webp",
-            "/assets/top-M0019-colores.webp",
-            "/assets/top-M0019-detalle.webp"
-        ],
-        "category": "clothing",
-        "size": "S",
-        "color": {
-            "es": "Crema con flores naranjas",
-            "en": "Cream with orange flowers"
-        },
-        "condition": "new"
-    },
-    {
-        "id": "0044",
-        "model": "M0019",
-        "name": {
-            "es": "Top asimétrico de un hombro",
-            "en": "Asymmetric one-shoulder top"
-        },
-        "description": {
-            "es": "Top de un solo hombro, con fruncido lateral y bajo asimétrico. Disponible en naranja, blanco y estampado floral. Precio por una pieza, no por el conjunto. Composición y medidas por confirmar al recibirlo.",
-            "en": "One-shoulder top with side ruching and an asymmetric hem. Available in orange, white and floral print. Price per individual top, not per set. Fabric composition and measurements to be verified on arrival."
-        },
-        "price": 550,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/top-M0019-conjunto-frente.webp",
-            "/assets/top-M0019-conjunto-atras.webp",
-            "/assets/top-M0019-colores.webp",
-            "/assets/top-M0019-detalle.webp"
-        ],
-        "category": "clothing",
-        "size": "M",
-        "color": {
-            "es": "Naranja",
-            "en": "Orange"
-        },
-        "condition": "new"
-    },
-    {
-        "id": "0045",
-        "model": "M0019",
-        "name": {
-            "es": "Top asimétrico de un hombro",
-            "en": "Asymmetric one-shoulder top"
-        },
-        "description": {
-            "es": "Top de un solo hombro, con fruncido lateral y bajo asimétrico. Disponible en naranja, blanco y estampado floral. Precio por una pieza, no por el conjunto. Composición y medidas por confirmar al recibirlo.",
-            "en": "One-shoulder top with side ruching and an asymmetric hem. Available in orange, white and floral print. Price per individual top, not per set. Fabric composition and measurements to be verified on arrival."
-        },
-        "price": 550,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/top-M0019-conjunto-frente.webp",
-            "/assets/top-M0019-conjunto-atras.webp",
-            "/assets/top-M0019-colores.webp",
-            "/assets/top-M0019-detalle.webp"
-        ],
-        "category": "clothing",
-        "size": "M",
-        "color": {
-            "es": "Blanco",
-            "en": "White"
-        },
-        "condition": "new"
-    },
-    {
-        "id": "0046",
-        "model": "M0019",
-        "name": {
-            "es": "Top asimétrico de un hombro",
-            "en": "Asymmetric one-shoulder top"
-        },
-        "description": {
-            "es": "Top de un solo hombro, con fruncido lateral y bajo asimétrico. Disponible en naranja, blanco y estampado floral. Precio por una pieza, no por el conjunto. Composición y medidas por confirmar al recibirlo.",
-            "en": "One-shoulder top with side ruching and an asymmetric hem. Available in orange, white and floral print. Price per individual top, not per set. Fabric composition and measurements to be verified on arrival."
-        },
-        "price": 550,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/top-M0019-conjunto-frente.webp",
-            "/assets/top-M0019-conjunto-atras.webp",
-            "/assets/top-M0019-colores.webp",
-            "/assets/top-M0019-detalle.webp"
-        ],
-        "category": "clothing",
-        "size": "M",
-        "color": {
-            "es": "Crema con flores naranjas",
-            "en": "Cream with orange flowers"
-        },
-        "condition": "new"
-    },
-    {
-        "id": "0047",
-        "model": "M0006",
-        "name": {
-            "es": "Spray fijador para pelucas lace ZORAELY – 55 ml",
-            "en": "ZORAELY lace melting spray – 55 ml"
-        },
-        "description": {
-            "es": "Spray para fijar y difuminar el borde de encaje de una peluca. Un frasco de 55 ml. Imágenes originales del proveedor como referencia; sus afirmaciones de rendimiento y los detalles se verificarán al recibirlo.",
-            "en": "Spray intended to secure and blend the lace edge of a wig. One 55 ml bottle. Original supplier images for reference; performance claims and details have not yet been verified."
-        },
-        "price": 450,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/lace-spray-M0006-aplicacion.webp",
-            "/assets/lace-spray-M0006-modelo.webp",
-            "/assets/lace-spray-M0006-medidas.webp",
-            "/assets/lace-spray-M0006-encaje.webp",
-            "/assets/lace-spray-M0006-comparacion.webp",
-            "/assets/lace-spray-M0006-acabado.webp",
-            "/assets/lace-spray-M0006-referencia.webp",
-            "/assets/lace-spray-M0006-instrucciones.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0048",
-        "model": "M0006",
-        "name": {
-            "es": "Spray fijador para pelucas lace ZORAELY – 55 ml",
-            "en": "ZORAELY lace melting spray – 55 ml"
-        },
-        "description": {
-            "es": "Spray para fijar y difuminar el borde de encaje de una peluca. Un frasco de 55 ml. Imágenes originales del proveedor como referencia; sus afirmaciones de rendimiento y los detalles se verificarán al recibirlo.",
-            "en": "Spray intended to secure and blend the lace edge of a wig. One 55 ml bottle. Original supplier images for reference; performance claims and details have not yet been verified."
-        },
-        "price": 450,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/lace-spray-M0006-aplicacion.webp",
-            "/assets/lace-spray-M0006-modelo.webp",
-            "/assets/lace-spray-M0006-medidas.webp",
-            "/assets/lace-spray-M0006-encaje.webp",
-            "/assets/lace-spray-M0006-comparacion.webp",
-            "/assets/lace-spray-M0006-acabado.webp",
-            "/assets/lace-spray-M0006-referencia.webp",
-            "/assets/lace-spray-M0006-instrucciones.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0049",
-        "model": "M0006",
-        "name": {
-            "es": "Spray fijador para pelucas lace ZORAELY – 55 ml",
-            "en": "ZORAELY lace melting spray – 55 ml"
-        },
-        "description": {
-            "es": "Spray para fijar y difuminar el borde de encaje de una peluca. Un frasco de 55 ml. Imágenes originales del proveedor como referencia; sus afirmaciones de rendimiento y los detalles se verificarán al recibirlo.",
-            "en": "Spray intended to secure and blend the lace edge of a wig. One 55 ml bottle. Original supplier images for reference; performance claims and details have not yet been verified."
-        },
-        "price": 450,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/lace-spray-M0006-aplicacion.webp",
-            "/assets/lace-spray-M0006-modelo.webp",
-            "/assets/lace-spray-M0006-medidas.webp",
-            "/assets/lace-spray-M0006-encaje.webp",
-            "/assets/lace-spray-M0006-comparacion.webp",
-            "/assets/lace-spray-M0006-acabado.webp",
-            "/assets/lace-spray-M0006-referencia.webp",
-            "/assets/lace-spray-M0006-instrucciones.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0050",
-        "model": "M0006",
-        "name": {
-            "es": "Spray fijador para pelucas lace ZORAELY – 55 ml",
-            "en": "ZORAELY lace melting spray – 55 ml"
-        },
-        "description": {
-            "es": "Spray para fijar y difuminar el borde de encaje de una peluca. Un frasco de 55 ml. Imágenes originales del proveedor como referencia; sus afirmaciones de rendimiento y los detalles se verificarán al recibirlo.",
-            "en": "Spray intended to secure and blend the lace edge of a wig. One 55 ml bottle. Original supplier images for reference; performance claims and details have not yet been verified."
-        },
-        "price": 450,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/lace-spray-M0006-aplicacion.webp",
-            "/assets/lace-spray-M0006-modelo.webp",
-            "/assets/lace-spray-M0006-medidas.webp",
-            "/assets/lace-spray-M0006-encaje.webp",
-            "/assets/lace-spray-M0006-comparacion.webp",
-            "/assets/lace-spray-M0006-acabado.webp",
-            "/assets/lace-spray-M0006-referencia.webp",
-            "/assets/lace-spray-M0006-instrucciones.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0051",
-        "model": "M0006",
-        "name": {
-            "es": "Spray fijador para pelucas lace ZORAELY – 55 ml",
-            "en": "ZORAELY lace melting spray – 55 ml"
-        },
-        "description": {
-            "es": "Spray para fijar y difuminar el borde de encaje de una peluca. Un frasco de 55 ml. Imágenes originales del proveedor como referencia; sus afirmaciones de rendimiento y los detalles se verificarán al recibirlo.",
-            "en": "Spray intended to secure and blend the lace edge of a wig. One 55 ml bottle. Original supplier images for reference; performance claims and details have not yet been verified."
-        },
-        "price": 450,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/lace-spray-M0006-aplicacion.webp",
-            "/assets/lace-spray-M0006-modelo.webp",
-            "/assets/lace-spray-M0006-medidas.webp",
-            "/assets/lace-spray-M0006-encaje.webp",
-            "/assets/lace-spray-M0006-comparacion.webp",
-            "/assets/lace-spray-M0006-acabado.webp",
-            "/assets/lace-spray-M0006-referencia.webp",
-            "/assets/lace-spray-M0006-instrucciones.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0052",
-        "model": "M0020",
-        "name": {
-            "es": "Vestido corto satinado color vino",
-            "en": "Wine-red satin-look mini dress"
-        },
-        "description": {
-            "es": "Vestido corto de acabado satinado, escote en V, tirantes finos ajustables y fruncido en la cintura. Solo el vestido; no incluye zapatos ni bolso. Imágenes originales del proveedor como referencia; composición, medidas y acabado por verificar al recibirlo.",
-            "en": "Satin-look mini dress with a V-neck, thin adjustable straps and gathered waist. Dress only; shoes and handbag are not included. Original supplier images for reference; fabric composition, measurements and finish to be verified on arrival."
-        },
-        "price": 1100,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/vestido-M0020-frente.webp",
-            "/assets/vestido-M0020-atras.webp",
-            "/assets/vestido-M0020-detalle.webp"
-        ],
-        "category": "clothing",
-        "size": "S",
-        "color": {
-            "es": "Vino",
-            "en": "Wine red"
-        },
-        "condition": "new"
-    },
-    {
-        "id": "0053",
-        "model": "M0020",
-        "name": {
-            "es": "Vestido corto satinado color vino",
-            "en": "Wine-red satin-look mini dress"
-        },
-        "description": {
-            "es": "Vestido corto de acabado satinado, escote en V, tirantes finos ajustables y fruncido en la cintura. Solo el vestido; no incluye zapatos ni bolso. Imágenes originales del proveedor como referencia; composición, medidas y acabado por verificar al recibirlo.",
-            "en": "Satin-look mini dress with a V-neck, thin adjustable straps and gathered waist. Dress only; shoes and handbag are not included. Original supplier images for reference; fabric composition, measurements and finish to be verified on arrival."
-        },
-        "price": 1100,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/vestido-M0020-frente.webp",
-            "/assets/vestido-M0020-atras.webp",
-            "/assets/vestido-M0020-detalle.webp"
-        ],
-        "category": "clothing",
-        "size": "M",
-        "color": {
-            "es": "Vino",
-            "en": "Wine red"
-        },
-        "condition": "new"
-    },
-    {
-        "id": "0054",
-        "model": "M0005",
-        "name": {
-            "es": "Pestañas postizas – un par",
-            "en": "False eyelashes – one pair"
-        },
-        "description": {
-            "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
-            "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
-        },
-        "price": 100,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/pestanas-M0005-par.webp",
-            "/assets/pestanas-M0005-colores.webp",
-            "/assets/pestanas-M0005-cajas.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0055",
-        "model": "M0005",
-        "name": {
-            "es": "Pestañas postizas – un par",
-            "en": "False eyelashes – one pair"
-        },
-        "description": {
-            "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
-            "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
-        },
-        "price": 100,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/pestanas-M0005-par.webp",
-            "/assets/pestanas-M0005-colores.webp",
-            "/assets/pestanas-M0005-cajas.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0056",
-        "model": "M0005",
-        "name": {
-            "es": "Pestañas postizas – un par",
-            "en": "False eyelashes – one pair"
-        },
-        "description": {
-            "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
-            "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
-        },
-        "price": 100,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/pestanas-M0005-par.webp",
-            "/assets/pestanas-M0005-colores.webp",
-            "/assets/pestanas-M0005-cajas.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0057",
-        "model": "M0005",
-        "name": {
-            "es": "Pestañas postizas – un par",
-            "en": "False eyelashes – one pair"
-        },
-        "description": {
-            "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
-            "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
-        },
-        "price": 100,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/pestanas-M0005-par.webp",
-            "/assets/pestanas-M0005-colores.webp",
-            "/assets/pestanas-M0005-cajas.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0058",
-        "model": "M0005",
-        "name": {
-            "es": "Pestañas postizas – un par",
-            "en": "False eyelashes – one pair"
-        },
-        "description": {
-            "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
-            "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
-        },
-        "price": 100,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/pestanas-M0005-par.webp",
-            "/assets/pestanas-M0005-colores.webp",
-            "/assets/pestanas-M0005-cajas.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0059",
-        "model": "M0005",
-        "name": {
-            "es": "Pestañas postizas – un par",
-            "en": "False eyelashes – one pair"
-        },
-        "description": {
-            "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
-            "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
-        },
-        "price": 100,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/pestanas-M0005-par.webp",
-            "/assets/pestanas-M0005-colores.webp",
-            "/assets/pestanas-M0005-cajas.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0060",
-        "model": "M0005",
-        "name": {
-            "es": "Pestañas postizas – un par",
-            "en": "False eyelashes – one pair"
-        },
-        "description": {
-            "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
-            "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
-        },
-        "price": 100,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/pestanas-M0005-par.webp",
-            "/assets/pestanas-M0005-colores.webp",
-            "/assets/pestanas-M0005-cajas.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0061",
-        "model": "M0005",
-        "name": {
-            "es": "Pestañas postizas – un par",
-            "en": "False eyelashes – one pair"
-        },
-        "description": {
-            "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
-            "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
-        },
-        "price": 100,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/pestanas-M0005-par.webp",
-            "/assets/pestanas-M0005-colores.webp",
-            "/assets/pestanas-M0005-cajas.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0062",
-        "model": "M0005",
-        "name": {
-            "es": "Pestañas postizas – un par",
-            "en": "False eyelashes – one pair"
-        },
-        "description": {
-            "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
-            "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
-        },
-        "price": 100,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/pestanas-M0005-par.webp",
-            "/assets/pestanas-M0005-colores.webp",
-            "/assets/pestanas-M0005-cajas.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0063",
-        "model": "M0005",
-        "name": {
-            "es": "Pestañas postizas – un par",
-            "en": "False eyelashes – one pair"
-        },
-        "description": {
-            "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
-            "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
-        },
-        "price": 100,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/pestanas-M0005-par.webp",
-            "/assets/pestanas-M0005-colores.webp",
-            "/assets/pestanas-M0005-cajas.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0064",
-        "model": "M0005",
-        "name": {
-            "es": "Pestañas postizas – un par",
-            "en": "False eyelashes – one pair"
-        },
-        "description": {
-            "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
-            "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
-        },
-        "price": 100,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/pestanas-M0005-par.webp",
-            "/assets/pestanas-M0005-colores.webp",
-            "/assets/pestanas-M0005-cajas.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0065",
-        "model": "M0005",
-        "name": {
-            "es": "Pestañas postizas – un par",
-            "en": "False eyelashes – one pair"
-        },
-        "description": {
-            "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
-            "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
-        },
-        "price": 100,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/pestanas-M0005-par.webp",
-            "/assets/pestanas-M0005-colores.webp",
-            "/assets/pestanas-M0005-cajas.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0066",
-        "model": "M0005",
-        "name": {
-            "es": "Pestañas postizas – un par",
-            "en": "False eyelashes – one pair"
-        },
-        "description": {
-            "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
-            "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
-        },
-        "price": 100,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/pestanas-M0005-par.webp",
-            "/assets/pestanas-M0005-colores.webp",
-            "/assets/pestanas-M0005-cajas.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0067",
-        "model": "M0005",
-        "name": {
-            "es": "Pestañas postizas – un par",
-            "en": "False eyelashes – one pair"
-        },
-        "description": {
-            "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
-            "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
-        },
-        "price": 100,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/pestanas-M0005-par.webp",
-            "/assets/pestanas-M0005-colores.webp",
-            "/assets/pestanas-M0005-cajas.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0068",
-        "model": "M0005",
-        "name": {
-            "es": "Pestañas postizas – un par",
-            "en": "False eyelashes – one pair"
-        },
-        "description": {
-            "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
-            "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
-        },
-        "price": 100,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/pestanas-M0005-par.webp",
-            "/assets/pestanas-M0005-colores.webp",
-            "/assets/pestanas-M0005-cajas.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0069",
-        "model": "M0005",
-        "name": {
-            "es": "Pestañas postizas – un par",
-            "en": "False eyelashes – one pair"
-        },
-        "description": {
-            "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
-            "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
-        },
-        "price": 100,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/pestanas-M0005-par.webp",
-            "/assets/pestanas-M0005-colores.webp",
-            "/assets/pestanas-M0005-cajas.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0070",
-        "model": "M0005",
-        "name": {
-            "es": "Pestañas postizas – un par",
-            "en": "False eyelashes – one pair"
-        },
-        "description": {
-            "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
-            "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
-        },
-        "price": 100,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/pestanas-M0005-par.webp",
-            "/assets/pestanas-M0005-colores.webp",
-            "/assets/pestanas-M0005-cajas.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0071",
-        "model": "M0005",
-        "name": {
-            "es": "Pestañas postizas – un par",
-            "en": "False eyelashes – one pair"
-        },
-        "description": {
-            "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
-            "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
-        },
-        "price": 100,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/pestanas-M0005-par.webp",
-            "/assets/pestanas-M0005-colores.webp",
-            "/assets/pestanas-M0005-cajas.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0072",
-        "model": "M0005",
-        "name": {
-            "es": "Pestañas postizas – un par",
-            "en": "False eyelashes – one pair"
-        },
-        "description": {
-            "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
-            "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
-        },
-        "price": 100,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/pestanas-M0005-par.webp",
-            "/assets/pestanas-M0005-colores.webp",
-            "/assets/pestanas-M0005-cajas.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0073",
-        "model": "M0005",
-        "name": {
-            "es": "Pestañas postizas – un par",
-            "en": "False eyelashes – one pair"
-        },
-        "description": {
-            "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
-            "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
-        },
-        "price": 100,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/pestanas-M0005-par.webp",
-            "/assets/pestanas-M0005-colores.webp",
-            "/assets/pestanas-M0005-cajas.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0074",
-        "model": "M0005",
-        "name": {
-            "es": "Pestañas postizas – un par",
-            "en": "False eyelashes – one pair"
-        },
-        "description": {
-            "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
-            "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
-        },
-        "price": 100,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/pestanas-M0005-par.webp",
-            "/assets/pestanas-M0005-colores.webp",
-            "/assets/pestanas-M0005-cajas.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0075",
-        "model": "M0005",
-        "name": {
-            "es": "Pestañas postizas – un par",
-            "en": "False eyelashes – one pair"
-        },
-        "description": {
-            "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
-            "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
-        },
-        "price": 100,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/pestanas-M0005-par.webp",
-            "/assets/pestanas-M0005-colores.webp",
-            "/assets/pestanas-M0005-cajas.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0076",
-        "model": "M0005",
-        "name": {
-            "es": "Pestañas postizas – un par",
-            "en": "False eyelashes – one pair"
-        },
-        "description": {
-            "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
-            "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
-        },
-        "price": 100,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/pestanas-M0005-par.webp",
-            "/assets/pestanas-M0005-colores.webp",
-            "/assets/pestanas-M0005-cajas.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0077",
-        "model": "M0005",
-        "name": {
-            "es": "Pestañas postizas – un par",
-            "en": "False eyelashes – one pair"
-        },
-        "description": {
-            "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
-            "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
-        },
-        "price": 100,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/pestanas-M0005-par.webp",
-            "/assets/pestanas-M0005-colores.webp",
-            "/assets/pestanas-M0005-cajas.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0078",
-        "model": "M0005",
-        "name": {
-            "es": "Pestañas postizas – un par",
-            "en": "False eyelashes – one pair"
-        },
-        "description": {
-            "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
-            "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
-        },
-        "price": 100,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/pestanas-M0005-par.webp",
-            "/assets/pestanas-M0005-colores.webp",
-            "/assets/pestanas-M0005-cajas.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0079",
-        "model": "M0005",
-        "name": {
-            "es": "Pestañas postizas – un par",
-            "en": "False eyelashes – one pair"
-        },
-        "description": {
-            "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
-            "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
-        },
-        "price": 100,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/pestanas-M0005-par.webp",
-            "/assets/pestanas-M0005-colores.webp",
-            "/assets/pestanas-M0005-cajas.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0080",
-        "model": "M0005",
-        "name": {
-            "es": "Pestañas postizas – un par",
-            "en": "False eyelashes – one pair"
-        },
-        "description": {
-            "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
-            "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
-        },
-        "price": 100,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/pestanas-M0005-par.webp",
-            "/assets/pestanas-M0005-colores.webp",
-            "/assets/pestanas-M0005-cajas.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0081",
-        "model": "M0005",
-        "name": {
-            "es": "Pestañas postizas – un par",
-            "en": "False eyelashes – one pair"
-        },
-        "description": {
-            "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
-            "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
-        },
-        "price": 100,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/pestanas-M0005-par.webp",
-            "/assets/pestanas-M0005-colores.webp",
-            "/assets/pestanas-M0005-cajas.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0082",
-        "model": "M0005",
-        "name": {
-            "es": "Pestañas postizas – un par",
-            "en": "False eyelashes – one pair"
-        },
-        "description": {
-            "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
-            "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
-        },
-        "price": 100,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/pestanas-M0005-par.webp",
-            "/assets/pestanas-M0005-colores.webp",
-            "/assets/pestanas-M0005-cajas.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0083",
-        "model": "M0005",
-        "name": {
-            "es": "Pestañas postizas – un par",
-            "en": "False eyelashes – one pair"
-        },
-        "description": {
-            "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
-            "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
-        },
-        "price": 100,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/pestanas-M0005-par.webp",
-            "/assets/pestanas-M0005-colores.webp",
-            "/assets/pestanas-M0005-cajas.webp"
-        ],
-        "category": "beauty",
-        "condition": "new"
-    },
-    {
-        "id": "0084",
-        "model": "M0020",
-        "name": {
-            "es": "Vestido corto satinado color vino",
-            "en": "Wine-red satin-look mini dress"
-        },
-        "description": {
-            "es": "Vestido corto de acabado satinado, escote en V, tirantes finos ajustables y fruncido en la cintura. Solo el vestido; no incluye zapatos ni bolso. Imágenes originales del proveedor como referencia; composición, medidas y acabado por verificar al recibirlo.",
-            "en": "Satin-look mini dress with a V-neck, thin adjustable straps and gathered waist. Dress only; shoes and handbag are not included. Original supplier images for reference; fabric composition, measurements and finish to be verified on arrival."
-        },
-        "price": 1100,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/vestido-M0020-frente.webp",
-            "/assets/vestido-M0020-atras.webp",
-            "/assets/vestido-M0020-detalle.webp"
-        ],
-        "category": "clothing",
-        "size": "S",
-        "color": {
-            "es": "Vino",
-            "en": "Wine red"
-        },
-        "condition": "new"
-    },
-    {
-        "id": "0085",
-        "model": "M0020",
-        "name": {
-            "es": "Vestido corto satinado color vino",
-            "en": "Wine-red satin-look mini dress"
-        },
-        "description": {
-            "es": "Vestido corto de acabado satinado, escote en V, tirantes finos ajustables y fruncido en la cintura. Solo el vestido; no incluye zapatos ni bolso. Imágenes originales del proveedor como referencia; composición, medidas y acabado por verificar al recibirlo.",
-            "en": "Satin-look mini dress with a V-neck, thin adjustable straps and gathered waist. Dress only; shoes and handbag are not included. Original supplier images for reference; fabric composition, measurements and finish to be verified on arrival."
-        },
-        "price": 1100,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/vestido-M0020-frente.webp",
-            "/assets/vestido-M0020-atras.webp",
-            "/assets/vestido-M0020-detalle.webp"
-        ],
-        "category": "clothing",
-        "size": "M",
-        "color": {
-            "es": "Vino",
-            "en": "Wine red"
-        },
-        "condition": "new"
-    },
-    {
-        "id": "0086",
-        "model": "M0021",
-        "name": {
-            "es": "Vestido corto negro satinado con lazo",
-            "en": "Black satin-look tie mini dress"
-        },
-        "description": {
-            "es": "Vestido corto de efecto satinado con escote profundo, lazo en el cuello y espalda abierta. Solo el vestido; no incluye zapatos ni bolso. Imágenes del proveedor como referencia; composición, medidas y acabado por verificar al recibirlo.",
-            "en": "Satin-look mini dress with a plunging neckline, neck tie and open back. Dress only; shoes and handbag are not included. Supplier reference images; fabric composition, measurements and finish to be verified on arrival."
-        },
-        "price": 950,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/vestido-M0021-1.webp",
-            "/assets/vestido-M0021-2.webp",
-            "/assets/vestido-M0021-3.webp"
-        ],
-        "category": "clothing",
-        "size": "S",
-        "color": {
-            "es": "Negro",
-            "en": "Black"
-        },
-        "condition": "new"
-    },
-    {
-        "id": "0087",
-        "model": "M0021",
-        "name": {
-            "es": "Vestido corto negro satinado con lazo",
-            "en": "Black satin-look tie mini dress"
-        },
-        "description": {
-            "es": "Vestido corto de efecto satinado con escote profundo, lazo en el cuello y espalda abierta. Solo el vestido; no incluye zapatos ni bolso. Imágenes del proveedor como referencia; composición, medidas y acabado por verificar al recibirlo.",
-            "en": "Satin-look mini dress with a plunging neckline, neck tie and open back. Dress only; shoes and handbag are not included. Supplier reference images; fabric composition, measurements and finish to be verified on arrival."
-        },
-        "price": 950,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/vestido-M0021-1.webp",
-            "/assets/vestido-M0021-2.webp",
-            "/assets/vestido-M0021-3.webp"
-        ],
-        "category": "clothing",
-        "size": "M",
-        "color": {
-            "es": "Negro",
-            "en": "Black"
-        },
-        "condition": "new"
-    },
-    {
-        "id": "0088",
-        "model": "M0022",
-        "name": {
-            "es": "Vestido corto azul satinado con lazo",
-            "en": "Blue satin-look tie mini dress"
-        },
-        "description": {
-            "es": "Vestido corto de efecto satinado con escote profundo, lazo en el cuello y espalda abierta. Solo el vestido; no incluye zapatos ni bolso. Imágenes del proveedor como referencia; composición, medidas y acabado por verificar al recibirlo.",
-            "en": "Satin-look mini dress with a plunging neckline, neck tie and open back. Dress only; shoes and handbag are not included. Supplier reference images; fabric composition, measurements and finish to be verified on arrival."
-        },
-        "price": 950,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/vestido-M0022-1.webp",
-            "/assets/vestido-M0022-2.webp"
-        ],
-        "category": "clothing",
-        "size": "S",
-        "color": {
-            "es": "Azul",
-            "en": "Blue"
-        },
-        "condition": "new"
-    },
-    {
-        "id": "0089",
-        "model": "M0022",
-        "name": {
-            "es": "Vestido corto azul satinado con lazo",
-            "en": "Blue satin-look tie mini dress"
-        },
-        "description": {
-            "es": "Vestido corto de efecto satinado con escote profundo, lazo en el cuello y espalda abierta. Solo el vestido; no incluye zapatos ni bolso. Imágenes del proveedor como referencia; composición, medidas y acabado por verificar al recibirlo.",
-            "en": "Satin-look mini dress with a plunging neckline, neck tie and open back. Dress only; shoes and handbag are not included. Supplier reference images; fabric composition, measurements and finish to be verified on arrival."
-        },
-        "price": 950,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/vestido-M0022-1.webp",
-            "/assets/vestido-M0022-2.webp"
-        ],
-        "category": "clothing",
-        "size": "M",
-        "color": {
-            "es": "Azul",
-            "en": "Blue"
-        },
-        "condition": "new"
-    },
-    {
-        "id": "0090",
-        "model": "M0023",
-        "name": {
-            "es": "Vestido largo negro con flores rojas",
-            "en": "Black long dress with red flowers"
-        },
-        "description": {
-            "es": "Vestido largo sin tirantes con estampado de flores rojas sobre fondo negro. Solo el vestido; accesorios no incluidos. Imágenes del proveedor como referencia; composición, medidas y acabado por verificar al recibirlo.",
-            "en": "Strapless long dress with red flowers on black. Dress only; accessories not included. Supplier reference images; fabric composition, measurements and finish to be verified on arrival."
-        },
-        "price": 950,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/vestido-M0023-1.webp",
-            "/assets/vestido-M0023-2.webp",
-            "/assets/vestido-M0023-3.webp"
-        ],
-        "category": "clothing",
-        "size": "S",
-        "color": {
-            "es": "Negro con flores rojas",
-            "en": "Black with red flowers"
-        },
-        "condition": "new"
-    },
-    {
-        "id": "0091",
-        "model": "M0023",
-        "name": {
-            "es": "Vestido largo negro con flores rojas",
-            "en": "Black long dress with red flowers"
-        },
-        "description": {
-            "es": "Vestido largo sin tirantes con estampado de flores rojas sobre fondo negro. Solo el vestido; accesorios no incluidos. Imágenes del proveedor como referencia; composición, medidas y acabado por verificar al recibirlo.",
-            "en": "Strapless long dress with red flowers on black. Dress only; accessories not included. Supplier reference images; fabric composition, measurements and finish to be verified on arrival."
-        },
-        "price": 950,
-        "status": "ordered",
-        "preview": true,
-        "photos": [
-            "/assets/vestido-M0023-1.webp",
-            "/assets/vestido-M0023-2.webp",
-            "/assets/vestido-M0023-3.webp"
-        ],
-        "category": "clothing",
-        "size": "M",
-        "color": {
-            "es": "Negro con flores rojas",
-            "en": "Black with red flowers"
-        },
-        "condition": "new"
+  {
+    "id": "0001",
+    "hairMaterial": "heat_resistant_synthetic",
+    "name": {
+      "es": "Peluca ondulada – negro y rojo vino",
+      "en": "Wavy wig – black and wine red"
+    },
+    "description": {
+      "es": "Peluca larga y ondulada de 18 pulgadas (45,72 cm), con raíz negra, tonos borgoña (rojo vino) y raya en el medio. Según las especificaciones del modelo, está confeccionada con fibra sintética resistente al calor. Su combinación de colores y ondas le da un estilo elegante y moderno.",
+      "en": "Long, wavy 18-inch (45.72 cm) wig with black roots, burgundy (wine-red) tones and a middle part. According to the model specifications, it is made from heat-resistant synthetic fiber. The combination of colors and waves creates an elegant, modern look."
+    },
+    "price": 1500,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/peluca-0001-frente.webp",
+      "/assets/peluca-0001-atras.webp"
+    ],
+    "category": "wigs",
+    "color": {
+      "es": "Negro / borgoña",
+      "en": "Black / burgundy"
+    },
+    "condition": "new"
+  },
+  {
+    "id": "0002",
+    "hairMaterial": "synthetic",
+    "model": "M0002",
+    "name": {
+      "es": "Peluca ondulada negra y castaña",
+      "en": "Black to brown ombre wavy wig"
+    },
+    "description": {
+      "es": "Peluca larga con ondas voluminosas y un degradado de negro a castaño. Según las imágenes y los datos del proveedor: largo de 20 pulgadas (aprox. 50 cm) y fibra sintética. La composición exacta, el largo y el color de la malla interior se verificarán al recibirla.",
+      "en": "Long wig with voluminous waves and a black-to-brown ombre gradient. According to supplier images and information: 20 inches (approximately 50 cm) long and synthetic fiber. Exact composition, length and inner cap color will be checked on arrival."
+    },
+    "price": 2000,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/peluca-M0002-modelo.webp",
+      "/assets/peluca-M0002-longitud.webp",
+      "/assets/peluca-M0002-interior.webp",
+      "/assets/peluca-M0002-posterior.webp"
+    ],
+    "category": "wigs",
+    "color": {
+      "es": "Negro / castaño",
+      "en": "Black / brown"
+    },
+    "condition": "new"
+  },
+  {
+    "id": "0003",
+    "hairMaterial": "unknown",
+    "model": "M0003",
+    "name": {
+      "es": "Peluca bob castaña con mechas rubias",
+      "en": "Brown bob wig with blonde highlights"
+    },
+    "description": {
+      "es": "Peluca de corte bob liso con raya en el centro, base castaña y mechas rubias. Según las imágenes y los datos del proveedor: largo de 12 pulgadas (aprox. 30 cm), material denominado «Protein Silk». La composición exacta, el largo y el color de la malla interior aún no se han verificado.",
+      "en": "Straight bob wig with a middle part, brown base and blonde highlights. According to supplier images and information: 12 inches (approx. 30 cm) long, material described as “Protein Silk”. Exact composition, length and inner cap color have not yet been verified."
+    },
+    "price": 1500,
+    "status": "available",
+    "photos": [
+      "/assets/peluca-M0003-modelo.webp",
+      "/assets/peluca-M0003-vistas.webp",
+      "/assets/peluca-M0003-longitud.webp",
+      "/assets/peluca-M0003-interior.webp",
+      "/assets/peluca-M0003-comparacion.webp"
+    ],
+    "category": "wigs",
+    "color": {
+      "es": "Castaño con mechas rubias",
+      "en": "Brown with blonde highlights"
+    },
+    "condition": "new"
+  },
+  {
+    "id": "0004",
+    "model": "M0004",
+    "name": {
+      "es": "Top corsé blanco con lazos y flores",
+      "en": "White corset-style top with bows and flowers"
+    },
+    "description": {
+      "es": "Top blanco corto de estilo corsé, con copas sin relleno, parte inferior de malla semitransparente, detalles florales en el escote y tirantes de cinta que se atan en lazos. Imágenes ilustrativas del proveedor. Material exacto y medidas aún no verificados.",
+      "en": "White cropped corset-style top with unpadded cups, a semi-sheer mesh lower section, floral neckline details and ribbon straps tied into bows. Supplier illustrative images. Exact fabric composition and measurements have not yet been verified."
+    },
+    "price": 700,
+    "status": "available",
+    "photos": [
+      "/assets/top-M0004-frente.webp",
+      "/assets/top-M0004-atras.webp",
+      "/assets/top-M0004-modelo-frente.webp",
+      "/assets/top-M0004-modelo-atras.webp",
+      "/assets/top-M0004-detalle-1.webp",
+      "/assets/top-M0004-detalle-2.webp"
+    ],
+    "category": "clothing",
+    "size": "S",
+    "color": {
+      "es": "Blanco",
+      "en": "White"
+    },
+    "condition": "new"
+  },
+  {
+    "id": "0005",
+    "model": "M0004",
+    "name": {
+      "es": "Top corsé blanco con lazos y flores",
+      "en": "White corset-style top with bows and flowers"
+    },
+    "description": {
+      "es": "Top blanco corto de estilo corsé, con copas sin relleno, parte inferior de malla semitransparente, detalles florales en el escote y tirantes de cinta que se atan en lazos. Imágenes ilustrativas del proveedor. Material exacto y medidas aún no verificados.",
+      "en": "White cropped corset-style top with unpadded cups, a semi-sheer mesh lower section, floral neckline details and ribbon straps tied into bows. Supplier illustrative images. Exact fabric composition and measurements have not yet been verified."
+    },
+    "price": 700,
+    "status": "available",
+    "photos": [
+      "/assets/top-M0004-frente.webp",
+      "/assets/top-M0004-atras.webp",
+      "/assets/top-M0004-modelo-frente.webp",
+      "/assets/top-M0004-modelo-atras.webp",
+      "/assets/top-M0004-detalle-1.webp",
+      "/assets/top-M0004-detalle-2.webp"
+    ],
+    "category": "clothing",
+    "size": "M",
+    "color": {
+      "es": "Blanco",
+      "en": "White"
+    },
+    "condition": "new"
+  },
+  {
+    "id": "0006",
+    "model": "M0004",
+    "name": {
+      "es": "Top corsé lila con lazos y flores",
+      "en": "Lilac corset-style top with bows and flowers"
+    },
+    "description": {
+      "es": "Top lila corto de estilo corsé, con copas sin relleno, parte inferior de malla semitransparente, detalles florales en el escote y tirantes de cinta que se atan en lazos. Imágenes ilustrativas del proveedor. Material exacto y medidas pendientes de comprobación al recibirlo.",
+      "en": "Lilac cropped corset-style top with unpadded cups, a semi-sheer mesh lower section, floral neckline details and ribbon straps tied into bows. Supplier illustrative images. Exact fabric composition and measurements to be checked upon receipt."
+    },
+    "price": 700,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/top-M0004-lila-frente.webp",
+      "/assets/top-M0004-lila-atras.webp",
+      "/assets/top-M0004-lila-modelo-frente.webp",
+      "/assets/top-M0004-lila-modelo-atras.webp"
+    ],
+    "category": "clothing",
+    "size": "S",
+    "color": {
+      "es": "Lila",
+      "en": "Lilac"
+    },
+    "condition": "new"
+  },
+  {
+    "id": "0007",
+    "model": "M0004",
+    "name": {
+      "es": "Top corsé lila con lazos y flores",
+      "en": "Lilac corset-style top with bows and flowers"
+    },
+    "description": {
+      "es": "Top lila corto de estilo corsé, con copas sin relleno, parte inferior de malla semitransparente, detalles florales en el escote y tirantes de cinta que se atan en lazos. Imágenes ilustrativas del proveedor. Material exacto y medidas pendientes de comprobación al recibirlo.",
+      "en": "Lilac cropped corset-style top with unpadded cups, a semi-sheer mesh lower section, floral neckline details and ribbon straps tied into bows. Supplier illustrative images. Exact fabric composition and measurements to be checked upon receipt."
+    },
+    "price": 700,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/top-M0004-lila-frente.webp",
+      "/assets/top-M0004-lila-atras.webp",
+      "/assets/top-M0004-lila-modelo-frente.webp",
+      "/assets/top-M0004-lila-modelo-atras.webp"
+    ],
+    "category": "clothing",
+    "size": "M",
+    "color": {
+      "es": "Lila",
+      "en": "Lilac"
+    },
+    "condition": "new"
+  },
+  {
+    "id": "0008",
+    "model": "M0005",
+    "name": {
+      "es": "Pestañas postizas – un par",
+      "en": "False eyelashes – one pair"
+    },
+    "description": {
+      "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
+      "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
+    },
+    "price": 100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/pestanas-M0005-par.webp",
+      "/assets/pestanas-M0005-colores.webp",
+      "/assets/pestanas-M0005-cajas.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0009",
+    "model": "M0005",
+    "name": {
+      "es": "Pestañas postizas – un par",
+      "en": "False eyelashes – one pair"
+    },
+    "description": {
+      "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
+      "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
+    },
+    "price": 100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/pestanas-M0005-par.webp",
+      "/assets/pestanas-M0005-colores.webp",
+      "/assets/pestanas-M0005-cajas.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0010",
+    "model": "M0005",
+    "name": {
+      "es": "Pestañas postizas – un par",
+      "en": "False eyelashes – one pair"
+    },
+    "description": {
+      "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
+      "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
+    },
+    "price": 100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/pestanas-M0005-par.webp",
+      "/assets/pestanas-M0005-colores.webp",
+      "/assets/pestanas-M0005-cajas.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0011",
+    "model": "M0005",
+    "name": {
+      "es": "Pestañas postizas – un par",
+      "en": "False eyelashes – one pair"
+    },
+    "description": {
+      "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
+      "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
+    },
+    "price": 100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/pestanas-M0005-par.webp",
+      "/assets/pestanas-M0005-colores.webp",
+      "/assets/pestanas-M0005-cajas.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0012",
+    "model": "M0005",
+    "name": {
+      "es": "Pestañas postizas – un par",
+      "en": "False eyelashes – one pair"
+    },
+    "description": {
+      "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
+      "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
+    },
+    "price": 100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/pestanas-M0005-par.webp",
+      "/assets/pestanas-M0005-colores.webp",
+      "/assets/pestanas-M0005-cajas.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0013",
+    "model": "M0005",
+    "name": {
+      "es": "Pestañas postizas – un par",
+      "en": "False eyelashes – one pair"
+    },
+    "description": {
+      "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
+      "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
+    },
+    "price": 100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/pestanas-M0005-par.webp",
+      "/assets/pestanas-M0005-colores.webp",
+      "/assets/pestanas-M0005-cajas.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0014",
+    "model": "M0005",
+    "name": {
+      "es": "Pestañas postizas – un par",
+      "en": "False eyelashes – one pair"
+    },
+    "description": {
+      "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
+      "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
+    },
+    "price": 100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/pestanas-M0005-par.webp",
+      "/assets/pestanas-M0005-colores.webp",
+      "/assets/pestanas-M0005-cajas.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0015",
+    "model": "M0005",
+    "name": {
+      "es": "Pestañas postizas – un par",
+      "en": "False eyelashes – one pair"
+    },
+    "description": {
+      "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
+      "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
+    },
+    "price": 100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/pestanas-M0005-par.webp",
+      "/assets/pestanas-M0005-colores.webp",
+      "/assets/pestanas-M0005-cajas.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0016",
+    "model": "M0005",
+    "name": {
+      "es": "Pestañas postizas – un par",
+      "en": "False eyelashes – one pair"
+    },
+    "description": {
+      "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
+      "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
+    },
+    "price": 100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/pestanas-M0005-par.webp",
+      "/assets/pestanas-M0005-colores.webp",
+      "/assets/pestanas-M0005-cajas.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0017",
+    "model": "M0005",
+    "name": {
+      "es": "Pestañas postizas – un par",
+      "en": "False eyelashes – one pair"
+    },
+    "description": {
+      "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
+      "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
+    },
+    "price": 100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/pestanas-M0005-par.webp",
+      "/assets/pestanas-M0005-colores.webp",
+      "/assets/pestanas-M0005-cajas.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0018",
+    "model": "M0006",
+    "name": {
+      "es": "Spray fijador para pelucas lace ZORAELY – 55 ml",
+      "en": "ZORAELY lace melting spray – 55 ml"
+    },
+    "description": {
+      "es": "Spray para fijar y difuminar el borde de encaje de una peluca. Un frasco de 55 ml. Imágenes originales del proveedor como referencia; sus afirmaciones de rendimiento y los detalles se verificarán al recibirlo.",
+      "en": "Spray intended to secure and blend the lace edge of a wig. One 55 ml bottle. Original supplier images for reference; performance claims and details have not yet been verified."
+    },
+    "price": 450,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/lace-spray-M0006-aplicacion.webp",
+      "/assets/lace-spray-M0006-modelo.webp",
+      "/assets/lace-spray-M0006-medidas.webp",
+      "/assets/lace-spray-M0006-encaje.webp",
+      "/assets/lace-spray-M0006-comparacion.webp",
+      "/assets/lace-spray-M0006-acabado.webp",
+      "/assets/lace-spray-M0006-referencia.webp",
+      "/assets/lace-spray-M0006-instrucciones.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0020",
+    "hairMaterial": "unknown",
+    "model": "M0007",
+    "name": {
+      "es": "Peluca lace front ondulada, marrón oscuro",
+      "en": "Dark brown wavy lace-front wig"
+    },
+    "description": {
+      "es": "Peluca larga ondulada, de tono marrón oscuro según las imágenes originales del proveedor. Las imágenes indican un largo de 26 pulgadas (66,04 cm) y un encaje frontal de 13 pulgadas (33,02 cm) de ancho; la longitud, el color exacto y el material aún no se han verificado.",
+      "en": "Long wavy wig in a dark brown tone according to original supplier images. Images indicate a length of 26 inches (66.04 cm) and a 13-inch (33.02 cm) frontal lace width; length, exact color and hair material have not yet been verified."
+    },
+    "price": 3500,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/peluca-M0007-modelo.webp",
+      "/assets/peluca-M0007-maniqui.webp",
+      "/assets/peluca-M0007-lace.webp",
+      "/assets/peluca-M0007-comparacion.webp"
+    ],
+    "category": "wigs",
+    "condition": "new"
+  },
+  {
+    "id": "0021",
+    "model": "M0008",
+    "name": {
+      "es": "Afeitadora eléctrica Braun Series 3",
+      "en": "Braun Series 3 electric shaver"
+    },
+    "description": {
+      "es": "Afeitadora eléctrica Braun Series 3, nueva y sin uso, en su caja original. Incluye cable de carga, tapa protectora, cepillo y adaptador universal de viaje tal como se muestran en las fotos reales. Disponible en Higüey. Precio negociable.",
+      "en": "New, unused Braun Series 3 electric shaver in its original box. Includes charging cable, protective cap, cleaning brush and universal travel adapter as shown in the actual photos. Available in Higüey. Price negotiable."
+    },
+    "price": 5000,
+    "negotiable": true,
+    "status": "available",
+    "photos": [
+      "/assets/afeitadora-M0008-anuncio.webp",
+      "/assets/afeitadora-M0008-adaptador.webp",
+      "/assets/afeitadora-M0008-contenido.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0022",
+    "model": "M0009",
+    "name": {
+      "es": "Top corsé rojo con mangas abullonadas",
+      "en": "Red corset-style top with puff sleeves"
+    },
+    "description": {
+      "es": "Top rojo de estilo corsé con escote corazón, mangas abullonadas y puños fruncidos. Acabado brillante según las fotos del proveedor. Material y medidas aún no verificados. Solo se ofrece el top; otros artículos de las imágenes no están confirmados.",
+      "en": "Red corset-style top with a sweetheart neckline, puff sleeves and gathered cuffs. Shiny finish according to supplier photos. Material and measurements have not yet been verified. Only the top is offered; other items in the images are not confirmed."
+    },
+    "price": 1500,
+    "status": "available",
+    "photos": [
+      "/assets/top-M0009-frente.webp",
+      "/assets/top-M0009-atras.webp",
+      "/assets/top-M0009-manga.webp",
+      "/assets/top-M0009-detalle.webp"
+    ],
+    "category": "clothing",
+    "condition": "new",
+    "size": "S",
+    "color": {
+      "es": "Rojo",
+      "en": "Red"
     }
+  },
+  {
+    "id": "0023",
+    "model": "M0009",
+    "name": {
+      "es": "Top corsé rojo con mangas abullonadas",
+      "en": "Red corset-style top with puff sleeves"
+    },
+    "description": {
+      "es": "Top rojo de estilo corsé con escote corazón, mangas abullonadas y puños fruncidos. Acabado brillante según las fotos del proveedor. Material y medidas aún no verificados. Solo se ofrece el top; otros artículos de las imágenes no están confirmados.",
+      "en": "Red corset-style top with a sweetheart neckline, puff sleeves and gathered cuffs. Shiny finish according to supplier photos. Material and measurements have not yet been verified. Only the top is offered; other items in the images are not confirmed."
+    },
+    "price": 1500,
+    "status": "available",
+    "photos": [
+      "/assets/top-M0009-frente.webp",
+      "/assets/top-M0009-atras.webp",
+      "/assets/top-M0009-manga.webp",
+      "/assets/top-M0009-detalle.webp"
+    ],
+    "category": "clothing",
+    "condition": "new",
+    "size": "M",
+    "color": {
+      "es": "Rojo",
+      "en": "Red"
+    }
+  },
+  {
+    "id": "0024",
+    "model": "M0010",
+    "name": {
+      "es": "Vestido largo halter crema con estampado de palmeras",
+      "en": "Cream palm-print halter dress"
+    },
+    "description": {
+      "es": "Vestido largo de estilo halter en tono crema con estampado de palmeras marrón, tirantes cruzados para anudar y abertura lateral, según la imagen del proveedor. Material, largo y medidas aún no verificados. Solo incluye el vestido; joyas, bolso y zapatos no incluidos.",
+      "en": "Long cream halter-style dress with a brown palm print, crossed tie straps and a side slit, according to the supplier image. Fabric, length and measurements have not yet been verified. Dress only; jewelry, bag and shoes are not included."
+    },
+    "price": 1700,
+    "status": "available",
+    "photos": [
+      "/assets/vestido-M0010-frente.webp"
+    ],
+    "category": "clothing",
+    "condition": "new",
+    "size": "S",
+    "color": {
+      "es": "Crema / marrón",
+      "en": "Cream / brown"
+    }
+  },
+  {
+    "id": "0025",
+    "model": "M0010",
+    "name": {
+      "es": "Vestido largo halter crema con estampado de palmeras",
+      "en": "Cream palm-print halter dress"
+    },
+    "description": {
+      "es": "Vestido largo de estilo halter en tono crema con estampado de palmeras marrón, tirantes cruzados para anudar y abertura lateral, según la imagen del proveedor. Material, largo y medidas aún no verificados. Solo incluye el vestido; joyas, bolso y zapatos no incluidos.",
+      "en": "Long cream halter-style dress with a brown palm print, crossed tie straps and a side slit, according to the supplier image. Fabric, length and measurements have not yet been verified. Dress only; jewelry, bag and shoes are not included."
+    },
+    "price": 1700,
+    "status": "available",
+    "photos": [
+      "/assets/vestido-M0010-frente.webp"
+    ],
+    "category": "clothing",
+    "condition": "new",
+    "size": "M",
+    "color": {
+      "es": "Crema / marrón",
+      "en": "Cream / brown"
+    }
+  },
+  {
+    "id": "0026",
+    "hairMaterial": "unknown",
+    "model": "M0007",
+    "name": {
+      "es": "Peluca lace front ondulada, marrón oscuro",
+      "en": "Dark brown wavy lace-front wig"
+    },
+    "description": {
+      "es": "Peluca larga ondulada, de tono marrón oscuro según las imágenes originales del proveedor. Las imágenes indican un largo de 26 pulgadas (66,04 cm) y un encaje frontal de 13 pulgadas (33,02 cm) de ancho; la longitud, el color exacto y el material aún no se han verificado.",
+      "en": "Long wavy wig in a dark brown tone according to original supplier images. Images indicate a length of 26 inches (66.04 cm) and a 13-inch (33.02 cm) frontal lace width; length, exact color and hair material have not yet been verified."
+    },
+    "price": 3500,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/peluca-M0007-modelo.webp",
+      "/assets/peluca-M0007-maniqui.webp",
+      "/assets/peluca-M0007-lace.webp",
+      "/assets/peluca-M0007-comparacion.webp"
+    ],
+    "category": "wigs",
+    "condition": "new"
+  },
+  {
+    "id": "0027",
+    "hairMaterial": "human_hair_blend",
+    "model": "M0011",
+    "name": {
+      "es": "Peluca larga ondulada con reflejos marrones, 71,12 cm",
+      "en": "Long wavy wig with brown highlights, 71.12 cm"
+    },
+    "description": {
+      "es": "Peluca ondulada de 28 pulgadas (71,12 cm) en tono marrón oscuro con reflejos, SP4/30, según las imágenes del proveedor. Las imágenes indican raya al medio, red interior elástica, cuatro peines y correa ajustable; el proveedor la anuncia como mezcla de cabello humano. Composición, medidas y características pendientes de verificar al recibirla.",
+      "en": "28-inch (71.12 cm) wavy wig in dark brown with highlights, shade SP4/30, according to supplier images. Images indicate a center part, elastic inner net, four combs and adjustable strap; advertised by the supplier as a human hair blend. Composition, dimensions and features to be verified on arrival."
+    },
+    "price": 3200,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/peluca-M0011-modelo.webp",
+      "/assets/peluca-M0011-comparacion.webp",
+      "/assets/peluca-M0011-maniqui.webp",
+      "/assets/peluca-M0011-atras.webp",
+      "/assets/peluca-M0011-interior.webp",
+      "/assets/peluca-M0011-cuidados.webp",
+      "/assets/peluca-M0011-notas.webp"
+    ],
+    "category": "wigs",
+    "condition": "new",
+    "color": {
+      "es": "Marrón oscuro con reflejos (SP4/30)",
+      "en": "Dark brown with highlights (SP4/30)"
+    }
+  },
+  {
+    "id": "0028",
+    "model": "M0012",
+    "name": {
+      "es": "Vestido corto rosa satinado con fruncido",
+      "en": "Pink satin-look ruched mini dress"
+    },
+    "description": {
+      "es": "Vestido corto rosa ajustado, con acabado brillante, fruncido lateral y tirantes finos ajustables según las imágenes del proveedor. Disponible en tallas S y M; tejido, medidas y ajuste por confirmar al recibirlo. Solo incluye el vestido.",
+      "en": "Fitted pink mini dress with a shiny satin-look finish, side ruching and thin adjustable straps according to supplier images. Sizes S and M; fabric, measurements and fit to be confirmed on arrival. Dress only."
+    },
+    "price": 1000,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/vestido-M0012-modelo-frente.webp",
+      "/assets/vestido-M0012-frente.webp",
+      "/assets/vestido-M0012-lateral.webp",
+      "/assets/vestido-M0012-atras.webp"
+    ],
+    "category": "clothing",
+    "condition": "new",
+    "color": {
+      "es": "Rosa",
+      "en": "Pink"
+    },
+    "size": "S"
+  },
+  {
+    "id": "0029",
+    "model": "M0012",
+    "name": {
+      "es": "Vestido corto rosa satinado con fruncido",
+      "en": "Pink satin-look ruched mini dress"
+    },
+    "description": {
+      "es": "Vestido corto rosa ajustado, con acabado brillante, fruncido lateral y tirantes finos ajustables según las imágenes del proveedor. Disponible en tallas S y M; tejido, medidas y ajuste por confirmar al recibirlo. Solo incluye el vestido.",
+      "en": "Fitted pink mini dress with a shiny satin-look finish, side ruching and thin adjustable straps according to supplier images. Sizes S and M; fabric, measurements and fit to be confirmed on arrival. Dress only."
+    },
+    "price": 1000,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/vestido-M0012-modelo-frente.webp",
+      "/assets/vestido-M0012-frente.webp",
+      "/assets/vestido-M0012-lateral.webp",
+      "/assets/vestido-M0012-atras.webp"
+    ],
+    "category": "clothing",
+    "condition": "new",
+    "color": {
+      "es": "Rosa",
+      "en": "Pink"
+    },
+    "size": "M"
+  },
+  {
+    "id": "0030",
+    "model": "M0013",
+    "name": {
+      "es": "Sandalias planas plateadas con brillo",
+      "en": "Silver glitter flat sandals"
+    },
+    "description": {
+      "es": "Sandalias planas plateadas de mujer con tiras brillantes, detalles dorados y punta cuadrada según la foto del proveedor. Talla de etiqueta US 8 (CN 40); materiales, medidas y ajuste por confirmar al recibirlas.",
+      "en": "Women's flat silver sandals with glitter straps, gold-tone detailing and square toe according to supplier photo. Label size US 8 (CN 40); materials, dimensions and fit to be confirmed on arrival."
+    },
+    "price": 1300,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/sandalias-M0013-plata.webp"
+    ],
+    "category": "clothing",
+    "condition": "new",
+    "color": {
+      "es": "Plateado",
+      "en": "Silver"
+    },
+    "size": "US 8"
+  },
+  {
+    "id": "0031",
+    "model": "M0013",
+    "name": {
+      "es": "Sandalias planas doradas con brillo",
+      "en": "Gold glitter flat sandals"
+    },
+    "description": {
+      "es": "Sandalias planas doradas con tiras brillantes y punta cuadrada según la foto del proveedor. Tallas US 8 y US 9; materiales, medidas y ajuste aún no verificados.",
+      "en": "Women's flat gold sandals with glitter straps and square toe according to supplier photo. US sizes 8 and 9; materials, measurements and fit have not yet been verified."
+    },
+    "price": 1300,
+    "status": "available",
+    "photos": [
+      "/assets/sandalias-M0013-dorado.webp"
+    ],
+    "category": "clothing",
+    "condition": "new",
+    "color": {
+      "es": "Dorado",
+      "en": "Gold"
+    },
+    "size": "US 8"
+  },
+  {
+    "id": "0032",
+    "model": "M0013",
+    "name": {
+      "es": "Sandalias planas doradas con brillo",
+      "en": "Gold glitter flat sandals"
+    },
+    "description": {
+      "es": "Sandalias planas doradas con tiras brillantes y punta cuadrada según la foto del proveedor. Tallas US 8 y US 9; materiales, medidas y ajuste por confirmar al recibirlas.",
+      "en": "Women's flat gold sandals with glitter straps and square toe according to supplier photo. US sizes 8 and 9; materials, measurements and fit to be confirmed on arrival."
+    },
+    "price": 1300,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/sandalias-M0013-dorado.webp"
+    ],
+    "category": "clothing",
+    "condition": "new",
+    "color": {
+      "es": "Dorado",
+      "en": "Gold"
+    },
+    "size": "US 9"
+  },
+  {
+    "id": "0033",
+    "hairMaterial": "unknown",
+    "model": "M0014",
+    "name": {
+      "es": "Peluca bob negra lisa con flequillo",
+      "en": "Straight black bob wig with bangs"
+    },
+    "description": {
+      "es": "Peluca negra de estilo bob, lisa, con flequillo recto y corte a la altura de la mandíbula según las imágenes del proveedor. Material, largo exacto y ajuste pendientes de verificar al recibirla.",
+      "en": "Straight black bob-style wig with blunt bangs and a jaw-length cut according to supplier images. Material, exact length and fit to be verified on arrival."
+    },
+    "price": 1100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/peluca-M0014-modelo.webp",
+      "/assets/peluca-M0014-comparacion.webp",
+      "/assets/peluca-M0014-cuidados.webp"
+    ],
+    "category": "wigs",
+    "condition": "new",
+    "color": {
+      "es": "Negro",
+      "en": "Black"
+    }
+  },
+  {
+    "id": "0034",
+    "hairMaterial": "unknown",
+    "model": "M0015",
+    "name": {
+      "es": "Peluca bob negra lisa con raya lateral, 35 cm",
+      "en": "Straight black bob wig with side part, 35 cm"
+    },
+    "description": {
+      "es": "Peluca negra lisa de estilo bob con raya lateral y largo de 35 cm según las imágenes del proveedor. Material y ajuste pendientes de verificar al recibirla.",
+      "en": "Straight black bob-style wig with a side part, measuring 35 cm according to supplier images. Material and fit to be verified on arrival."
+    },
+    "price": 1350,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/peluca-M0015-perfil.webp",
+      "/assets/peluca-M0015-frente.webp",
+      "/assets/peluca-M0015-largo.webp"
+    ],
+    "category": "wigs",
+    "condition": "new",
+    "color": {
+      "es": "Negro",
+      "en": "Black"
+    }
+  },
+  {
+    "id": "0035",
+    "hairMaterial": "unknown",
+    "model": "M0016",
+    "name": {
+      "es": "Peluca larga ondulada castaña con mechas rubias, 76,2 cm",
+      "en": "Long wavy brown wig with blonde highlights, 76.2 cm"
+    },
+    "description": {
+      "es": "Peluca larga con ondas amplias y mechas rubias doradas sobre una base castaña. Largo de 76,2 cm (30 pulgadas) según las imágenes del proveedor. Material y ajuste pendientes de verificar al recibirla.",
+      "en": "Long wig with flowing waves and golden blonde highlights on a brown base. Length 76.2 cm (30 inches) according to supplier images. Material and fit to be verified on arrival."
+    },
+    "price": 2600,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/peluca-M0016-modelo.webp",
+      "/assets/peluca-M0016-posterior.webp",
+      "/assets/peluca-M0016-largo.webp",
+      "/assets/peluca-M0016-estilo.webp",
+      "/assets/peluca-M0016-360.webp"
+    ],
+    "category": "wigs",
+    "condition": "new",
+    "color": {
+      "es": "Castaño con mechas rubias doradas",
+      "en": "Brown with golden blonde highlights"
+    }
+  },
+  {
+    "id": "0036",
+    "hairMaterial": "unknown",
+    "model": "M0017",
+    "name": {
+      "es": "Peluca larga ondulada castaña con raya al medio, 62 cm",
+      "en": "Long wavy brown wig with middle part, 62 cm"
+    },
+    "description": {
+      "es": "Peluca castaña de ondas suaves y raya al medio. Largo de 62 cm y redecilla para el cabello incluida según las imágenes del proveedor. Material, medidas y contenido pendientes de verificar al recibirla.",
+      "en": "Brown wig with soft waves and a middle part. Length 62 cm and hair net included according to supplier images. Material, measurements and package contents to be verified on arrival."
+    },
+    "price": 1500,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/peluca-M0017-comparacion.webp",
+      "/assets/peluca-M0017-modelo.webp",
+      "/assets/peluca-M0017-largo.webp",
+      "/assets/peluca-M0017-set.webp"
+    ],
+    "category": "wigs",
+    "condition": "new",
+    "color": {
+      "es": "Castaño",
+      "en": "Brown"
+    }
+  },
+  {
+    "id": "0037",
+    "model": "M0018",
+    "name": {
+      "es": "Top corto con escote cuadrado",
+      "en": "Square-neck crop top"
+    },
+    "description": {
+      "es": "Top corto sin mangas con tirantes anchos y escote cuadrado. Talla XS. Precio por una pieza, no por el conjunto. Composición y medidas por confirmar al recibirlo.",
+      "en": "Sleeveless crop top with wide straps and a square neckline. Size XS. Price per individual top, not per set. Fabric composition and measurements to be verified on arrival."
+    },
+    "price": 550,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/top-M0018-rojo.webp",
+      "/assets/top-M0018-colores-frente.webp",
+      "/assets/top-M0018-colores-atras.webp"
+    ],
+    "category": "clothing",
+    "size": "XS",
+    "color": {
+      "es": "Rojo",
+      "en": "Red"
+    },
+    "condition": "new"
+  },
+  {
+    "id": "0038",
+    "model": "M0018",
+    "name": {
+      "es": "Top corto con escote cuadrado",
+      "en": "Square-neck crop top"
+    },
+    "description": {
+      "es": "Top corto sin mangas con tirantes anchos y escote cuadrado. Talla XS. Precio por una pieza, no por el conjunto. Composición y medidas por confirmar al recibirlo.",
+      "en": "Sleeveless crop top with wide straps and a square neckline. Size XS. Price per individual top, not per set. Fabric composition and measurements to be verified on arrival."
+    },
+    "price": 550,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/top-M0018-vino.webp",
+      "/assets/top-M0018-colores-frente.webp",
+      "/assets/top-M0018-colores-atras.webp"
+    ],
+    "category": "clothing",
+    "size": "XS",
+    "color": {
+      "es": "Borgoña",
+      "en": "Burgundy"
+    },
+    "condition": "new"
+  },
+  {
+    "id": "0039",
+    "model": "M0018",
+    "name": {
+      "es": "Top corto con escote cuadrado",
+      "en": "Square-neck crop top"
+    },
+    "description": {
+      "es": "Top corto sin mangas con tirantes anchos y escote cuadrado. Talla XS. Precio por una pieza, no por el conjunto. Composición y medidas por confirmar al recibirlo.",
+      "en": "Sleeveless crop top with wide straps and a square neckline. Size XS. Price per individual top, not per set. Fabric composition and measurements to be verified on arrival."
+    },
+    "price": 550,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/top-M0018-blanco.webp",
+      "/assets/top-M0018-colores-frente.webp",
+      "/assets/top-M0018-colores-atras.webp"
+    ],
+    "category": "clothing",
+    "size": "XS",
+    "color": {
+      "es": "Blanco",
+      "en": "White"
+    },
+    "condition": "new"
+  },
+  {
+    "id": "0040",
+    "model": "M0018",
+    "name": {
+      "es": "Top corto con escote cuadrado",
+      "en": "Square-neck crop top"
+    },
+    "description": {
+      "es": "Top corto sin mangas con tirantes anchos y escote cuadrado. Talla XS. Precio por una pieza, no por el conjunto. Composición y medidas por confirmar al recibirlo.",
+      "en": "Sleeveless crop top with wide straps and a square neckline. Size XS. Price per individual top, not per set. Fabric composition and measurements to be verified on arrival."
+    },
+    "price": 550,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/top-M0018-negro.webp",
+      "/assets/top-M0018-colores-frente.webp",
+      "/assets/top-M0018-colores-atras.webp"
+    ],
+    "category": "clothing",
+    "size": "XS",
+    "color": {
+      "es": "Negro",
+      "en": "Black"
+    },
+    "condition": "new"
+  },
+  {
+    "id": "0041",
+    "model": "M0019",
+    "name": {
+      "es": "Top asimétrico de un hombro",
+      "en": "Asymmetric one-shoulder top"
+    },
+    "description": {
+      "es": "Top de un solo hombro, con fruncido lateral y bajo asimétrico. Disponible en naranja, blanco y estampado floral. Precio por una pieza, no por el conjunto. Composición y medidas por confirmar al recibirlo.",
+      "en": "One-shoulder top with side ruching and an asymmetric hem. Available in orange, white and floral print. Price per individual top, not per set. Fabric composition and measurements to be verified on arrival."
+    },
+    "price": 550,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/top-M0019-conjunto-frente.webp",
+      "/assets/top-M0019-conjunto-atras.webp",
+      "/assets/top-M0019-colores.webp",
+      "/assets/top-M0019-detalle.webp"
+    ],
+    "category": "clothing",
+    "size": "S",
+    "color": {
+      "es": "Naranja",
+      "en": "Orange"
+    },
+    "condition": "new"
+  },
+  {
+    "id": "0042",
+    "model": "M0019",
+    "name": {
+      "es": "Top asimétrico de un hombro",
+      "en": "Asymmetric one-shoulder top"
+    },
+    "description": {
+      "es": "Top de un solo hombro, con fruncido lateral y bajo asimétrico. Disponible en naranja, blanco y estampado floral. Precio por una pieza, no por el conjunto. Composición y medidas por confirmar al recibirlo.",
+      "en": "One-shoulder top with side ruching and an asymmetric hem. Available in orange, white and floral print. Price per individual top, not per set. Fabric composition and measurements to be verified on arrival."
+    },
+    "price": 550,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/top-M0019-conjunto-frente.webp",
+      "/assets/top-M0019-conjunto-atras.webp",
+      "/assets/top-M0019-colores.webp",
+      "/assets/top-M0019-detalle.webp"
+    ],
+    "category": "clothing",
+    "size": "S",
+    "color": {
+      "es": "Blanco",
+      "en": "White"
+    },
+    "condition": "new"
+  },
+  {
+    "id": "0043",
+    "model": "M0019",
+    "name": {
+      "es": "Top asimétrico de un hombro",
+      "en": "Asymmetric one-shoulder top"
+    },
+    "description": {
+      "es": "Top de un solo hombro, con fruncido lateral y bajo asimétrico. Disponible en naranja, blanco y estampado floral. Precio por una pieza, no por el conjunto. Composición y medidas por confirmar al recibirlo.",
+      "en": "One-shoulder top with side ruching and an asymmetric hem. Available in orange, white and floral print. Price per individual top, not per set. Fabric composition and measurements to be verified on arrival."
+    },
+    "price": 550,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/top-M0019-conjunto-frente.webp",
+      "/assets/top-M0019-conjunto-atras.webp",
+      "/assets/top-M0019-colores.webp",
+      "/assets/top-M0019-detalle.webp"
+    ],
+    "category": "clothing",
+    "size": "S",
+    "color": {
+      "es": "Crema con flores naranjas",
+      "en": "Cream with orange flowers"
+    },
+    "condition": "new"
+  },
+  {
+    "id": "0044",
+    "model": "M0019",
+    "name": {
+      "es": "Top asimétrico de un hombro",
+      "en": "Asymmetric one-shoulder top"
+    },
+    "description": {
+      "es": "Top de un solo hombro, con fruncido lateral y bajo asimétrico. Disponible en naranja, blanco y estampado floral. Precio por una pieza, no por el conjunto. Composición y medidas por confirmar al recibirlo.",
+      "en": "One-shoulder top with side ruching and an asymmetric hem. Available in orange, white and floral print. Price per individual top, not per set. Fabric composition and measurements to be verified on arrival."
+    },
+    "price": 550,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/top-M0019-conjunto-frente.webp",
+      "/assets/top-M0019-conjunto-atras.webp",
+      "/assets/top-M0019-colores.webp",
+      "/assets/top-M0019-detalle.webp"
+    ],
+    "category": "clothing",
+    "size": "M",
+    "color": {
+      "es": "Naranja",
+      "en": "Orange"
+    },
+    "condition": "new"
+  },
+  {
+    "id": "0045",
+    "model": "M0019",
+    "name": {
+      "es": "Top asimétrico de un hombro",
+      "en": "Asymmetric one-shoulder top"
+    },
+    "description": {
+      "es": "Top de un solo hombro, con fruncido lateral y bajo asimétrico. Disponible en naranja, blanco y estampado floral. Precio por una pieza, no por el conjunto. Composición y medidas por confirmar al recibirlo.",
+      "en": "One-shoulder top with side ruching and an asymmetric hem. Available in orange, white and floral print. Price per individual top, not per set. Fabric composition and measurements to be verified on arrival."
+    },
+    "price": 550,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/top-M0019-conjunto-frente.webp",
+      "/assets/top-M0019-conjunto-atras.webp",
+      "/assets/top-M0019-colores.webp",
+      "/assets/top-M0019-detalle.webp"
+    ],
+    "category": "clothing",
+    "size": "M",
+    "color": {
+      "es": "Blanco",
+      "en": "White"
+    },
+    "condition": "new"
+  },
+  {
+    "id": "0046",
+    "model": "M0019",
+    "name": {
+      "es": "Top asimétrico de un hombro",
+      "en": "Asymmetric one-shoulder top"
+    },
+    "description": {
+      "es": "Top de un solo hombro, con fruncido lateral y bajo asimétrico. Disponible en naranja, blanco y estampado floral. Precio por una pieza, no por el conjunto. Composición y medidas por confirmar al recibirlo.",
+      "en": "One-shoulder top with side ruching and an asymmetric hem. Available in orange, white and floral print. Price per individual top, not per set. Fabric composition and measurements to be verified on arrival."
+    },
+    "price": 550,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/top-M0019-conjunto-frente.webp",
+      "/assets/top-M0019-conjunto-atras.webp",
+      "/assets/top-M0019-colores.webp",
+      "/assets/top-M0019-detalle.webp"
+    ],
+    "category": "clothing",
+    "size": "M",
+    "color": {
+      "es": "Crema con flores naranjas",
+      "en": "Cream with orange flowers"
+    },
+    "condition": "new"
+  },
+  {
+    "id": "0047",
+    "model": "M0006",
+    "name": {
+      "es": "Spray fijador para pelucas lace ZORAELY – 55 ml",
+      "en": "ZORAELY lace melting spray – 55 ml"
+    },
+    "description": {
+      "es": "Spray para fijar y difuminar el borde de encaje de una peluca. Un frasco de 55 ml. Imágenes originales del proveedor como referencia; sus afirmaciones de rendimiento y los detalles se verificarán al recibirlo.",
+      "en": "Spray intended to secure and blend the lace edge of a wig. One 55 ml bottle. Original supplier images for reference; performance claims and details have not yet been verified."
+    },
+    "price": 450,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/lace-spray-M0006-aplicacion.webp",
+      "/assets/lace-spray-M0006-modelo.webp",
+      "/assets/lace-spray-M0006-medidas.webp",
+      "/assets/lace-spray-M0006-encaje.webp",
+      "/assets/lace-spray-M0006-comparacion.webp",
+      "/assets/lace-spray-M0006-acabado.webp",
+      "/assets/lace-spray-M0006-referencia.webp",
+      "/assets/lace-spray-M0006-instrucciones.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0048",
+    "model": "M0006",
+    "name": {
+      "es": "Spray fijador para pelucas lace ZORAELY – 55 ml",
+      "en": "ZORAELY lace melting spray – 55 ml"
+    },
+    "description": {
+      "es": "Spray para fijar y difuminar el borde de encaje de una peluca. Un frasco de 55 ml. Imágenes originales del proveedor como referencia; sus afirmaciones de rendimiento y los detalles se verificarán al recibirlo.",
+      "en": "Spray intended to secure and blend the lace edge of a wig. One 55 ml bottle. Original supplier images for reference; performance claims and details have not yet been verified."
+    },
+    "price": 450,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/lace-spray-M0006-aplicacion.webp",
+      "/assets/lace-spray-M0006-modelo.webp",
+      "/assets/lace-spray-M0006-medidas.webp",
+      "/assets/lace-spray-M0006-encaje.webp",
+      "/assets/lace-spray-M0006-comparacion.webp",
+      "/assets/lace-spray-M0006-acabado.webp",
+      "/assets/lace-spray-M0006-referencia.webp",
+      "/assets/lace-spray-M0006-instrucciones.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0049",
+    "model": "M0006",
+    "name": {
+      "es": "Spray fijador para pelucas lace ZORAELY – 55 ml",
+      "en": "ZORAELY lace melting spray – 55 ml"
+    },
+    "description": {
+      "es": "Spray para fijar y difuminar el borde de encaje de una peluca. Un frasco de 55 ml. Imágenes originales del proveedor como referencia; sus afirmaciones de rendimiento y los detalles se verificarán al recibirlo.",
+      "en": "Spray intended to secure and blend the lace edge of a wig. One 55 ml bottle. Original supplier images for reference; performance claims and details have not yet been verified."
+    },
+    "price": 450,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/lace-spray-M0006-aplicacion.webp",
+      "/assets/lace-spray-M0006-modelo.webp",
+      "/assets/lace-spray-M0006-medidas.webp",
+      "/assets/lace-spray-M0006-encaje.webp",
+      "/assets/lace-spray-M0006-comparacion.webp",
+      "/assets/lace-spray-M0006-acabado.webp",
+      "/assets/lace-spray-M0006-referencia.webp",
+      "/assets/lace-spray-M0006-instrucciones.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0050",
+    "model": "M0006",
+    "name": {
+      "es": "Spray fijador para pelucas lace ZORAELY – 55 ml",
+      "en": "ZORAELY lace melting spray – 55 ml"
+    },
+    "description": {
+      "es": "Spray para fijar y difuminar el borde de encaje de una peluca. Un frasco de 55 ml. Imágenes originales del proveedor como referencia; sus afirmaciones de rendimiento y los detalles se verificarán al recibirlo.",
+      "en": "Spray intended to secure and blend the lace edge of a wig. One 55 ml bottle. Original supplier images for reference; performance claims and details have not yet been verified."
+    },
+    "price": 450,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/lace-spray-M0006-aplicacion.webp",
+      "/assets/lace-spray-M0006-modelo.webp",
+      "/assets/lace-spray-M0006-medidas.webp",
+      "/assets/lace-spray-M0006-encaje.webp",
+      "/assets/lace-spray-M0006-comparacion.webp",
+      "/assets/lace-spray-M0006-acabado.webp",
+      "/assets/lace-spray-M0006-referencia.webp",
+      "/assets/lace-spray-M0006-instrucciones.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0051",
+    "model": "M0006",
+    "name": {
+      "es": "Spray fijador para pelucas lace ZORAELY – 55 ml",
+      "en": "ZORAELY lace melting spray – 55 ml"
+    },
+    "description": {
+      "es": "Spray para fijar y difuminar el borde de encaje de una peluca. Un frasco de 55 ml. Imágenes originales del proveedor como referencia; sus afirmaciones de rendimiento y los detalles se verificarán al recibirlo.",
+      "en": "Spray intended to secure and blend the lace edge of a wig. One 55 ml bottle. Original supplier images for reference; performance claims and details have not yet been verified."
+    },
+    "price": 450,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/lace-spray-M0006-aplicacion.webp",
+      "/assets/lace-spray-M0006-modelo.webp",
+      "/assets/lace-spray-M0006-medidas.webp",
+      "/assets/lace-spray-M0006-encaje.webp",
+      "/assets/lace-spray-M0006-comparacion.webp",
+      "/assets/lace-spray-M0006-acabado.webp",
+      "/assets/lace-spray-M0006-referencia.webp",
+      "/assets/lace-spray-M0006-instrucciones.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0052",
+    "model": "M0020",
+    "name": {
+      "es": "Vestido corto satinado color vino",
+      "en": "Wine-red satin-look mini dress"
+    },
+    "description": {
+      "es": "Vestido corto de acabado satinado, escote en V, tirantes finos ajustables y fruncido en la cintura. Solo el vestido; no incluye zapatos ni bolso. Imágenes originales del proveedor como referencia; composición, medidas y acabado por verificar al recibirlo.",
+      "en": "Satin-look mini dress with a V-neck, thin adjustable straps and gathered waist. Dress only; shoes and handbag are not included. Original supplier images for reference; fabric composition, measurements and finish to be verified on arrival."
+    },
+    "price": 1100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/vestido-M0020-frente.webp",
+      "/assets/vestido-M0020-atras.webp",
+      "/assets/vestido-M0020-detalle.webp"
+    ],
+    "category": "clothing",
+    "size": "S",
+    "color": {
+      "es": "Vino",
+      "en": "Wine red"
+    },
+    "condition": "new"
+  },
+  {
+    "id": "0053",
+    "model": "M0020",
+    "name": {
+      "es": "Vestido corto satinado color vino",
+      "en": "Wine-red satin-look mini dress"
+    },
+    "description": {
+      "es": "Vestido corto de acabado satinado, escote en V, tirantes finos ajustables y fruncido en la cintura. Solo el vestido; no incluye zapatos ni bolso. Imágenes originales del proveedor como referencia; composición, medidas y acabado por verificar al recibirlo.",
+      "en": "Satin-look mini dress with a V-neck, thin adjustable straps and gathered waist. Dress only; shoes and handbag are not included. Original supplier images for reference; fabric composition, measurements and finish to be verified on arrival."
+    },
+    "price": 1100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/vestido-M0020-frente.webp",
+      "/assets/vestido-M0020-atras.webp",
+      "/assets/vestido-M0020-detalle.webp"
+    ],
+    "category": "clothing",
+    "size": "M",
+    "color": {
+      "es": "Vino",
+      "en": "Wine red"
+    },
+    "condition": "new"
+  },
+  {
+    "id": "0054",
+    "model": "M0005",
+    "name": {
+      "es": "Pestañas postizas – un par",
+      "en": "False eyelashes – one pair"
+    },
+    "description": {
+      "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
+      "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
+    },
+    "price": 100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/pestanas-M0005-par.webp",
+      "/assets/pestanas-M0005-colores.webp",
+      "/assets/pestanas-M0005-cajas.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0055",
+    "model": "M0005",
+    "name": {
+      "es": "Pestañas postizas – un par",
+      "en": "False eyelashes – one pair"
+    },
+    "description": {
+      "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
+      "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
+    },
+    "price": 100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/pestanas-M0005-par.webp",
+      "/assets/pestanas-M0005-colores.webp",
+      "/assets/pestanas-M0005-cajas.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0056",
+    "model": "M0005",
+    "name": {
+      "es": "Pestañas postizas – un par",
+      "en": "False eyelashes – one pair"
+    },
+    "description": {
+      "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
+      "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
+    },
+    "price": 100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/pestanas-M0005-par.webp",
+      "/assets/pestanas-M0005-colores.webp",
+      "/assets/pestanas-M0005-cajas.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0057",
+    "model": "M0005",
+    "name": {
+      "es": "Pestañas postizas – un par",
+      "en": "False eyelashes – one pair"
+    },
+    "description": {
+      "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
+      "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
+    },
+    "price": 100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/pestanas-M0005-par.webp",
+      "/assets/pestanas-M0005-colores.webp",
+      "/assets/pestanas-M0005-cajas.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0058",
+    "model": "M0005",
+    "name": {
+      "es": "Pestañas postizas – un par",
+      "en": "False eyelashes – one pair"
+    },
+    "description": {
+      "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
+      "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
+    },
+    "price": 100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/pestanas-M0005-par.webp",
+      "/assets/pestanas-M0005-colores.webp",
+      "/assets/pestanas-M0005-cajas.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0059",
+    "model": "M0005",
+    "name": {
+      "es": "Pestañas postizas – un par",
+      "en": "False eyelashes – one pair"
+    },
+    "description": {
+      "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
+      "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
+    },
+    "price": 100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/pestanas-M0005-par.webp",
+      "/assets/pestanas-M0005-colores.webp",
+      "/assets/pestanas-M0005-cajas.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0060",
+    "model": "M0005",
+    "name": {
+      "es": "Pestañas postizas – un par",
+      "en": "False eyelashes – one pair"
+    },
+    "description": {
+      "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
+      "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
+    },
+    "price": 100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/pestanas-M0005-par.webp",
+      "/assets/pestanas-M0005-colores.webp",
+      "/assets/pestanas-M0005-cajas.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0061",
+    "model": "M0005",
+    "name": {
+      "es": "Pestañas postizas – un par",
+      "en": "False eyelashes – one pair"
+    },
+    "description": {
+      "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
+      "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
+    },
+    "price": 100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/pestanas-M0005-par.webp",
+      "/assets/pestanas-M0005-colores.webp",
+      "/assets/pestanas-M0005-cajas.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0062",
+    "model": "M0005",
+    "name": {
+      "es": "Pestañas postizas – un par",
+      "en": "False eyelashes – one pair"
+    },
+    "description": {
+      "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
+      "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
+    },
+    "price": 100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/pestanas-M0005-par.webp",
+      "/assets/pestanas-M0005-colores.webp",
+      "/assets/pestanas-M0005-cajas.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0063",
+    "model": "M0005",
+    "name": {
+      "es": "Pestañas postizas – un par",
+      "en": "False eyelashes – one pair"
+    },
+    "description": {
+      "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
+      "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
+    },
+    "price": 100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/pestanas-M0005-par.webp",
+      "/assets/pestanas-M0005-colores.webp",
+      "/assets/pestanas-M0005-cajas.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0064",
+    "model": "M0005",
+    "name": {
+      "es": "Pestañas postizas – un par",
+      "en": "False eyelashes – one pair"
+    },
+    "description": {
+      "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
+      "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
+    },
+    "price": 100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/pestanas-M0005-par.webp",
+      "/assets/pestanas-M0005-colores.webp",
+      "/assets/pestanas-M0005-cajas.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0065",
+    "model": "M0005",
+    "name": {
+      "es": "Pestañas postizas – un par",
+      "en": "False eyelashes – one pair"
+    },
+    "description": {
+      "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
+      "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
+    },
+    "price": 100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/pestanas-M0005-par.webp",
+      "/assets/pestanas-M0005-colores.webp",
+      "/assets/pestanas-M0005-cajas.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0066",
+    "model": "M0005",
+    "name": {
+      "es": "Pestañas postizas – un par",
+      "en": "False eyelashes – one pair"
+    },
+    "description": {
+      "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
+      "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
+    },
+    "price": 100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/pestanas-M0005-par.webp",
+      "/assets/pestanas-M0005-colores.webp",
+      "/assets/pestanas-M0005-cajas.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0067",
+    "model": "M0005",
+    "name": {
+      "es": "Pestañas postizas – un par",
+      "en": "False eyelashes – one pair"
+    },
+    "description": {
+      "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
+      "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
+    },
+    "price": 100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/pestanas-M0005-par.webp",
+      "/assets/pestanas-M0005-colores.webp",
+      "/assets/pestanas-M0005-cajas.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0068",
+    "model": "M0005",
+    "name": {
+      "es": "Pestañas postizas – un par",
+      "en": "False eyelashes – one pair"
+    },
+    "description": {
+      "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
+      "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
+    },
+    "price": 100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/pestanas-M0005-par.webp",
+      "/assets/pestanas-M0005-colores.webp",
+      "/assets/pestanas-M0005-cajas.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0069",
+    "model": "M0005",
+    "name": {
+      "es": "Pestañas postizas – un par",
+      "en": "False eyelashes – one pair"
+    },
+    "description": {
+      "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
+      "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
+    },
+    "price": 100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/pestanas-M0005-par.webp",
+      "/assets/pestanas-M0005-colores.webp",
+      "/assets/pestanas-M0005-cajas.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0070",
+    "model": "M0005",
+    "name": {
+      "es": "Pestañas postizas – un par",
+      "en": "False eyelashes – one pair"
+    },
+    "description": {
+      "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
+      "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
+    },
+    "price": 100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/pestanas-M0005-par.webp",
+      "/assets/pestanas-M0005-colores.webp",
+      "/assets/pestanas-M0005-cajas.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0071",
+    "model": "M0005",
+    "name": {
+      "es": "Pestañas postizas – un par",
+      "en": "False eyelashes – one pair"
+    },
+    "description": {
+      "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
+      "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
+    },
+    "price": 100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/pestanas-M0005-par.webp",
+      "/assets/pestanas-M0005-colores.webp",
+      "/assets/pestanas-M0005-cajas.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0072",
+    "model": "M0005",
+    "name": {
+      "es": "Pestañas postizas – un par",
+      "en": "False eyelashes – one pair"
+    },
+    "description": {
+      "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
+      "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
+    },
+    "price": 100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/pestanas-M0005-par.webp",
+      "/assets/pestanas-M0005-colores.webp",
+      "/assets/pestanas-M0005-cajas.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0073",
+    "model": "M0005",
+    "name": {
+      "es": "Pestañas postizas – un par",
+      "en": "False eyelashes – one pair"
+    },
+    "description": {
+      "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
+      "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
+    },
+    "price": 100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/pestanas-M0005-par.webp",
+      "/assets/pestanas-M0005-colores.webp",
+      "/assets/pestanas-M0005-cajas.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0074",
+    "model": "M0005",
+    "name": {
+      "es": "Pestañas postizas – un par",
+      "en": "False eyelashes – one pair"
+    },
+    "description": {
+      "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
+      "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
+    },
+    "price": 100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/pestanas-M0005-par.webp",
+      "/assets/pestanas-M0005-colores.webp",
+      "/assets/pestanas-M0005-cajas.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0075",
+    "model": "M0005",
+    "name": {
+      "es": "Pestañas postizas – un par",
+      "en": "False eyelashes – one pair"
+    },
+    "description": {
+      "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
+      "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
+    },
+    "price": 100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/pestanas-M0005-par.webp",
+      "/assets/pestanas-M0005-colores.webp",
+      "/assets/pestanas-M0005-cajas.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0076",
+    "model": "M0005",
+    "name": {
+      "es": "Pestañas postizas – un par",
+      "en": "False eyelashes – one pair"
+    },
+    "description": {
+      "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
+      "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
+    },
+    "price": 100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/pestanas-M0005-par.webp",
+      "/assets/pestanas-M0005-colores.webp",
+      "/assets/pestanas-M0005-cajas.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0077",
+    "model": "M0005",
+    "name": {
+      "es": "Pestañas postizas – un par",
+      "en": "False eyelashes – one pair"
+    },
+    "description": {
+      "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
+      "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
+    },
+    "price": 100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/pestanas-M0005-par.webp",
+      "/assets/pestanas-M0005-colores.webp",
+      "/assets/pestanas-M0005-cajas.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0078",
+    "model": "M0005",
+    "name": {
+      "es": "Pestañas postizas – un par",
+      "en": "False eyelashes – one pair"
+    },
+    "description": {
+      "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
+      "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
+    },
+    "price": 100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/pestanas-M0005-par.webp",
+      "/assets/pestanas-M0005-colores.webp",
+      "/assets/pestanas-M0005-cajas.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0079",
+    "model": "M0005",
+    "name": {
+      "es": "Pestañas postizas – un par",
+      "en": "False eyelashes – one pair"
+    },
+    "description": {
+      "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
+      "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
+    },
+    "price": 100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/pestanas-M0005-par.webp",
+      "/assets/pestanas-M0005-colores.webp",
+      "/assets/pestanas-M0005-cajas.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0080",
+    "model": "M0005",
+    "name": {
+      "es": "Pestañas postizas – un par",
+      "en": "False eyelashes – one pair"
+    },
+    "description": {
+      "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
+      "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
+    },
+    "price": 100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/pestanas-M0005-par.webp",
+      "/assets/pestanas-M0005-colores.webp",
+      "/assets/pestanas-M0005-cajas.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0081",
+    "model": "M0005",
+    "name": {
+      "es": "Pestañas postizas – un par",
+      "en": "False eyelashes – one pair"
+    },
+    "description": {
+      "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
+      "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
+    },
+    "price": 100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/pestanas-M0005-par.webp",
+      "/assets/pestanas-M0005-colores.webp",
+      "/assets/pestanas-M0005-cajas.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0082",
+    "model": "M0005",
+    "name": {
+      "es": "Pestañas postizas – un par",
+      "en": "False eyelashes – one pair"
+    },
+    "description": {
+      "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
+      "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
+    },
+    "price": 100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/pestanas-M0005-par.webp",
+      "/assets/pestanas-M0005-colores.webp",
+      "/assets/pestanas-M0005-cajas.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0083",
+    "model": "M0005",
+    "name": {
+      "es": "Pestañas postizas – un par",
+      "en": "False eyelashes – one pair"
+    },
+    "description": {
+      "es": "Pestañas postizas negras de tira para un look con más volumen. Venta por par (dos pestañas), no por caja múltiple. El estilo y el color del estuche pueden variar; fotos del proveedor como referencia. Se confirmarán los detalles al recibirlas.",
+      "en": "Black strip false eyelashes for a fuller look. Sold per pair (two lashes), not as a multipack. Style and case color may vary; supplier photos for reference. Details will be confirmed on arrival."
+    },
+    "price": 100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/pestanas-M0005-par.webp",
+      "/assets/pestanas-M0005-colores.webp",
+      "/assets/pestanas-M0005-cajas.webp"
+    ],
+    "category": "beauty",
+    "condition": "new"
+  },
+  {
+    "id": "0084",
+    "model": "M0020",
+    "name": {
+      "es": "Vestido corto satinado color vino",
+      "en": "Wine-red satin-look mini dress"
+    },
+    "description": {
+      "es": "Vestido corto de acabado satinado, escote en V, tirantes finos ajustables y fruncido en la cintura. Solo el vestido; no incluye zapatos ni bolso. Imágenes originales del proveedor como referencia; composición, medidas y acabado por verificar al recibirlo.",
+      "en": "Satin-look mini dress with a V-neck, thin adjustable straps and gathered waist. Dress only; shoes and handbag are not included. Original supplier images for reference; fabric composition, measurements and finish to be verified on arrival."
+    },
+    "price": 1100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/vestido-M0020-frente.webp",
+      "/assets/vestido-M0020-atras.webp",
+      "/assets/vestido-M0020-detalle.webp"
+    ],
+    "category": "clothing",
+    "size": "S",
+    "color": {
+      "es": "Vino",
+      "en": "Wine red"
+    },
+    "condition": "new"
+  },
+  {
+    "id": "0085",
+    "model": "M0020",
+    "name": {
+      "es": "Vestido corto satinado color vino",
+      "en": "Wine-red satin-look mini dress"
+    },
+    "description": {
+      "es": "Vestido corto de acabado satinado, escote en V, tirantes finos ajustables y fruncido en la cintura. Solo el vestido; no incluye zapatos ni bolso. Imágenes originales del proveedor como referencia; composición, medidas y acabado por verificar al recibirlo.",
+      "en": "Satin-look mini dress with a V-neck, thin adjustable straps and gathered waist. Dress only; shoes and handbag are not included. Original supplier images for reference; fabric composition, measurements and finish to be verified on arrival."
+    },
+    "price": 1100,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/vestido-M0020-frente.webp",
+      "/assets/vestido-M0020-atras.webp",
+      "/assets/vestido-M0020-detalle.webp"
+    ],
+    "category": "clothing",
+    "size": "M",
+    "color": {
+      "es": "Vino",
+      "en": "Wine red"
+    },
+    "condition": "new"
+  },
+  {
+    "id": "0086",
+    "model": "M0021",
+    "name": {
+      "es": "Vestido corto negro satinado con lazo",
+      "en": "Black satin-look tie mini dress"
+    },
+    "description": {
+      "es": "Vestido corto de efecto satinado con escote profundo, lazo en el cuello y espalda abierta. Solo el vestido; no incluye zapatos ni bolso. Imágenes del proveedor como referencia; composición, medidas y acabado por verificar al recibirlo.",
+      "en": "Satin-look mini dress with a plunging neckline, neck tie and open back. Dress only; shoes and handbag are not included. Supplier reference images; fabric composition, measurements and finish to be verified on arrival."
+    },
+    "price": 950,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/vestido-M0021-1.webp",
+      "/assets/vestido-M0021-2.webp",
+      "/assets/vestido-M0021-3.webp"
+    ],
+    "category": "clothing",
+    "size": "S",
+    "color": {
+      "es": "Negro",
+      "en": "Black"
+    },
+    "condition": "new"
+  },
+  {
+    "id": "0087",
+    "model": "M0021",
+    "name": {
+      "es": "Vestido corto negro satinado con lazo",
+      "en": "Black satin-look tie mini dress"
+    },
+    "description": {
+      "es": "Vestido corto de efecto satinado con escote profundo, lazo en el cuello y espalda abierta. Solo el vestido; no incluye zapatos ni bolso. Imágenes del proveedor como referencia; composición, medidas y acabado por verificar al recibirlo.",
+      "en": "Satin-look mini dress with a plunging neckline, neck tie and open back. Dress only; shoes and handbag are not included. Supplier reference images; fabric composition, measurements and finish to be verified on arrival."
+    },
+    "price": 950,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/vestido-M0021-1.webp",
+      "/assets/vestido-M0021-2.webp",
+      "/assets/vestido-M0021-3.webp"
+    ],
+    "category": "clothing",
+    "size": "M",
+    "color": {
+      "es": "Negro",
+      "en": "Black"
+    },
+    "condition": "new"
+  },
+  {
+    "id": "0088",
+    "model": "M0022",
+    "name": {
+      "es": "Vestido corto azul satinado con lazo",
+      "en": "Blue satin-look tie mini dress"
+    },
+    "description": {
+      "es": "Vestido corto de efecto satinado con escote profundo, lazo en el cuello y espalda abierta. Solo el vestido; no incluye zapatos ni bolso. Imágenes del proveedor como referencia; composición, medidas y acabado por verificar al recibirlo.",
+      "en": "Satin-look mini dress with a plunging neckline, neck tie and open back. Dress only; shoes and handbag are not included. Supplier reference images; fabric composition, measurements and finish to be verified on arrival."
+    },
+    "price": 950,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/vestido-M0022-1.webp",
+      "/assets/vestido-M0022-2.webp"
+    ],
+    "category": "clothing",
+    "size": "S",
+    "color": {
+      "es": "Azul",
+      "en": "Blue"
+    },
+    "condition": "new"
+  },
+  {
+    "id": "0089",
+    "model": "M0022",
+    "name": {
+      "es": "Vestido corto azul satinado con lazo",
+      "en": "Blue satin-look tie mini dress"
+    },
+    "description": {
+      "es": "Vestido corto de efecto satinado con escote profundo, lazo en el cuello y espalda abierta. Solo el vestido; no incluye zapatos ni bolso. Imágenes del proveedor como referencia; composición, medidas y acabado por verificar al recibirlo.",
+      "en": "Satin-look mini dress with a plunging neckline, neck tie and open back. Dress only; shoes and handbag are not included. Supplier reference images; fabric composition, measurements and finish to be verified on arrival."
+    },
+    "price": 950,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/vestido-M0022-1.webp",
+      "/assets/vestido-M0022-2.webp"
+    ],
+    "category": "clothing",
+    "size": "M",
+    "color": {
+      "es": "Azul",
+      "en": "Blue"
+    },
+    "condition": "new"
+  },
+  {
+    "id": "0090",
+    "model": "M0023",
+    "name": {
+      "es": "Vestido largo negro con flores rojas",
+      "en": "Black long dress with red flowers"
+    },
+    "description": {
+      "es": "Vestido largo sin tirantes con estampado de flores rojas sobre fondo negro. Solo el vestido; accesorios no incluidos. Imágenes del proveedor como referencia; composición, medidas y acabado por verificar al recibirlo.",
+      "en": "Strapless long dress with red flowers on black. Dress only; accessories not included. Supplier reference images; fabric composition, measurements and finish to be verified on arrival."
+    },
+    "price": 950,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/vestido-M0023-1.webp",
+      "/assets/vestido-M0023-2.webp",
+      "/assets/vestido-M0023-3.webp"
+    ],
+    "category": "clothing",
+    "size": "S",
+    "color": {
+      "es": "Negro con flores rojas",
+      "en": "Black with red flowers"
+    },
+    "condition": "new"
+  },
+  {
+    "id": "0091",
+    "model": "M0023",
+    "name": {
+      "es": "Vestido largo negro con flores rojas",
+      "en": "Black long dress with red flowers"
+    },
+    "description": {
+      "es": "Vestido largo sin tirantes con estampado de flores rojas sobre fondo negro. Solo el vestido; accesorios no incluidos. Imágenes del proveedor como referencia; composición, medidas y acabado por verificar al recibirlo.",
+      "en": "Strapless long dress with red flowers on black. Dress only; accessories not included. Supplier reference images; fabric composition, measurements and finish to be verified on arrival."
+    },
+    "price": 950,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/vestido-M0023-1.webp",
+      "/assets/vestido-M0023-2.webp",
+      "/assets/vestido-M0023-3.webp"
+    ],
+    "category": "clothing",
+    "size": "M",
+    "color": {
+      "es": "Negro con flores rojas",
+      "en": "Black with red flowers"
+    },
+    "condition": "new"
+  }
 ]
