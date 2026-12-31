@@ -454,8 +454,7 @@
       "en": "Long wavy wig in a dark brown tone according to original supplier images. Images indicate a length of 26 inches (66.04 cm) and a 13-inch (33.02 cm) frontal lace width; length, exact color and hair material have not yet been verified."
     },
     "price": 3500,
-    "status": "ordered",
-    "preview": true,
+    "status": "reserved",
     "photos": [
       "/assets/peluca-M0007-modelo.webp",
       "/assets/peluca-M0007-maniqui.webp",
