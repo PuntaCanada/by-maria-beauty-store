@@ -319,7 +319,7 @@ for(const lang of ['es','en']){
   const page=await render(lang,products,'?id=0020');const card=page.catalog.children[0];assert.equal(card.id,'product-0020');
   const price='RD$ '+new Intl.NumberFormat(lang==='en'?'en-US':'es-DO').format(3500);
   assert.ok(walk(card).some(x=>x.textContent===price));
-  assert.ok(walk(card).some(x=>x.textContent===(lang==='en'?'Reserved':'Reservado')));
+  assert.ok(walk(card).some(x=>x.textContent===(lang==='en'?'In Higüey · Reserved':'Ya en Higüey · Reservado')));
   const main=walk(card).find(x=>x.className==='photo-open');assert.equal(main.children[0].src,p.photos[0]);
   for(const photo of p.photos.slice(1)){walk(card).find(x=>x.className==='photo-next').fire('click');assert.equal(main.children[0].src,photo);}
   main.fire('click');assert.ok(walk(card).some(x=>x.tagName==='dialog'&&x.open));
