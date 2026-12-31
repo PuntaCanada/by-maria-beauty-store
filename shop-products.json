@@ -2070,5 +2070,165 @@
       "en": "Wine red"
     },
     "condition": "new"
+  },
+  {
+    "id": "0086",
+    "model": "M0021",
+    "name": {
+      "es": "Vestido corto negro satinado con lazo",
+      "en": "Black satin-look tie mini dress"
+    },
+    "description": {
+      "es": "Vestido corto de efecto satinado con escote profundo, lazo en el cuello y espalda abierta. Solo el vestido; no incluye zapatos ni bolso. Imágenes del proveedor como referencia; composición, medidas y acabado por verificar al recibirlo.",
+      "en": "Satin-look mini dress with a plunging neckline, neck tie and open back. Dress only; shoes and handbag are not included. Supplier reference images; fabric composition, measurements and finish to be verified on arrival."
+    },
+    "price": 950,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/vestido-M0021-1.webp",
+      "/assets/vestido-M0021-2.webp",
+      "/assets/vestido-M0021-3.webp"
+    ],
+    "category": "clothing",
+    "size": "S",
+    "color": {
+      "es": "Negro",
+      "en": "Black"
+    },
+    "condition": "new"
+  },
+  {
+    "id": "0087",
+    "model": "M0021",
+    "name": {
+      "es": "Vestido corto negro satinado con lazo",
+      "en": "Black satin-look tie mini dress"
+    },
+    "description": {
+      "es": "Vestido corto de efecto satinado con escote profundo, lazo en el cuello y espalda abierta. Solo el vestido; no incluye zapatos ni bolso. Imágenes del proveedor como referencia; composición, medidas y acabado por verificar al recibirlo.",
+      "en": "Satin-look mini dress with a plunging neckline, neck tie and open back. Dress only; shoes and handbag are not included. Supplier reference images; fabric composition, measurements and finish to be verified on arrival."
+    },
+    "price": 950,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/vestido-M0021-1.webp",
+      "/assets/vestido-M0021-2.webp",
+      "/assets/vestido-M0021-3.webp"
+    ],
+    "category": "clothing",
+    "size": "M",
+    "color": {
+      "es": "Negro",
+      "en": "Black"
+    },
+    "condition": "new"
+  },
+  {
+    "id": "0088",
+    "model": "M0022",
+    "name": {
+      "es": "Vestido corto azul satinado con lazo",
+      "en": "Blue satin-look tie mini dress"
+    },
+    "description": {
+      "es": "Vestido corto de efecto satinado con escote profundo, lazo en el cuello y espalda abierta. Solo el vestido; no incluye zapatos ni bolso. Imágenes del proveedor como referencia; composición, medidas y acabado por verificar al recibirlo.",
+      "en": "Satin-look mini dress with a plunging neckline, neck tie and open back. Dress only; shoes and handbag are not included. Supplier reference images; fabric composition, measurements and finish to be verified on arrival."
+    },
+    "price": 950,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/vestido-M0022-1.webp",
+      "/assets/vestido-M0022-2.webp"
+    ],
+    "category": "clothing",
+    "size": "S",
+    "color": {
+      "es": "Azul",
+      "en": "Blue"
+    },
+    "condition": "new"
+  },
+  {
+    "id": "0089",
+    "model": "M0022",
+    "name": {
+      "es": "Vestido corto azul satinado con lazo",
+      "en": "Blue satin-look tie mini dress"
+    },
+    "description": {
+      "es": "Vestido corto de efecto satinado con escote profundo, lazo en el cuello y espalda abierta. Solo el vestido; no incluye zapatos ni bolso. Imágenes del proveedor como referencia; composición, medidas y acabado por verificar al recibirlo.",
+      "en": "Satin-look mini dress with a plunging neckline, neck tie and open back. Dress only; shoes and handbag are not included. Supplier reference images; fabric composition, measurements and finish to be verified on arrival."
+    },
+    "price": 950,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/vestido-M0022-1.webp",
+      "/assets/vestido-M0022-2.webp"
+    ],
+    "category": "clothing",
+    "size": "M",
+    "color": {
+      "es": "Azul",
+      "en": "Blue"
+    },
+    "condition": "new"
+  },
+  {
+    "id": "0090",
+    "model": "M0023",
+    "name": {
+      "es": "Vestido largo negro con flores rojas",
+      "en": "Black long dress with red flowers"
+    },
+    "description": {
+      "es": "Vestido largo sin tirantes con estampado de flores rojas sobre fondo negro. Solo el vestido; accesorios no incluidos. Imágenes del proveedor como referencia; composición, medidas y acabado por verificar al recibirlo.",
+      "en": "Strapless long dress with red flowers on black. Dress only; accessories not included. Supplier reference images; fabric composition, measurements and finish to be verified on arrival."
+    },
+    "price": 950,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/vestido-M0023-1.webp",
+      "/assets/vestido-M0023-2.webp",
+      "/assets/vestido-M0023-3.webp"
+    ],
+    "category": "clothing",
+    "size": "S",
+    "color": {
+      "es": "Negro con flores rojas",
+      "en": "Black with red flowers"
+    },
+    "condition": "new"
+  },
+  {
+    "id": "0091",
+    "model": "M0023",
+    "name": {
+      "es": "Vestido largo negro con flores rojas",
+      "en": "Black long dress with red flowers"
+    },
+    "description": {
+      "es": "Vestido largo sin tirantes con estampado de flores rojas sobre fondo negro. Solo el vestido; accesorios no incluidos. Imágenes del proveedor como referencia; composición, medidas y acabado por verificar al recibirlo.",
+      "en": "Strapless long dress with red flowers on black. Dress only; accessories not included. Supplier reference images; fabric composition, measurements and finish to be verified on arrival."
+    },
+    "price": 950,
+    "status": "ordered",
+    "preview": true,
+    "photos": [
+      "/assets/vestido-M0023-1.webp",
+      "/assets/vestido-M0023-2.webp",
+      "/assets/vestido-M0023-3.webp"
+    ],
+    "category": "clothing",
+    "size": "M",
+    "color": {
+      "es": "Negro con flores rojas",
+      "en": "Black with red flowers"
+    },
+    "condition": "new"
   }
 ]
