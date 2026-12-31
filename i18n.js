@@ -7,6 +7,7 @@ Object.assign(dictionary,{"Certificaciones":"Certifications","Mi camino profesio
 dictionary['Tienda']='Shop';
 Object.assign(dictionary,{"Entrega a domicilio en Higüey":"Home delivery in Higüey","¡Te lo llevamos hasta tu puerta!":"From our shop to your doorstep!","Recibe tus compras de la tienda dentro de Higüey. Coordina tu entrega por WhatsApp, según disponibilidad y por un pequeño costo adicional.":"Get your shop purchases delivered within Higüey. Arrange delivery via WhatsApp, subject to availability and for a small additional fee.","Consultar entrega por WhatsApp":"Ask about delivery on WhatsApp","Ver la tienda":"Browse the shop"});
 Object.assign(dictionary,{"Cejas y pestañas: resultado final":"Brows and lashes: final look","Resultado final":"Final result","Cejas: antes y después":"Brows: before and after","Cejas y pestañas: proceso y resultado":"Brows and lashes: process and result","Ver más trabajos de María":"See more of María's work","Antes":"Before","Después":"After","Durante":"During","Resultado":"Result","Detalle":"Detail","Otra vista":"Another view","Detalle del proceso":"Process detail","Ver más fotos":"See more photos"});
+Object.assign(dictionary,{"Maquillaje, cejas y pestañas: proceso y resultado":"Makeup, brows and lashes: process and result"});
 const key='by-maria-language';
 const originals=new WeakMap();
 let language='es',observer,syncQueued=false;
