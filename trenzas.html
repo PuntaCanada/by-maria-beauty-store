@@ -108,4 +108,5 @@ setLanguage(savedLanguage);
 document.getElementById('booking').addEventListener('submit',e=>{e.preventDefault();const name=document.getElementById('visitor').value.trim().slice(0,70);const style=document.querySelector('#style option:checked').textContent;const date=document.getElementById('date').value;const message=language==='es'?'¡Hola, María! ♡ Me gustaría consultar una cita para '+style+'.'+(name?' Me llamo '+name+'.':'')+(date?' Mi fecha preferida es '+date+'.':'')+' ¿Tienes disponibilidad?':'Hello María! ♡ I would like to ask about an appointment for '+style+'.'+(name?' My name is '+name+'.':'')+(date?' My preferred date is '+date+'.':'')+' Are you available?';const link='https://wa.me/'+WA+'?text='+encodeURIComponent(message);window.open(link,'_blank','noopener,noreferrer')});
 document.getElementById('year').textContent=new Date().getFullYear();
 </script>
+<script defer src="/holiday-greeting.js?v=1"></script>
 </body></html>
