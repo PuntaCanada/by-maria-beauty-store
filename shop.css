@@ -41,3 +41,6 @@
 
 /* Localized disclosure over the original dress reference photo. */
 .dress-photo-note{position:absolute;z-index:1;bottom:40px;left:8px;right:8px;padding:7px 9px;border-radius:5px;background:#fff2df;color:#68182f;font-size:clamp(11px,2.7vw,14px);line-height:1.35;text-align:center;font-weight:700;pointer-events:none}.dress-dialog-note{margin:0 0 8px;padding:6px 10px;background:#fff2df;color:#68182f;border-radius:5px;text-align:center;font-size:14px;font-weight:700}.dress-dialog-note:not([hidden])+.photo-viewport{max-height:calc(75dvh - 40px)}
+
+/* A distinct, native disclosure keeps unavailable models out of the main assortment. */
+.sold-out-section{grid-column:1/-1;min-width:0;border:1px solid #66523e;border-radius:15px;background:#231c18;padding:0 16px}.sold-out-summary{min-height:44px;padding:12px 0;color:var(--gold);font-weight:700;line-height:1.45;cursor:pointer;overflow-wrap:anywhere}.sold-out-summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}.sold-out-note{color:var(--muted);margin:0 0 16px;font-size:14px}.sold-out-grid{padding-bottom:18px}.sold-out-section:not([open]) .sold-out-grid,.sold-out-section:not([open]) .sold-out-note{display:none}@media(max-width:480px){.sold-out-section{padding:0 12px}.sold-out-grid{gap:12px}}
