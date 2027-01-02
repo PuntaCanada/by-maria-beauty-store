@@ -801,8 +801,7 @@
       "en": "Straight black bob-style wig with a side part, measuring 35 cm according to supplier images. Material and fit to be verified on arrival."
     },
     "price": 1350,
-    "status": "ordered",
-    "preview": true,
+    "status": "available",
     "photos": [
       "/assets/peluca-M0015-perfil.webp",
       "/assets/peluca-M0015-frente.webp",
@@ -828,8 +827,7 @@
       "en": "Long wig with flowing waves and golden blonde highlights on a brown base. Length 76.2 cm (30 inches) according to supplier images. Material and fit to be verified on arrival."
     },
     "price": 2600,
-    "status": "ordered",
-    "preview": true,
+    "status": "available",
     "photos": [
       "/assets/peluca-M0016-modelo.webp",
       "/assets/peluca-M0016-posterior.webp",
